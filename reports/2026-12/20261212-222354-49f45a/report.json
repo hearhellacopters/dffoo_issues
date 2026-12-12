@@ -1,0 +1,1082 @@
+{
+  "v": 1,
+  "sent_at": 1797114231143,
+  "title": "15/35cp Enhancement Can't Progress",
+  "description": "I have the 15/35cp mlb'd and sold, reflected in combat and in available weapon glosses. It won't let me progress the second gate for the enhancement boards for Jack Garland. Other characters currently untested.",
+  "expected": "",
+  "steps": "",
+  "area": "summon_board",
+  "problem": "stuck",
+  "frequency": "always",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [
+    {
+      "id": 174,
+      "name": "Jack Garland"
+    }
+  ],
+  "moment": {
+    "t": 1797113908070,
+    "kind": "api",
+    "endpoint": "user_get_summonboard_condition",
+    "player_id": "100000001",
+    "status": 0,
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "chara_id": 174
+    },
+    "ms": 144
+  },
+  "player": {
+    "player_id": "100000001",
+    "nickname": "xHardlyNormal",
+    "rank": 44,
+    "party": [
+      {
+        "id": 174,
+        "name": "Jack Garland"
+      },
+      {
+        "id": 188,
+        "name": "Xezat Matias Surgate"
+      },
+      {
+        "id": 177,
+        "name": "Neon"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android lib chain, level 2"
+  },
+  "server": {
+    "install_id": "ywTGIS7X",
+    "tester": "xhardlynormal",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+      "cores": 8,
+      "memory_gb": 8,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.3"
+    },
+    "server_version": "0.0.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.6"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 357,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android lib chain, level 2",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1797112822335,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 26220,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 198,
+      "field": {
+        "id": 1743,
+        "name": "The Golden Cactuars"
+      }
+    },
+    {
+      "t": 1797112871068,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 524
+    },
+    {
+      "t": 1797112875562,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 116
+    },
+    {
+      "t": 1797112917900,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 271
+    },
+    {
+      "t": 1797112919884,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1797112940719,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 92
+    },
+    {
+      "t": 1797112947852,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 26221,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 465,
+      "field": {
+        "id": 1743,
+        "name": "The Golden Cactuars"
+      }
+    },
+    {
+      "t": 1797112997575,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 472
+    },
+    {
+      "t": 1797113002073,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 154
+    },
+    {
+      "t": 1797113060447,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 266
+    },
+    {
+      "t": 1797113062341,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1797113068399,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1797113072236,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 26222,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 196,
+      "field": {
+        "id": 1743,
+        "name": "The Golden Cactuars"
+      }
+    },
+    {
+      "t": 1797113194735,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 477
+    },
+    {
+      "t": 1797113205216,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 130
+    },
+    {
+      "t": 1797113224634,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 26222,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 208,
+      "field": {
+        "id": 1743,
+        "name": "The Golden Cactuars"
+      }
+    },
+    {
+      "t": 1797113279986,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 601
+    },
+    {
+      "t": 1797113284501,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 130
+    },
+    {
+      "t": 1797113297737,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 246
+    },
+    {
+      "t": 1797113299514,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1797113299879,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1743,
+        "difficulty_mode": 1
+      },
+      "ms": 205,
+      "field": {
+        "id": 1743,
+        "name": "The Golden Cactuars"
+      }
+    },
+    {
+      "t": 1797113300096,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1743,
+        "difficulty_mode": 1
+      },
+      "ms": 124,
+      "field": {
+        "id": 1743,
+        "name": "The Golden Cactuars"
+      }
+    },
+    {
+      "t": 1797113303901,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 323
+    },
+    {
+      "t": 1797113303910,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 866
+    },
+    {
+      "t": 1797113306817,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 194
+    },
+    {
+      "t": 1797113318312,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 73,
+      "routine": true
+    },
+    {
+      "t": 1797113346933,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 174
+      },
+      "ms": 106
+    },
+    {
+      "t": 1797113393604,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1797113400863,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 174,
+        "ins_weapon_id": 100000224,
+        "ins_guard_id": 100000250,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2330,
+        "decoration_skin_id": -1
+      },
+      "ms": 148
+    },
+    {
+      "t": 1797113404133,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 174,
+        "ins_weapon_id": 100000224,
+        "ins_guard_id": 100000250,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2330,
+        "decoration_skin_id": -1
+      },
+      "ms": 138
+    },
+    {
+      "t": 1797113410552,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 174,
+        "ins_weapon_id": 100000224,
+        "ins_guard_id": 100000250,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2330,
+        "decoration_skin_id": -1
+      },
+      "ms": 137
+    },
+    {
+      "t": 1797113479580,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 177
+    },
+    {
+      "t": 1797113483996,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 340
+    },
+    {
+      "t": 1797113484460,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1797113505254,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 177
+      },
+      "ms": 247
+    },
+    {
+      "t": 1797113517185,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1797113546933,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 358
+    },
+    {
+      "t": 1797113547419,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1797113617518,
+      "kind": "api",
+      "endpoint": "useritem_set_crystal_passive_ability",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 179
+    },
+    {
+      "t": 1797113620363,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 174
+      },
+      "ms": 137
+    },
+    {
+      "t": 1797113632755,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 174
+      },
+      "ms": 127
+    },
+    {
+      "t": 1797113657970,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 174
+      },
+      "ms": 129
+    },
+    {
+      "t": 1797113669188,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1797113713769,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1797113713868,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53,
+      "routine": true
+    },
+    {
+      "t": 1797113713988,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 130
+    },
+    {
+      "t": 1797113714159,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1797113714218,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1797113717825,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 551
+    },
+    {
+      "t": 1797113722302,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 399
+    },
+    {
+      "t": 1797113722884,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1797113725441,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1739,
+        "difficulty_mode": 1
+      },
+      "ms": 199,
+      "field": {
+        "id": 1739,
+        "name": "Pursuit of Blue Crystals"
+      }
+    },
+    {
+      "t": 1797113725685,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1739,
+        "difficulty_mode": 1
+      },
+      "ms": 138,
+      "field": {
+        "id": 1739,
+        "name": "Pursuit of Blue Crystals"
+      }
+    },
+    {
+      "t": 1797113730547,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 74
+    },
+    {
+      "t": 1797113742138,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 91
+    },
+    {
+      "t": 1797113746452,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 26183,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 350,
+      "field": {
+        "id": 1739,
+        "name": "Pursuit of Blue Crystals"
+      }
+    },
+    {
+      "t": 1797113793672,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 408
+    },
+    {
+      "t": 1797113798136,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 106
+    },
+    {
+      "t": 1797113826305,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 279
+    },
+    {
+      "t": 1797113828159,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1797113842258,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1797113842360,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40,
+      "routine": true
+    },
+    {
+      "t": 1797113842462,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 95
+    },
+    {
+      "t": 1797113842640,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1797113844579,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1797113845318,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1797113846823,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 44
+    },
+    {
+      "t": 1797113908070,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 174
+      },
+      "ms": 144
+    },
+    {
+      "t": 1797113912121,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 174
+      },
+      "ms": 191
+    },
+    {
+      "t": 1797113922055,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 174
+      },
+      "ms": 153
+    },
+    {
+      "t": 1797113924856,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1797113928522,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1797113928634,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37,
+      "routine": true
+    },
+    {
+      "t": 1797113928736,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 110
+    },
+    {
+      "t": 1797113928936,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1797113930300,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1797113931617,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 38
+    },
+    {
+      "t": 1797113940557,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 64
+    },
+    {
+      "t": 1797113954488,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 38
+    },
+    {
+      "t": 1797114055559,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 63
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg",
+    "screenshot-2.jpg",
+    "screenshot-3.jpg"
+  ],
+  "reported_by": "xhardlynormal",
+  "install_id": "ywTGIS7X",
+  "report_id": "20261212-222354-49f45a"
+}
