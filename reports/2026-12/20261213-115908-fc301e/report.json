@@ -1,0 +1,1126 @@
+{
+  "v": 1,
+  "sent_at": 1797163147906,
+  "title": "Possible Bug on Force Enhance screen",
+  "description": "Not sure if a bug, but after fully upgrading Celes Force Enhance I switched to Setzer and got the pop up. Reporting any ways just incase.",
+  "expected": "",
+  "steps": "",
+  "area": "enhance",
+  "problem": "error_dialog",
+  "frequency": "",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 44,
+    "party": [
+      {
+        "id": 72,
+        "name": "Celes Chere"
+      },
+      {
+        "id": 136,
+        "name": "Leo Cristophe"
+      },
+      {
+        "id": 40,
+        "name": "Setzer Gabbiani"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 3"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.4"
+    },
+    "server_version": "0.0.4",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.7"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 115,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 3",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android lib chain, level 2",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "JP 1.82.0 Android lib chain, level 2",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [7.05.48] Patch file Default_GL_Patch.zip doesn't exist in patch folder. Will need to download.",
+      "[warn] [7.07.43] Patch file Default_JP_Patch.zip doesn't exist in patch folder. Will need to download.",
+      "[warn] [7.46.44] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [7.46.44] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [7.46.44] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [7.46.44] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [7.46.56] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [7.46.56] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered)."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797161112635,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 762
+    },
+    {
+      "t": 1797161123188,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1797161135376,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 525
+    },
+    {
+      "t": 1797161138565,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 67
+    },
+    {
+      "t": 1797161138941,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2123,
+        "difficulty_mode": 1
+      },
+      "ms": 313,
+      "field": {
+        "id": 2123,
+        "name": "Evil Gazes at Dusk"
+      }
+    },
+    {
+      "t": 1797161139293,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2123,
+        "difficulty_mode": 1
+      },
+      "ms": 104,
+      "field": {
+        "id": 2123,
+        "name": "Evil Gazes at Dusk"
+      }
+    },
+    {
+      "t": 1797161165617,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 126
+    },
+    {
+      "t": 1797161173912,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54101,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 210,
+      "field": {
+        "id": 2123,
+        "name": "Evil Gazes at Dusk"
+      }
+    },
+    {
+      "t": 1797162345623,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 206
+    },
+    {
+      "t": 1797162349194,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 903
+    },
+    {
+      "t": 1797162353519,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 79
+    },
+    {
+      "t": 1797162353911,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2123,
+        "difficulty_mode": 1
+      },
+      "ms": 226,
+      "field": {
+        "id": 2123,
+        "name": "Evil Gazes at Dusk"
+      }
+    },
+    {
+      "t": 1797162354212,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2123,
+        "difficulty_mode": 1
+      },
+      "ms": 140,
+      "field": {
+        "id": 2123,
+        "name": "Evil Gazes at Dusk"
+      }
+    },
+    {
+      "t": 1797162361361,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 772
+    },
+    {
+      "t": 1797162361410,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1306
+    },
+    {
+      "t": 1797162366517,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 149
+    },
+    {
+      "t": 1797162372821,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 59
+    },
+    {
+      "t": 1797162372952,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 196
+    },
+    {
+      "t": 1797162375911,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 80
+    },
+    {
+      "t": 1797162378321,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 61
+    },
+    {
+      "t": 1797162378421,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 290
+    },
+    {
+      "t": 1797162389350,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 79
+    },
+    {
+      "t": 1797162545497,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1678,
+        "eqsi_id": 1700148,
+        "count": 1
+      },
+      "ms": 152
+    },
+    {
+      "t": 1797162549078,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 76
+    },
+    {
+      "t": 1797162549183,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 217
+    },
+    {
+      "t": 1797162574131,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 72,
+        "ins_weapon_id": 100000070,
+        "ins_guard_id": 100000428,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 5074,
+        "decoration_skin_id": -1
+      },
+      "ms": 75
+    },
+    {
+      "t": 1797162578242,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 72,
+        "ins_weapon_id": 100000070,
+        "ins_guard_id": 100000428,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 5074,
+        "decoration_skin_id": -1
+      },
+      "ms": 74
+    },
+    {
+      "t": 1797162585345,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 76
+    },
+    {
+      "t": 1797162603426,
+      "kind": "api",
+      "endpoint": "user_link_strengthen",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 72
+      },
+      "ms": 166
+    },
+    {
+      "t": 1797162657853,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 68
+    },
+    {
+      "t": 1797162658152,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 172
+    },
+    {
+      "t": 1797162663766,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 70
+    },
+    {
+      "t": 1797162697161,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1676,
+        "eqsi_id": 323816,
+        "count": 90
+      },
+      "ms": 128
+    },
+    {
+      "t": 1797162699531,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1797162699633,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 191
+    },
+    {
+      "t": 1797162702279,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 556
+    },
+    {
+      "t": 1797162704942,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 84
+    },
+    {
+      "t": 1797162707925,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 743
+    },
+    {
+      "t": 1797162708892,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 58
+    },
+    {
+      "t": 1797162714123,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2123,
+        "difficulty_mode": 1
+      },
+      "ms": 250,
+      "field": {
+        "id": 2123,
+        "name": "Evil Gazes at Dusk"
+      }
+    },
+    {
+      "t": 1797162714415,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2123,
+        "difficulty_mode": 1
+      },
+      "ms": 144,
+      "field": {
+        "id": 2123,
+        "name": "Evil Gazes at Dusk"
+      }
+    },
+    {
+      "t": 1797162722753,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54100,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 628,
+      "field": {
+        "id": 2123,
+        "name": "Evil Gazes at Dusk"
+      }
+    },
+    {
+      "t": 1797162734867,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54100,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 416,
+      "field": {
+        "id": 2123,
+        "name": "Evil Gazes at Dusk"
+      }
+    },
+    {
+      "t": 1797162749547,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54100,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 359,
+      "field": {
+        "id": 2123,
+        "name": "Evil Gazes at Dusk"
+      }
+    },
+    {
+      "t": 1797162761637,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1797162761790,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 84
+    },
+    {
+      "t": 1797162769105,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1676,
+        "eqsi_id": 323799,
+        "count": 22
+      },
+      "ms": 111
+    },
+    {
+      "t": 1797162773727,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1676,
+        "eqsi_id": 323800,
+        "count": 76
+      },
+      "ms": 111
+    },
+    {
+      "t": 1797162783843,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54100,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 496,
+      "field": {
+        "id": 2123,
+        "name": "Evil Gazes at Dusk"
+      }
+    },
+    {
+      "t": 1797162804303,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54100,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 337,
+      "field": {
+        "id": 2123,
+        "name": "Evil Gazes at Dusk"
+      }
+    },
+    {
+      "t": 1797162814265,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 67
+    },
+    {
+      "t": 1797162814503,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 76
+    },
+    {
+      "t": 1797162821185,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1676,
+        "eqsi_id": 323799,
+        "count": 14
+      },
+      "ms": 111
+    },
+    {
+      "t": 1797162833424,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1676,
+        "eqsi_id": 323800,
+        "count": 28
+      },
+      "ms": 113
+    },
+    {
+      "t": 1797162852898,
+      "kind": "api",
+      "endpoint": "user_link_strengthen",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 72
+      },
+      "ms": 179
+    },
+    {
+      "t": 1797162936378,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1797162936627,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1797162936776,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1797162948703,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 185
+    },
+    {
+      "t": 1797162948938,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1797162949050,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 51
+    },
+    {
+      "t": 1797162949152,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1797162949265,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1797162949401,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 62
+    },
+    {
+      "t": 1797162950410,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1797162950514,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 71
+    },
+    {
+      "t": 1797162950647,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 51
+    },
+    {
+      "t": 1797162950747,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 64
+    },
+    {
+      "t": 1797162950860,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1797162950961,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 281,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1797162951408,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 608
+    },
+    {
+      "t": 1797162952169,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 581
+    },
+    {
+      "t": 1797162953842,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 86
+    },
+    {
+      "t": 1797162956454,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1797162956554,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42,
+      "routine": true
+    },
+    {
+      "t": 1797162956653,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 47
+    },
+    {
+      "t": 1797162956752,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1797162956803,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1797162987110,
+      "kind": "api",
+      "endpoint": "user_link_strengthen",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 136
+      },
+      "ms": 105
+    },
+    {
+      "t": 1797162998716,
+      "kind": "api",
+      "endpoint": "user_link_strengthen",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 40
+      },
+      "ms": 108
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.13-7.04.02PM-debug.log",
+    "bytes": 167919,
+    "cut": false
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20261213-115908-fc301e"
+}
