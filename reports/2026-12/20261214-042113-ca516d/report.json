@@ -1,0 +1,1137 @@
+{
+  "v": 1,
+  "sent_at": 1797222071895,
+  "title": "Wrong score",
+  "description": "Flans wrong, Gigas right",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "other",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 581,
+    "name": "Winter Mania"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1797221587277,
+    "kind": "api",
+    "endpoint": "quest_quest_end",
+    "player_id": "100000006",
+    "status": 0,
+    "device_type": 2,
+    "ver": 1035001,
+    "ms": 604
+  },
+  "player": {
+    "player_id": "100000006",
+    "nickname": "Warrior",
+    "rank": 185,
+    "party": [
+      {
+        "id": 80,
+        "name": "Lilisette"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 2"
+  },
+  "server": {
+    "install_id": "3s8AQB5V",
+    "tester": "xhardlynormal",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+      "cores": 8,
+      "memory_gb": 8,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.4"
+    },
+    "server_version": "0.0.4",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.7"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 63,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 2",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android lib chain, level 2",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [10.20.09] Connection from 192.168.86.250 failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout).",
+      "[warn] [11.19.10] Connection from 192.168.86.64 failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout)."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797220760320,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 298
+    },
+    {
+      "t": 1797220762142,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1797220762512,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 581,
+        "difficulty_mode": 1
+      },
+      "ms": 250,
+      "field": {
+        "id": 581,
+        "name": "Winter Mania"
+      }
+    },
+    {
+      "t": 1797220762777,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 581,
+        "difficulty_mode": 1
+      },
+      "ms": 157,
+      "field": {
+        "id": 581,
+        "name": "Winter Mania"
+      }
+    },
+    {
+      "t": 1797220766222,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 103
+    },
+    {
+      "t": 1797220770865,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31870,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 211,
+      "field": {
+        "id": 581,
+        "name": "Winter Mania"
+      }
+    },
+    {
+      "t": 1797220796876,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 539
+    },
+    {
+      "t": 1797220807439,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 172
+    },
+    {
+      "t": 1797220818376,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 303
+    },
+    {
+      "t": 1797220820375,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1797220824601,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 406
+    },
+    {
+      "t": 1797220825157,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1797220827747,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 582
+      },
+      "ms": 281
+    },
+    {
+      "t": 1797220838429,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 1048
+      },
+      "ms": 210
+    },
+    {
+      "t": 1797220842481,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1048,
+        "difficulty_mode": 1
+      },
+      "ms": 215,
+      "field": {
+        "id": 1048,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1797220842709,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1048,
+        "difficulty_mode": 1
+      },
+      "ms": 212,
+      "field": {
+        "id": 1048,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1797220855451,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 48696,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 239,
+      "field": {
+        "id": 1048,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1797220902091,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 215
+    },
+    {
+      "t": 1797221084792,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 663
+    },
+    {
+      "t": 1797221089290,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 203
+    },
+    {
+      "t": 1797221114275,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 355
+    },
+    {
+      "t": 1797221116253,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1797221139222,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 48696,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 284,
+      "field": {
+        "id": 1048,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1797221205901,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 1
+      },
+      "ms": 202
+    },
+    {
+      "t": 1797221209924,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1797221210288,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1048,
+        "difficulty_mode": 1
+      },
+      "ms": 235,
+      "field": {
+        "id": 1048,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1797221210532,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1048,
+        "difficulty_mode": 1
+      },
+      "ms": 158,
+      "field": {
+        "id": 1048,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1797221220139,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 48696,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 260,
+      "field": {
+        "id": 1048,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1797221376708,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 2
+      },
+      "ms": 214
+    },
+    {
+      "t": 1797221380934,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1797221398170,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 514
+    },
+    {
+      "t": 1797221398818,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 65
+    },
+    {
+      "t": 1797221401356,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 582,
+        "difficulty_mode": 1
+      },
+      "ms": 232,
+      "field": {
+        "id": 582,
+        "name": "A Gigantic Winter"
+      }
+    },
+    {
+      "t": 1797221401606,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 582,
+        "difficulty_mode": 1
+      },
+      "ms": 208,
+      "field": {
+        "id": 582,
+        "name": "A Gigantic Winter"
+      }
+    },
+    {
+      "t": 1797221402639,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 452
+    },
+    {
+      "t": 1797221403158,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1797221405733,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 581,
+        "difficulty_mode": 1
+      },
+      "ms": 268,
+      "field": {
+        "id": 581,
+        "name": "Winter Mania"
+      }
+    },
+    {
+      "t": 1797221406085,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 581,
+        "difficulty_mode": 1
+      },
+      "ms": 193,
+      "field": {
+        "id": 581,
+        "name": "Winter Mania"
+      }
+    },
+    {
+      "t": 1797221416402,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 9,
+        "current_six_party_num": 0
+      },
+      "ms": 196
+    },
+    {
+      "t": 1797221419909,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 114
+    },
+    {
+      "t": 1797221426117,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31871,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 251,
+      "field": {
+        "id": 581,
+        "name": "Winter Mania"
+      }
+    },
+    {
+      "t": 1797221461064,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 576
+    },
+    {
+      "t": 1797221471597,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 156
+    },
+    {
+      "t": 1797221478772,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 338
+    },
+    {
+      "t": 1797221480860,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1797221497552,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 90
+    },
+    {
+      "t": 1797221501639,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31870,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 195,
+      "field": {
+        "id": 581,
+        "name": "Winter Mania"
+      }
+    },
+    {
+      "t": 1797221533134,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 552
+    },
+    {
+      "t": 1797221543663,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 150
+    },
+    {
+      "t": 1797221552417,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31870,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 211,
+      "field": {
+        "id": 581,
+        "name": "Winter Mania"
+      }
+    },
+    {
+      "t": 1797221587277,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 604
+    },
+    {
+      "t": 1797221597809,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 140
+    },
+    {
+      "t": 1797221606333,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 244
+    },
+    {
+      "t": 1797221608019,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1797221633390,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 455
+    },
+    {
+      "t": 1797221633953,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 64
+    },
+    {
+      "t": 1797221637059,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 582,
+        "difficulty_mode": 1
+      },
+      "ms": 247,
+      "field": {
+        "id": 582,
+        "name": "A Gigantic Winter"
+      }
+    },
+    {
+      "t": 1797221637303,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 582,
+        "difficulty_mode": 1
+      },
+      "ms": 142,
+      "field": {
+        "id": 582,
+        "name": "A Gigantic Winter"
+      }
+    },
+    {
+      "t": 1797221640914,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 74
+    },
+    {
+      "t": 1797221643524,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31873,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 205,
+      "field": {
+        "id": 582,
+        "name": "A Gigantic Winter"
+      }
+    },
+    {
+      "t": 1797221672562,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 415
+    },
+    {
+      "t": 1797221683017,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 166
+    },
+    {
+      "t": 1797221689518,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31873,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 235,
+      "field": {
+        "id": 582,
+        "name": "A Gigantic Winter"
+      }
+    },
+    {
+      "t": 1797221719839,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 542
+    },
+    {
+      "t": 1797221730313,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 125
+    },
+    {
+      "t": 1797221740468,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 313
+    },
+    {
+      "t": 1797221742505,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1797221814900,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 476
+    },
+    {
+      "t": 1797221814902,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 916
+    },
+    {
+      "t": 1797221819569,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 263
+    },
+    {
+      "t": 1797221827659,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 95
+    },
+    {
+      "t": 1797221845061,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 438
+    },
+    {
+      "t": 1797221845613,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 59
+    },
+    {
+      "t": 1797221849305,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1797221849402,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000006",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40,
+      "routine": true
+    },
+    {
+      "t": 1797221849498,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 160
+    },
+    {
+      "t": 1797221849679,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1797221849735,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1797221861743,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1797221863467,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 28
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.13-10.18.34PM-debug.log",
+    "bytes": 175687,
+    "cut": false
+  },
+  "reported_by": "xhardlynormal",
+  "install_id": "3s8AQB5V",
+  "report_id": "20261214-042113-ca516d"
+}
