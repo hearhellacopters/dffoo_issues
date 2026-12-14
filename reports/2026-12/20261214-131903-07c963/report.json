@@ -1,0 +1,1112 @@
+{
+  "v": 1,
+  "sent_at": 1797254341972,
+  "title": "Rancor from the Woods position bug",
+  "description": "Clipping again but this time on linking video that has the positions for the non co-op part. All battles have this bug.",
+  "expected": "https://www.youtube.com/watch?v=lk2i9SALrP4",
+  "steps": "",
+  "area": "events",
+  "problem": "visual",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 380,
+    "name": "Rancor from the Woods"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 98,
+    "party": [
+      {
+        "id": 40,
+        "name": "Setzer Gabbiani"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 3"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.5"
+    },
+    "server_version": "0.0.5",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.8"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": true,
+    "log_level": "debug",
+    "uptime_minutes": 387,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 3",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android lib chain, level 2",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "JP 1.82.0 Android lib chain, level 2",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [8.15.11] JSON API data did NOT pass validation.",
+      "[warn] [8.15.11] Requested URL: /api/quest/field.api",
+      "[warn] [8.15.11] must have required property 'is_memorial_battle'",
+      "[warn] [8.15.39] JSON API data did NOT pass validation.",
+      "[warn] [8.15.39] Requested URL: /api/quest/quest_start.api",
+      "[warn] [8.15.39] must have required property 'is_memorial_battle'",
+      "[warn] [8.17.30] JSON API data did NOT pass validation.",
+      "[warn] [8.17.30] Requested URL: /api/quest/quest_start.api",
+      "[warn] [8.17.30] must have required property 'is_memorial_battle'"
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797253347787,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 73
+    },
+    {
+      "t": 1797253351295,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 571
+    },
+    {
+      "t": 1797253357619,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 691
+    },
+    {
+      "t": 1797253358340,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 59
+    },
+    {
+      "t": 1797253362826,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1797253363160,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 379
+      },
+      "ms": 454
+    },
+    {
+      "t": 1797253370470,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 380
+      },
+      "ms": 463
+    },
+    {
+      "t": 1797253383807,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 380,
+        "difficulty_mode": 1
+      },
+      "ms": 436,
+      "field": {
+        "id": 380,
+        "name": "Rancor from the Woods"
+      }
+    },
+    {
+      "t": 1797253384176,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 380,
+        "difficulty_mode": 1
+      },
+      "ms": 400,
+      "field": {
+        "id": 380,
+        "name": "Rancor from the Woods"
+      }
+    },
+    {
+      "t": 1797253389637,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 710
+    },
+    {
+      "t": 1797253390353,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1797253392823,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 379,
+        "difficulty_mode": 1
+      },
+      "ms": 544,
+      "field": {
+        "id": 379,
+        "name": "Soaring Phoenix"
+      }
+    },
+    {
+      "t": 1797253393273,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 379,
+        "difficulty_mode": 1
+      },
+      "ms": 471,
+      "field": {
+        "id": 379,
+        "name": "Soaring Phoenix"
+      }
+    },
+    {
+      "t": 1797253407749,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 7,
+        "current_six_party_num": 0
+      },
+      "ms": 347
+    },
+    {
+      "t": 1797253408238,
+      "kind": "api",
+      "endpoint": "quest_get_photon_authkey",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1797253408315,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 335
+    },
+    {
+      "t": 1797253409548,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 93
+    },
+    {
+      "t": 1797253438969,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 7,
+        "current_six_party_num": 0
+      },
+      "ms": 319
+    },
+    {
+      "t": 1797253439247,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 3712
+      },
+      "ms": 93,
+      "field": {
+        "id": 379,
+        "name": "Soaring Phoenix"
+      }
+    },
+    {
+      "t": 1797253439487,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 120
+    },
+    {
+      "t": 1797253441322,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 3712,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 442,
+      "field": {
+        "id": 379,
+        "name": "Soaring Phoenix"
+      }
+    },
+    {
+      "t": 1797253524323,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 860
+    },
+    {
+      "t": 1797253534833,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 265
+    },
+    {
+      "t": 1797253545621,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 521
+    },
+    {
+      "t": 1797253548550,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 65
+    },
+    {
+      "t": 1797253558391,
+      "kind": "api",
+      "endpoint": "quest_get_photon_authkey",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1797253558442,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 352
+    },
+    {
+      "t": 1797253559615,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 81
+    },
+    {
+      "t": 1797253563742,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 7,
+        "current_six_party_num": 0
+      },
+      "ms": 303
+    },
+    {
+      "t": 1797253563997,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 3713
+      },
+      "ms": 108,
+      "field": {
+        "id": 379,
+        "name": "Soaring Phoenix"
+      }
+    },
+    {
+      "t": 1797253564269,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 103
+    },
+    {
+      "t": 1797253565255,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 3713,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 446,
+      "field": {
+        "id": 379,
+        "name": "Soaring Phoenix"
+      }
+    },
+    {
+      "t": 1797253614305,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 900
+    },
+    {
+      "t": 1797253624821,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 318
+    },
+    {
+      "t": 1797253635410,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 436
+    },
+    {
+      "t": 1797253637916,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1797253641351,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 710
+    },
+    {
+      "t": 1797253642086,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1797253648512,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1797253648610,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37,
+      "routine": true
+    },
+    {
+      "t": 1797253648693,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 302
+    },
+    {
+      "t": 1797253648982,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 61
+    },
+    {
+      "t": 1797253652817,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1797253843996,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 111
+    },
+    {
+      "t": 1797253846063,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 734
+    },
+    {
+      "t": 1797253846844,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1797253852220,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1009
+    },
+    {
+      "t": 1797253852222,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1912
+    },
+    {
+      "t": 1797253869117,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 380,
+        "difficulty_mode": 1
+      },
+      "ms": 435,
+      "field": {
+        "id": 380,
+        "name": "Rancor from the Woods"
+      }
+    },
+    {
+      "t": 1797253869501,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 380,
+        "difficulty_mode": 1
+      },
+      "ms": 417,
+      "field": {
+        "id": 380,
+        "name": "Rancor from the Woods"
+      }
+    },
+    {
+      "t": 1797253880385,
+      "kind": "api",
+      "endpoint": "quest_get_photon_authkey",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1797253880439,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 360
+    },
+    {
+      "t": 1797253881696,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 98
+    },
+    {
+      "t": 1797253886392,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 7,
+        "current_six_party_num": 0
+      },
+      "ms": 302
+    },
+    {
+      "t": 1797253886653,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 3961
+      },
+      "ms": 91,
+      "field": {
+        "id": 380,
+        "name": "Rancor from the Woods"
+      }
+    },
+    {
+      "t": 1797253886904,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 101
+    },
+    {
+      "t": 1797253888170,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 3961,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 460,
+      "field": {
+        "id": 380,
+        "name": "Rancor from the Woods"
+      }
+    },
+    {
+      "t": 1797253934636,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 838
+    },
+    {
+      "t": 1797253945168,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 264
+    },
+    {
+      "t": 1797253955814,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 442
+    },
+    {
+      "t": 1797253958679,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1797253965748,
+      "kind": "api",
+      "endpoint": "quest_get_photon_authkey",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 62
+    },
+    {
+      "t": 1797253965818,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 625
+    },
+    {
+      "t": 1797253967067,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 91
+    },
+    {
+      "t": 1797253975066,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 7,
+        "current_six_party_num": 0
+      },
+      "ms": 294
+    },
+    {
+      "t": 1797253975302,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 3962
+      },
+      "ms": 102,
+      "field": {
+        "id": 380,
+        "name": "Rancor from the Woods"
+      }
+    },
+    {
+      "t": 1797253975563,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 110
+    },
+    {
+      "t": 1797253976874,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 3962,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 454,
+      "field": {
+        "id": 380,
+        "name": "Rancor from the Woods"
+      }
+    },
+    {
+      "t": 1797254013994,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 836
+    },
+    {
+      "t": 1797254025174,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 310
+    },
+    {
+      "t": 1797254035744,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 423
+    },
+    {
+      "t": 1797254038360,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1797254060202,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 144
+    },
+    {
+      "t": 1797254063977,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30203,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 410,
+      "field": {
+        "id": 380,
+        "name": "Rancor from the Woods"
+      }
+    },
+    {
+      "t": 1797254129002,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 830
+    },
+    {
+      "t": 1797254139534,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 256
+    },
+    {
+      "t": 1797254149790,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 435
+    },
+    {
+      "t": 1797254152408,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 72
+    },
+    {
+      "t": 1797254250746,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 380,
+        "difficulty_mode": 1
+      },
+      "ms": 447,
+      "field": {
+        "id": 380,
+        "name": "Rancor from the Woods"
+      }
+    },
+    {
+      "t": 1797254251124,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 380,
+        "difficulty_mode": 1
+      },
+      "ms": 401,
+      "field": {
+        "id": 380,
+        "name": "Rancor from the Woods"
+      }
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg",
+    "screenshot-2.jpg",
+    "screenshot-3.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.14-4.01.42PM-debug.log",
+    "bytes": 887696,
+    "cut": false
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20261214-131903-07c963"
+}
