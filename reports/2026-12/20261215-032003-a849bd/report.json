@@ -1,0 +1,1004 @@
+{
+  "v": 1,
+  "sent_at": 1797304802024,
+  "title": "Providence Cores misnamed",
+  "description": "They were called \"undefined id 19 in type 14\"",
+  "expected": "",
+  "steps": "",
+  "area": "shop",
+  "problem": "text",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 1869,
+    "name": "Token Challenge We're Hair to Kill"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1797304688366,
+    "kind": "api",
+    "endpoint": "shop_get_equipment_shop_products",
+    "player_id": "100000006",
+    "status": 0,
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "shop_type": -1
+    },
+    "ms": 237
+  },
+  "player": {
+    "player_id": "100000006",
+    "nickname": "Meow",
+    "rank": 382,
+    "party": [
+      {
+        "id": 26,
+        "name": "Terra Branford"
+      },
+      {
+        "id": 80,
+        "name": "Lilisette"
+      },
+      {
+        "id": 174,
+        "name": "Jack Garland"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 2"
+  },
+  "server": {
+    "install_id": "3s8AQB5V",
+    "tester": "xhardlynormal",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+      "cores": 8,
+      "memory_gb": 8,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.5"
+    },
+    "server_version": "0.0.5",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.8"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 595,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 2",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [7.50.39] Read error on payment/get_products",
+      "[warn] [8.08.16] Req 192.168.86.64: /api/useritem/equipment_composite.api closed before the answer was sent (nothing answered yet, 0 bytes sent, after 73 ms). The client stopped waiting or the connection dropped.",
+      "[warn] [8.16.15] Req 192.168.86.64: /api/useritem/sale.api closed before the answer was sent (nothing answered yet, 0 bytes sent, after 58 ms). The client stopped waiting or the connection dropped.",
+      "[warn] [8.22.19] Req 192.168.86.64: /api/useritem/equipment_composite.api closed before the answer was sent (nothing answered yet, 0 bytes sent, after 79 ms). The client stopped waiting or the connection dropped.",
+      "[warn] [8.32.30] Read error on payment/get_products",
+      "[warn] [10.12.17] Req 192.168.86.64: /rawAsset/EventTitle0521.g1t closed before the answer was sent (status 200, 196735 bytes sent of a 524332 byte body, after 37 ms). The client stopped waiting or the connection dropped.",
+      "[warn] [10.12.17] Req 192.168.86.64: /rawAsset/EventTitle0292.g1t closed before the answer was sent (status 200, 524459 bytes sent of a 524332 byte body, after 52 ms). The client stopped waiting or the connection dropped."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797304420502,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 160
+    },
+    {
+      "t": 1797304420702,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 176
+    },
+    {
+      "t": 1797304420902,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 349
+    },
+    {
+      "t": 1797304421496,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 270
+    },
+    {
+      "t": 1797304423019,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 193
+    },
+    {
+      "t": 1797304423242,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 163
+    },
+    {
+      "t": 1797304423478,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 171
+    },
+    {
+      "t": 1797304423713,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 164
+    },
+    {
+      "t": 1797304424045,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 195
+    },
+    {
+      "t": 1797304424278,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 279,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1797304424648,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 289
+    },
+    {
+      "t": 1797304425218,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 523
+    },
+    {
+      "t": 1797304426722,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 228
+    },
+    {
+      "t": 1797304429851,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 94
+    },
+    {
+      "t": 1797304430057,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000006",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 86,
+      "routine": true
+    },
+    {
+      "t": 1797304430255,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 209
+    },
+    {
+      "t": 1797304430527,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1797304430623,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1797304434851,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 302
+    },
+    {
+      "t": 1797304439617,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 440
+    },
+    {
+      "t": 1797304440194,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1797304447309,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1797304451590,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1797304451748,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000006",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50,
+      "routine": true
+    },
+    {
+      "t": 1797304451924,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 161
+    },
+    {
+      "t": 1797304452253,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1797304456355,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 57
+    },
+    {
+      "t": 1797304457503,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 38
+    },
+    {
+      "t": 1797304463302,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1797304488165,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1797304488383,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1797304488513,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1797304498479,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 277
+    },
+    {
+      "t": 1797304498773,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 247
+    },
+    {
+      "t": 1797304499139,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 233
+    },
+    {
+      "t": 1797304499402,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 227
+    },
+    {
+      "t": 1797304499642,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 374
+    },
+    {
+      "t": 1797304500207,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 212
+    },
+    {
+      "t": 1797304501684,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 134
+    },
+    {
+      "t": 1797304501883,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 176
+    },
+    {
+      "t": 1797304502118,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 195
+    },
+    {
+      "t": 1797304502351,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 188
+    },
+    {
+      "t": 1797304502582,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 173
+    },
+    {
+      "t": 1797304502786,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 322,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1797304503186,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 303
+    },
+    {
+      "t": 1797304503654,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 509
+    },
+    {
+      "t": 1797304505132,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 224
+    },
+    {
+      "t": 1797304508444,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1797304508617,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000006",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53,
+      "routine": true
+    },
+    {
+      "t": 1797304508785,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 229
+    },
+    {
+      "t": 1797304509042,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1797304509144,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1797304527772,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1797304564755,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 243
+    },
+    {
+      "t": 1797304567196,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1797304567365,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000006",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39,
+      "routine": true
+    },
+    {
+      "t": 1797304567499,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 217
+    },
+    {
+      "t": 1797304567757,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1797304567869,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1797304574958,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 258
+    },
+    {
+      "t": 1797304579879,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 483
+    },
+    {
+      "t": 1797304580412,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1797304584314,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1797304585552,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1869,
+        "difficulty_mode": 1
+      },
+      "ms": 278,
+      "field": {
+        "id": 1869,
+        "name": "Token Challenge We're Hair to Kill"
+      }
+    },
+    {
+      "t": 1797304585917,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1869,
+        "difficulty_mode": 1
+      },
+      "ms": 231,
+      "field": {
+        "id": 1869,
+        "name": "Token Challenge We're Hair to Kill"
+      }
+    },
+    {
+      "t": 1797304590634,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 228
+    },
+    {
+      "t": 1797304599293,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 260
+    },
+    {
+      "t": 1797304601657,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 152
+    },
+    {
+      "t": 1797304614048,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72946,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 255,
+      "field": {
+        "id": 1869,
+        "name": "Token Challenge We're Hair to Kill"
+      }
+    },
+    {
+      "t": 1797304650644,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 606
+    },
+    {
+      "t": 1797304661164,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 219
+    },
+    {
+      "t": 1797304679399,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 324
+    },
+    {
+      "t": 1797304681973,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1797304688172,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1797304688366,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 237
+    },
+    {
+      "t": 1797304710986,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1797304711139,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000006",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44,
+      "routine": true
+    },
+    {
+      "t": 1797304711297,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 206
+    },
+    {
+      "t": 1797304711524,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 51
+    },
+    {
+      "t": 1797304711633,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.14-12.25.27PM-debug.log",
+    "bytes": 908919,
+    "cut": false
+  },
+  "reported_by": "xhardlynormal",
+  "install_id": "3s8AQB5V",
+  "report_id": "20261215-032003-a849bd"
+}
