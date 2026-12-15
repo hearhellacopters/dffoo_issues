@@ -1,0 +1,1128 @@
+{
+  "v": 1,
+  "sent_at": 1797332492985,
+  "title": "Boost missing",
+  "description": "Cloud is boosted in all the battles on Maladay's Chasm 2 except for Maladay's Chasm 2: Catalyst",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "wrong_data",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 397,
+    "name": "Summer's Chasm 2: Catalyst"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 113,
+    "party": [
+      {
+        "id": 1,
+        "name": "Cloud Strife"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 3"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.6"
+    },
+    "server_version": "0.0.6",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.9"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": true,
+    "log_level": "debug",
+    "uptime_minutes": 249,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 3",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [7.36.00] resource html: no page /resource/html/chara_total_power/chara_total_power.html, answered the placeholder."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797331318150,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1797331333252,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 903
+    },
+    {
+      "t": 1797331334163,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1797331340732,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 393,
+        "difficulty_mode": 1
+      },
+      "ms": 592,
+      "field": {
+        "id": 393,
+        "name": "Summer's Chasm 1: Rising"
+      }
+    },
+    {
+      "t": 1797331341195,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 393,
+        "difficulty_mode": 1
+      },
+      "ms": 689,
+      "field": {
+        "id": 393,
+        "name": "Summer's Chasm 1: Rising"
+      }
+    },
+    {
+      "t": 1797331359060,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11,
+        "ins_weapon_id": 100002486,
+        "ins_guard_id": 100002547,
+        "ins_skin_id": 100002055,
+        "favorite_num": 0,
+        "weapon_skin_id": 4810,
+        "decoration_skin_id": -1
+      },
+      "ms": 449
+    },
+    {
+      "t": 1797331362640,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 146
+    },
+    {
+      "t": 1797331368652,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 9009,
+        "party_num": 4,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 619,
+      "field": {
+        "id": 393,
+        "name": "Summer's Chasm 1: Rising"
+      }
+    },
+    {
+      "t": 1797331407895,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1036
+    },
+    {
+      "t": 1797331412405,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 409
+    },
+    {
+      "t": 1797331427141,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 518
+    },
+    {
+      "t": 1797331429993,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1797331460459,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 151
+    },
+    {
+      "t": 1797331463861,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 9010,
+        "party_num": 4,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 592,
+      "field": {
+        "id": 393,
+        "name": "Summer's Chasm 1: Rising"
+      }
+    },
+    {
+      "t": 1797331503241,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1090
+    },
+    {
+      "t": 1797331507729,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 351
+    },
+    {
+      "t": 1797331521640,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 501
+    },
+    {
+      "t": 1797331524408,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 67
+    },
+    {
+      "t": 1797331530916,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 130
+    },
+    {
+      "t": 1797331534645,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 9011,
+        "party_num": 4,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 535,
+      "field": {
+        "id": 393,
+        "name": "Summer's Chasm 1: Rising"
+      }
+    },
+    {
+      "t": 1797331573618,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1043
+    },
+    {
+      "t": 1797331578107,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 373
+    },
+    {
+      "t": 1797331594509,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 501
+    },
+    {
+      "t": 1797331597252,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1797331607049,
+      "kind": "api",
+      "endpoint": "quest_get_photon_authkey",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1797331607104,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 497
+    },
+    {
+      "t": 1797331608295,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 83
+    },
+    {
+      "t": 1797331617266,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 4,
+        "current_six_party_num": 0
+      },
+      "ms": 391
+    },
+    {
+      "t": 1797331617590,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 9012
+      },
+      "ms": 126,
+      "field": {
+        "id": 393,
+        "name": "Summer's Chasm 1: Rising"
+      }
+    },
+    {
+      "t": 1797331617891,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 132
+    },
+    {
+      "t": 1797331619306,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 9012,
+        "party_num": 4,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 543,
+      "field": {
+        "id": 393,
+        "name": "Summer's Chasm 1: Rising"
+      }
+    },
+    {
+      "t": 1797331763490,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1091
+    },
+    {
+      "t": 1797331767976,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 458
+    },
+    {
+      "t": 1797331798550,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 604
+    },
+    {
+      "t": 1797331801775,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1797331802155,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 393,
+        "difficulty_mode": 1
+      },
+      "ms": 682,
+      "field": {
+        "id": 393,
+        "name": "Summer's Chasm 1: Rising"
+      }
+    },
+    {
+      "t": 1797331802684,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 393,
+        "difficulty_mode": 1
+      },
+      "ms": 644,
+      "field": {
+        "id": 393,
+        "name": "Summer's Chasm 1: Rising"
+      }
+    },
+    {
+      "t": 1797331805860,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1019
+    },
+    {
+      "t": 1797331806816,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 119
+    },
+    {
+      "t": 1797331811568,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 392,
+        "difficulty_mode": 1
+      },
+      "ms": 621,
+      "field": {
+        "id": 392,
+        "name": "Summer's Chasm 1: Pitch"
+      }
+    },
+    {
+      "t": 1797331811987,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 392,
+        "difficulty_mode": 1
+      },
+      "ms": 692,
+      "field": {
+        "id": 392,
+        "name": "Summer's Chasm 1: Pitch"
+      }
+    },
+    {
+      "t": 1797331818102,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 227
+    },
+    {
+      "t": 1797331831080,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 9004,
+        "party_num": 4,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 585,
+      "field": {
+        "id": 392,
+        "name": "Summer's Chasm 1: Pitch"
+      }
+    },
+    {
+      "t": 1797331883723,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1152
+    },
+    {
+      "t": 1797331888220,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 395
+    },
+    {
+      "t": 1797331915524,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 604
+    },
+    {
+      "t": 1797331918279,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1797331928833,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 144
+    },
+    {
+      "t": 1797331932895,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 9005,
+        "party_num": 4,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 582,
+      "field": {
+        "id": 392,
+        "name": "Summer's Chasm 1: Pitch"
+      }
+    },
+    {
+      "t": 1797331985040,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1130
+    },
+    {
+      "t": 1797331989535,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 479
+    },
+    {
+      "t": 1797332004260,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 533
+    },
+    {
+      "t": 1797332007001,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1797332019034,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 139
+    },
+    {
+      "t": 1797332023298,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 9006,
+        "party_num": 4,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 546,
+      "field": {
+        "id": 392,
+        "name": "Summer's Chasm 1: Pitch"
+      }
+    },
+    {
+      "t": 1797332075787,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1039
+    },
+    {
+      "t": 1797332080284,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 419
+    },
+    {
+      "t": 1797332094983,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 582
+    },
+    {
+      "t": 1797332097919,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 65
+    },
+    {
+      "t": 1797332106385,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 163
+    },
+    {
+      "t": 1797332110531,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 9007,
+        "party_num": 4,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 619,
+      "field": {
+        "id": 392,
+        "name": "Summer's Chasm 1: Pitch"
+      }
+    },
+    {
+      "t": 1797332196872,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1420
+    },
+    {
+      "t": 1797332201387,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 397
+    },
+    {
+      "t": 1797332216876,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 702
+    },
+    {
+      "t": 1797332220593,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 94
+    },
+    {
+      "t": 1797332220950,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 392,
+        "difficulty_mode": 1
+      },
+      "ms": 872,
+      "field": {
+        "id": 392,
+        "name": "Summer's Chasm 1: Pitch"
+      }
+    },
+    {
+      "t": 1797332221653,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 392,
+        "difficulty_mode": 1
+      },
+      "ms": 843,
+      "field": {
+        "id": 392,
+        "name": "Summer's Chasm 1: Pitch"
+      }
+    },
+    {
+      "t": 1797332259830,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1495
+    },
+    {
+      "t": 1797332261218,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 226
+    },
+    {
+      "t": 1797332266653,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 397,
+        "difficulty_mode": 1
+      },
+      "ms": 644,
+      "field": {
+        "id": 397,
+        "name": "Summer's Chasm 2: Catalyst"
+      }
+    },
+    {
+      "t": 1797332267149,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 397,
+        "difficulty_mode": 1
+      },
+      "ms": 720,
+      "field": {
+        "id": 397,
+        "name": "Summer's Chasm 2: Catalyst"
+      }
+    },
+    {
+      "t": 1797332325698,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1128
+    },
+    {
+      "t": 1797332326739,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 177
+    },
+    {
+      "t": 1797332330182,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 396,
+        "difficulty_mode": 1
+      },
+      "ms": 900,
+      "field": {
+        "id": 396,
+        "name": "Summer's Chasm 2: Rising"
+      }
+    },
+    {
+      "t": 1797332330883,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 396,
+        "difficulty_mode": 1
+      },
+      "ms": 796,
+      "field": {
+        "id": 396,
+        "name": "Summer's Chasm 2: Rising"
+      }
+    },
+    {
+      "t": 1797332348542,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 3,
+        "current_six_party_num": 0
+      },
+      "ms": 445
+    },
+    {
+      "t": 1797332389318,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1126
+    },
+    {
+      "t": 1797332390345,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 180
+    },
+    {
+      "t": 1797332397387,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 397,
+        "difficulty_mode": 1
+      },
+      "ms": 527,
+      "field": {
+        "id": 397,
+        "name": "Summer's Chasm 2: Catalyst"
+      }
+    },
+    {
+      "t": 1797332397802,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 397,
+        "difficulty_mode": 1
+      },
+      "ms": 651,
+      "field": {
+        "id": 397,
+        "name": "Summer's Chasm 2: Catalyst"
+      }
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.15-4.15.34PM-debug.log",
+    "bytes": 336780,
+    "cut": false
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20261215-110134-393cd3"
+}
