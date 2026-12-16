@@ -1,0 +1,1140 @@
+{
+  "v": 1,
+  "sent_at": 1797421206021,
+  "title": "Wave 4 Formation",
+  "description": "Same issue as the last one just a bit to close.",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "visual",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 468,
+    "name": "Blockade of the Ancient Mechs: Pitch"
+  },
+  "quest_id": 42504,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 170,
+    "party": [
+      {
+        "id": 8,
+        "name": "Hope Estheim"
+      }
+    ],
+    "open_quest": {
+      "quest_id": 42504,
+      "field_id": 468,
+      "difficulty_mode": 1
+    }
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 3"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.6"
+    },
+    "server_version": "0.0.6",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.9"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 323,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 3",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1797420039362,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 671
+    },
+    {
+      "t": 1797420043007,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1797420043399,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 466,
+        "difficulty_mode": 1
+      },
+      "ms": 858,
+      "field": {
+        "id": 466,
+        "name": "Blockade of the Ancient Mechs: Catalyst"
+      }
+    },
+    {
+      "t": 1797420044024,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 466,
+        "difficulty_mode": 1
+      },
+      "ms": 978,
+      "field": {
+        "id": 466,
+        "name": "Blockade of the Ancient Mechs: Catalyst"
+      }
+    },
+    {
+      "t": 1797420066982,
+      "kind": "api",
+      "endpoint": "useritem_set_crystal_passive_ability",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 596
+    },
+    {
+      "t": 1797420088983,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 8,
+        "ins_weapon_id": 100004102,
+        "ins_guard_id": 100004133,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 705,
+        "decoration_skin_id": -1
+      },
+      "ms": 679
+    },
+    {
+      "t": 1797420120898,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 633
+    },
+    {
+      "t": 1797420130671,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 533
+    },
+    {
+      "t": 1797420132931,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 200
+    },
+    {
+      "t": 1797420140422,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42495,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 900,
+      "field": {
+        "id": 466,
+        "name": "Blockade of the Ancient Mechs: Catalyst"
+      }
+    },
+    {
+      "t": 1797420197115,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1200
+    },
+    {
+      "t": 1797420207666,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 469
+    },
+    {
+      "t": 1797420223963,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 623
+    },
+    {
+      "t": 1797420227027,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 62
+    },
+    {
+      "t": 1797420237019,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 162
+    },
+    {
+      "t": 1797420241199,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42496,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 893,
+      "field": {
+        "id": 466,
+        "name": "Blockade of the Ancient Mechs: Catalyst"
+      }
+    },
+    {
+      "t": 1797420291184,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1195
+    },
+    {
+      "t": 1797420301714,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 441
+    },
+    {
+      "t": 1797420316074,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 472
+    },
+    {
+      "t": 1797420318599,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1797420325217,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 102
+    },
+    {
+      "t": 1797420328292,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42497,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 585,
+      "field": {
+        "id": 466,
+        "name": "Blockade of the Ancient Mechs: Catalyst"
+      }
+    },
+    {
+      "t": 1797420376598,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1351
+    },
+    {
+      "t": 1797420387127,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 535
+    },
+    {
+      "t": 1797420402607,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 669
+    },
+    {
+      "t": 1797420405521,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1797420405911,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 466,
+        "difficulty_mode": 1
+      },
+      "ms": 1068,
+      "field": {
+        "id": 466,
+        "name": "Blockade of the Ancient Mechs: Catalyst"
+      }
+    },
+    {
+      "t": 1797420406755,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 466,
+        "difficulty_mode": 1
+      },
+      "ms": 817,
+      "field": {
+        "id": 466,
+        "name": "Blockade of the Ancient Mechs: Catalyst"
+      }
+    },
+    {
+      "t": 1797420412439,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 982
+    },
+    {
+      "t": 1797420413328,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 174
+    },
+    {
+      "t": 1797420417910,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 467,
+        "difficulty_mode": 1
+      },
+      "ms": 562,
+      "field": {
+        "id": 467,
+        "name": "Blockade of the Ancient Mechs: Rising"
+      }
+    },
+    {
+      "t": 1797420418360,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 467,
+        "difficulty_mode": 1
+      },
+      "ms": 609,
+      "field": {
+        "id": 467,
+        "name": "Blockade of the Ancient Mechs: Rising"
+      }
+    },
+    {
+      "t": 1797420423195,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 111
+    },
+    {
+      "t": 1797420426751,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42499,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 615,
+      "field": {
+        "id": 467,
+        "name": "Blockade of the Ancient Mechs: Rising"
+      }
+    },
+    {
+      "t": 1797420491806,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1301
+    },
+    {
+      "t": 1797420502335,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 491
+    },
+    {
+      "t": 1797420517556,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 630
+    },
+    {
+      "t": 1797420520688,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 61
+    },
+    {
+      "t": 1797420529665,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1096
+    },
+    {
+      "t": 1797420530650,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 172
+    },
+    {
+      "t": 1797420534301,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 466,
+        "difficulty_mode": 1
+      },
+      "ms": 924,
+      "field": {
+        "id": 466,
+        "name": "Blockade of the Ancient Mechs: Catalyst"
+      }
+    },
+    {
+      "t": 1797420535034,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 466,
+        "difficulty_mode": 1
+      },
+      "ms": 849,
+      "field": {
+        "id": 466,
+        "name": "Blockade of the Ancient Mechs: Catalyst"
+      }
+    },
+    {
+      "t": 1797420543824,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1212
+    },
+    {
+      "t": 1797420544897,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 212
+    },
+    {
+      "t": 1797420547211,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 467,
+        "difficulty_mode": 1
+      },
+      "ms": 714,
+      "field": {
+        "id": 467,
+        "name": "Blockade of the Ancient Mechs: Rising"
+      }
+    },
+    {
+      "t": 1797420547761,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 467,
+        "difficulty_mode": 1
+      },
+      "ms": 769,
+      "field": {
+        "id": 467,
+        "name": "Blockade of the Ancient Mechs: Rising"
+      }
+    },
+    {
+      "t": 1797420553822,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 183
+    },
+    {
+      "t": 1797420557170,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42499,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 741,
+      "field": {
+        "id": 467,
+        "name": "Blockade of the Ancient Mechs: Rising"
+      }
+    },
+    {
+      "t": 1797420701117,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1232
+    },
+    {
+      "t": 1797420711657,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 626
+    },
+    {
+      "t": 1797420722325,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 575
+    },
+    {
+      "t": 1797420725660,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 64
+    },
+    {
+      "t": 1797420734020,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 189
+    },
+    {
+      "t": 1797420737750,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42500,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 840,
+      "field": {
+        "id": 467,
+        "name": "Blockade of the Ancient Mechs: Rising"
+      }
+    },
+    {
+      "t": 1797420799801,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1330
+    },
+    {
+      "t": 1797420810316,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 596
+    },
+    {
+      "t": 1797420824782,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 565
+    },
+    {
+      "t": 1797420827555,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 72
+    },
+    {
+      "t": 1797420834441,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 127
+    },
+    {
+      "t": 1797420842911,
+      "kind": "api",
+      "endpoint": "useritem_set_crystal_passive_ability",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 586
+    },
+    {
+      "t": 1797420846701,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 8,
+        "ins_weapon_id": 100004102,
+        "ins_guard_id": 100004133,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 705,
+        "decoration_skin_id": -1
+      },
+      "ms": 570
+    },
+    {
+      "t": 1797420850192,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42501,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 863,
+      "field": {
+        "id": 467,
+        "name": "Blockade of the Ancient Mechs: Rising"
+      }
+    },
+    {
+      "t": 1797420917408,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1552
+    },
+    {
+      "t": 1797420927957,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 463
+    },
+    {
+      "t": 1797420973312,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 502
+    },
+    {
+      "t": 1797420975845,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1797420976213,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 467,
+        "difficulty_mode": 1
+      },
+      "ms": 665,
+      "field": {
+        "id": 467,
+        "name": "Blockade of the Ancient Mechs: Rising"
+      }
+    },
+    {
+      "t": 1797420976713,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 467,
+        "difficulty_mode": 1
+      },
+      "ms": 779,
+      "field": {
+        "id": 467,
+        "name": "Blockade of the Ancient Mechs: Rising"
+      }
+    },
+    {
+      "t": 1797420989209,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 107
+    },
+    {
+      "t": 1797420993222,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42502,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 623,
+      "field": {
+        "id": 467,
+        "name": "Blockade of the Ancient Mechs: Rising"
+      }
+    },
+    {
+      "t": 1797421036249,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1059
+    },
+    {
+      "t": 1797421046793,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 489
+    },
+    {
+      "t": 1797421059872,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 504
+    },
+    {
+      "t": 1797421062434,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1797421064120,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 124
+    },
+    {
+      "t": 1797421069689,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 905
+    },
+    {
+      "t": 1797421070579,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1797421074009,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 468,
+        "difficulty_mode": 1
+      },
+      "ms": 635,
+      "field": {
+        "id": 468,
+        "name": "Blockade of the Ancient Mechs: Pitch"
+      }
+    },
+    {
+      "t": 1797421074527,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 468,
+        "difficulty_mode": 1
+      },
+      "ms": 601,
+      "field": {
+        "id": 468,
+        "name": "Blockade of the Ancient Mechs: Pitch"
+      }
+    },
+    {
+      "t": 1797421091779,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42504,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 662,
+      "field": {
+        "id": 468,
+        "name": "Blockade of the Ancient Mechs: Pitch"
+      }
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.16-3.37.31PM-debug.log",
+    "bytes": 649997,
+    "cut": false
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20261216-114007-d1cc8c"
+}
