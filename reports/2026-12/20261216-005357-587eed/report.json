@@ -1,0 +1,1108 @@
+{
+  "v": 1,
+  "sent_at": 1797382435133,
+  "title": "Event 26",
+  "description": "It seems whatever event 26 was on the event selector does not exist. I tried looking but I can't seem to find which event it is that is missing there.",
+  "expected": "",
+  "steps": "",
+  "area": "other",
+  "problem": "stuck",
+  "frequency": "",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 151,
+    "party": [
+      {
+        "id": 187,
+        "name": "Rufus Shinra"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 3"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.6"
+    },
+    "server_version": "0.0.6",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.9"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": true,
+    "log_level": "debug",
+    "uptime_minutes": 50,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 3",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1797380654526,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 82
+    },
+    {
+      "t": 1797380660846,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 7,
+        "current_six_party_num": 0
+      },
+      "ms": 474
+    },
+    {
+      "t": 1797380661204,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30539
+      },
+      "ms": 174,
+      "field": {
+        "id": 558,
+        "name": "Beach Bash 2"
+      }
+    },
+    {
+      "t": 1797380661562,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 142
+    },
+    {
+      "t": 1797380662228,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30539,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 698,
+      "field": {
+        "id": 558,
+        "name": "Beach Bash 2"
+      }
+    },
+    {
+      "t": 1797380887878,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1623
+    },
+    {
+      "t": 1797380910380,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 574
+    },
+    {
+      "t": 1797380913551,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 98
+    },
+    {
+      "t": 1797380913924,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 558,
+        "difficulty_mode": 1
+      },
+      "ms": 774,
+      "field": {
+        "id": 558,
+        "name": "Beach Bash 2"
+      }
+    },
+    {
+      "t": 1797380914515,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 558,
+        "difficulty_mode": 1
+      },
+      "ms": 749,
+      "field": {
+        "id": 558,
+        "name": "Beach Bash 2"
+      }
+    },
+    {
+      "t": 1797380925012,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 188
+    },
+    {
+      "t": 1797380928368,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30540,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 875,
+      "field": {
+        "id": 558,
+        "name": "Beach Bash 2"
+      }
+    },
+    {
+      "t": 1797381009648,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1281
+    },
+    {
+      "t": 1797381032423,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 632
+    },
+    {
+      "t": 1797381035230,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1797381043901,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 153
+    },
+    {
+      "t": 1797381048636,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30541,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 711,
+      "field": {
+        "id": 558,
+        "name": "Beach Bash 2"
+      }
+    },
+    {
+      "t": 1797381113935,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1202
+    },
+    {
+      "t": 1797381137937,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 561
+    },
+    {
+      "t": 1797381140693,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 61
+    },
+    {
+      "t": 1797381153040,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1118
+    },
+    {
+      "t": 1797381154079,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 158
+    },
+    {
+      "t": 1797381165050,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 559,
+        "difficulty_mode": 1
+      },
+      "ms": 688,
+      "field": {
+        "id": 559,
+        "name": "Beach Bash Extra [Co-Op]"
+      }
+    },
+    {
+      "t": 1797381165562,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 559,
+        "difficulty_mode": 1
+      },
+      "ms": 785,
+      "field": {
+        "id": 559,
+        "name": "Beach Bash Extra [Co-Op]"
+      }
+    },
+    {
+      "t": 1797381175205,
+      "kind": "api",
+      "endpoint": "quest_get_photon_authkey",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 57
+    },
+    {
+      "t": 1797381175273,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 527
+    },
+    {
+      "t": 1797381176478,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 101
+    },
+    {
+      "t": 1797381180437,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 7,
+        "current_six_party_num": 0
+      },
+      "ms": 568
+    },
+    {
+      "t": 1797381180887,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30542
+      },
+      "ms": 197,
+      "field": {
+        "id": 559,
+        "name": "Beach Bash Extra [Co-Op]"
+      }
+    },
+    {
+      "t": 1797381181257,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 134
+    },
+    {
+      "t": 1797381182553,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30542,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 658,
+      "field": {
+        "id": 559,
+        "name": "Beach Bash Extra [Co-Op]"
+      }
+    },
+    {
+      "t": 1797381201163,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1346
+    },
+    {
+      "t": 1797381221756,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 576
+    },
+    {
+      "t": 1797381224469,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 59
+    },
+    {
+      "t": 1797381228507,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1166
+    },
+    {
+      "t": 1797381229640,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 98
+    },
+    {
+      "t": 1797381236135,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 398,
+        "difficulty_mode": 1
+      },
+      "ms": 688,
+      "field": {
+        "id": 398,
+        "name": "Beasts of the Ice Cave"
+      }
+    },
+    {
+      "t": 1797381236636,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 398,
+        "difficulty_mode": 1
+      },
+      "ms": 737,
+      "field": {
+        "id": 398,
+        "name": "Beasts of the Ice Cave"
+      }
+    },
+    {
+      "t": 1797381244147,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 165
+    },
+    {
+      "t": 1797381248025,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11332,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 619,
+      "field": {
+        "id": 398,
+        "name": "Beasts of the Ice Cave"
+      }
+    },
+    {
+      "t": 1797381281017,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1145
+    },
+    {
+      "t": 1797381309247,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 546
+    },
+    {
+      "t": 1797381311809,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 58
+    },
+    {
+      "t": 1797381320032,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 142
+    },
+    {
+      "t": 1797381323274,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11334,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 666,
+      "field": {
+        "id": 398,
+        "name": "Beasts of the Ice Cave"
+      }
+    },
+    {
+      "t": 1797381397967,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1149
+    },
+    {
+      "t": 1797381418498,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 528
+    },
+    {
+      "t": 1797381421166,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 118
+    },
+    {
+      "t": 1797381434372,
+      "kind": "api",
+      "endpoint": "quest_get_photon_authkey",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1797381434428,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 529
+    },
+    {
+      "t": 1797381435610,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 85
+    },
+    {
+      "t": 1797381439158,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 7,
+        "current_six_party_num": 0
+      },
+      "ms": 503
+    },
+    {
+      "t": 1797381439555,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11333
+      },
+      "ms": 184,
+      "field": {
+        "id": 398,
+        "name": "Beasts of the Ice Cave"
+      }
+    },
+    {
+      "t": 1797381439916,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 129
+    },
+    {
+      "t": 1797381440961,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11333,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 716,
+      "field": {
+        "id": 398,
+        "name": "Beasts of the Ice Cave"
+      }
+    },
+    {
+      "t": 1797381461896,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1153
+    },
+    {
+      "t": 1797381484415,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 534
+    },
+    {
+      "t": 1797381487023,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1797381558151,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 6,
+        "current_six_party_num": 0
+      },
+      "ms": 399
+    },
+    {
+      "t": 1797381558464,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 212
+    },
+    {
+      "t": 1797381563702,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11335,
+        "party_num": 6,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 573,
+      "field": {
+        "id": 398,
+        "name": "Beasts of the Ice Cave"
+      }
+    },
+    {
+      "t": 1797381676904,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1474
+    },
+    {
+      "t": 1797381698092,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 680
+    },
+    {
+      "t": 1797381701470,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 101
+    },
+    {
+      "t": 1797381701850,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 398,
+        "difficulty_mode": 1
+      },
+      "ms": 705,
+      "field": {
+        "id": 398,
+        "name": "Beasts of the Ice Cave"
+      }
+    },
+    {
+      "t": 1797381702383,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 398,
+        "difficulty_mode": 1
+      },
+      "ms": 733,
+      "field": {
+        "id": 398,
+        "name": "Beasts of the Ice Cave"
+      }
+    },
+    {
+      "t": 1797381706681,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1075
+    },
+    {
+      "t": 1797381707778,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 67
+    },
+    {
+      "t": 1797381709829,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 982
+    },
+    {
+      "t": 1797381709842,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2188
+    },
+    {
+      "t": 1797381714895,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 889
+    },
+    {
+      "t": 1797381745833,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 63
+    },
+    {
+      "t": 1797381745959,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55,
+      "routine": true
+    },
+    {
+      "t": 1797381746074,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 666
+    },
+    {
+      "t": 1797381746565,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 251
+    },
+    {
+      "t": 1797381746643,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 239
+    },
+    {
+      "t": 1797381748062,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 63
+    },
+    {
+      "t": 1797381749260,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 46
+    },
+    {
+      "t": 1797382021195,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 88
+    },
+    {
+      "t": 1797382023290,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 58
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.16-9.03.53AM-debug.log",
+    "bytes": 130360,
+    "cut": false
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20261216-005357-587eed"
+}
