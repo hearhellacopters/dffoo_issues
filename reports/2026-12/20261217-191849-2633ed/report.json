@@ -1,0 +1,1101 @@
+{
+  "v": 1,
+  "sent_at": 1797535127886,
+  "title": "Centaurion reign raid",
+  "description": "Centaurion reign all 0 on lufenia only",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "wrong_data",
+  "frequency": "always",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000003",
+    "nickname": "ramza",
+    "rank": 372,
+    "party": [
+      {
+        "id": 7,
+        "name": "Lightning"
+      },
+      {
+        "id": 52,
+        "name": "Vincent Valentine"
+      },
+      {
+        "id": 53,
+        "name": "Zack Fair"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 3"
+  },
+  "server": {
+    "install_id": "aXLruTNr",
+    "tester": "ramza9745",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26200",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+      "cores": 24,
+      "memory_gb": 31,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.6"
+    },
+    "server_version": "0.0.6",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.8"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": true,
+    "log_level": "debug",
+    "uptime_minutes": 2006,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 3",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [11.59.06] Session 0a0100l4Wtz8m0XCCDp0g8Nx from <address> answered 2003 on /api/quest/world.api.",
+      "[warn] [1.16.15] Account with player_id 100000000 has no basic info. Account wasn't created correctly.",
+      "[warn] [1.16.15] Read of user_data on player_id #100000000 which has no account.",
+      "[warn] [1.16.15] Account with player_id 100000001 has no basic info. Account wasn't created correctly.",
+      "[warn] [1.16.15] Read of user_data on player_id #100000001 which has no account.",
+      "[warn] [1.16.15] Account with player_id 100000005 has no basic info. Account wasn't created correctly.",
+      "[warn] [1.16.15] Read of user_data on player_id #100000005 which has no account.",
+      "[warn] [1.16.15] Account with player_id 100000006 has no basic info. Account wasn't created correctly.",
+      "[warn] [1.16.15] Read of user_data on player_id #100000006 which has no account.",
+      "[warn] [1.16.24] Account with player_id 100000000 has no basic info. Account wasn't created correctly.",
+      "[warn] [1.16.24] Read of user_data on player_id #100000000 which has no account.",
+      "[warn] [1.16.24] Account with player_id 100000001 has no basic info. Account wasn't created correctly.",
+      "[warn] [1.16.24] Read of user_data on player_id #100000001 which has no account.",
+      "[warn] [1.16.24] Account with player_id 100000005 has no basic info. Account wasn't created correctly.",
+      "[warn] [1.16.24] Read of user_data on player_id #100000005 which has no account.",
+      "[warn] [1.16.24] Account with player_id 100000006 has no basic info. Account wasn't created correctly.",
+      "[warn] [1.16.24] Read of user_data on player_id #100000006 which has no account."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797534176306,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 107
+    },
+    {
+      "t": 1797534270595,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 125
+    },
+    {
+      "t": 1797534273613,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 72
+    },
+    {
+      "t": 1797534282524,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 77
+    },
+    {
+      "t": 1797534286269,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 48354,
+        "party_num": 8,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 212,
+      "field": {
+        "id": 482,
+        "name": "Centaurion's Reign – Tyrant Raid"
+      }
+    },
+    {
+      "t": 1797534425656,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 331
+    },
+    {
+      "t": 1797534436210,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 135
+    },
+    {
+      "t": 1797534461497,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 179
+    },
+    {
+      "t": 1797534464524,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1797534464890,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 482,
+        "difficulty_mode": 1
+      },
+      "ms": 215,
+      "field": {
+        "id": 482,
+        "name": "Centaurion's Reign – Tyrant Raid"
+      }
+    },
+    {
+      "t": 1797534465285,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 482,
+        "difficulty_mode": 1
+      },
+      "ms": 145,
+      "field": {
+        "id": 482,
+        "name": "Centaurion's Reign – Tyrant Raid"
+      }
+    },
+    {
+      "t": 1797534480845,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 57
+    },
+    {
+      "t": 1797534487507,
+      "kind": "api",
+      "endpoint": "useritem_set_crystal_passive_ability",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 155
+    },
+    {
+      "t": 1797534488499,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 7,
+        "ins_weapon_id": 100007078,
+        "ins_guard_id": 100011246,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 136
+    },
+    {
+      "t": 1797534491677,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 7,
+        "ins_weapon_id": 100007078,
+        "ins_guard_id": 100011246,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 97
+    },
+    {
+      "t": 1797534493230,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 7,
+        "ins_weapon_id": 100007078,
+        "ins_guard_id": 100011246,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 150
+    },
+    {
+      "t": 1797534496782,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 71
+    },
+    {
+      "t": 1797534503072,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 52,
+        "ins_weapon_id": 100007033,
+        "ins_guard_id": 100009548,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 128
+    },
+    {
+      "t": 1797534504477,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 52,
+        "ins_weapon_id": 100007033,
+        "ins_guard_id": 100009548,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 156
+    },
+    {
+      "t": 1797534511061,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 52,
+        "ins_weapon_id": 100007033,
+        "ins_guard_id": 100009548,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 152
+    },
+    {
+      "t": 1797534512408,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 52,
+        "ins_weapon_id": 100007033,
+        "ins_guard_id": 100009548,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 128
+    },
+    {
+      "t": 1797534512763,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1797534519148,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 53,
+        "ins_weapon_id": 100007041,
+        "ins_guard_id": 100011245,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 143
+    },
+    {
+      "t": 1797534520929,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 53,
+        "ins_weapon_id": 100007041,
+        "ins_guard_id": 100011245,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 156
+    },
+    {
+      "t": 1797534523894,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 74
+    },
+    {
+      "t": 1797534527459,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 48355,
+        "party_num": 8,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 160,
+      "field": {
+        "id": 482,
+        "name": "Centaurion's Reign – Tyrant Raid"
+      }
+    },
+    {
+      "t": 1797534751308,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 294
+    },
+    {
+      "t": 1797534761943,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 87
+    },
+    {
+      "t": 1797534809281,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1797534809536,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1797534809758,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1797534821028,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 203
+    },
+    {
+      "t": 1797534821340,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 163
+    },
+    {
+      "t": 1797534822193,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 104
+    },
+    {
+      "t": 1797534822428,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 133
+    },
+    {
+      "t": 1797534822722,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 158
+    },
+    {
+      "t": 1797534823432,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 103
+    },
+    {
+      "t": 1797534824154,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 116
+    },
+    {
+      "t": 1797534824377,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 114
+    },
+    {
+      "t": 1797534824612,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 152
+    },
+    {
+      "t": 1797534824908,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 120
+    },
+    {
+      "t": 1797534825147,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 113
+    },
+    {
+      "t": 1797534825347,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 125,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1797534825659,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 136
+    },
+    {
+      "t": 1797534826048,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 332
+    },
+    {
+      "t": 1797534827244,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 116
+    },
+    {
+      "t": 1797534828578,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 136
+    },
+    {
+      "t": 1797534830645,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1797534830922,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18,
+      "routine": true
+    },
+    {
+      "t": 1797534831142,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 128
+    },
+    {
+      "t": 1797534831453,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1797534831684,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1797534835158,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 113
+    },
+    {
+      "t": 1797534839506,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 245
+    },
+    {
+      "t": 1797534840054,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1797534843744,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 482,
+        "difficulty_mode": 1
+      },
+      "ms": 145,
+      "field": {
+        "id": 482,
+        "name": "Centaurion's Reign – Tyrant Raid"
+      }
+    },
+    {
+      "t": 1797534844045,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 482,
+        "difficulty_mode": 1
+      },
+      "ms": 150,
+      "field": {
+        "id": 482,
+        "name": "Centaurion's Reign – Tyrant Raid"
+      }
+    },
+    {
+      "t": 1797534847736,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 68
+    },
+    {
+      "t": 1797534853718,
+      "kind": "api",
+      "endpoint": "quest_get_photon_authkey",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1797534853766,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 114
+    },
+    {
+      "t": 1797534856667,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 43
+    },
+    {
+      "t": 1797534863675,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 8,
+        "current_six_party_num": 0
+      },
+      "ms": 122
+    },
+    {
+      "t": 1797534863913,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 48353
+      },
+      "ms": 15,
+      "field": {
+        "id": 482,
+        "name": "Centaurion's Reign – Tyrant Raid"
+      }
+    },
+    {
+      "t": 1797534864322,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1797534864601,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1797534865799,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 48353,
+        "party_num": 8,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 188,
+      "field": {
+        "id": 482,
+        "name": "Centaurion's Reign – Tyrant Raid"
+      }
+    },
+    {
+      "t": 1797534923032,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 313
+    },
+    {
+      "t": 1797534954054,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 191
+    },
+    {
+      "t": 1797534957453,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 59
+    },
+    {
+      "t": 1797534967156,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1797534967423,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26,
+      "routine": true
+    },
+    {
+      "t": 1797534967637,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 117
+    },
+    {
+      "t": 1797534968218,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1797534969811,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1797534973744,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1797534975028,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 16
+    },
+    {
+      "t": 1797535011087,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1797535012440,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 233
+    },
+    {
+      "t": 1797535013269,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1797535081228,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.16-3.52.54AM-debug.log",
+    "bytes": 1038003,
+    "cut": true
+  },
+  "reported_by": "ramza9745",
+  "install_id": "aXLruTNr",
+  "report_id": "20261217-191849-2633ed"
+}
