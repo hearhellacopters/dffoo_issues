@@ -1,0 +1,1133 @@
+{
+  "v": 1,
+  "sent_at": 1797515998867,
+  "title": "Formation error",
+  "description": "Wave 3 formation",
+  "expected": "",
+  "steps": "",
+  "area": "other",
+  "problem": "other",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 793,
+    "name": "Operation Airborne Interception: Rising"
+  },
+  "quest_id": 49830,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 225,
+    "party": [
+      {
+        "id": 58,
+        "name": "Cyan Garamonde"
+      },
+      {
+        "id": 55,
+        "name": "Thancred"
+      },
+      {
+        "id": 125,
+        "name": "Ultimecia"
+      }
+    ],
+    "open_quest": {
+      "quest_id": 49830,
+      "field_id": 793,
+      "difficulty_mode": 1
+    }
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 3"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.6"
+    },
+    "server_version": "0.0.6",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.9"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 286,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 3",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "JP 1.82.0 Android client, update 3",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [8.59.42] JSON API data did NOT pass validation.",
+      "[warn] [8.59.42] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [8.59.42] must have required property 'ins_id'",
+      "[warn] [8.59.59] JSON API data did NOT pass validation.",
+      "[warn] [8.59.59] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [8.59.59] must have required property 'ins_id'",
+      "[warn] [9.00.18] JSON API data did NOT pass validation.",
+      "[warn] [9.00.18] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [9.00.18] must have required property 'ins_id'"
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797514487176,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 501
+    },
+    {
+      "t": 1797514489797,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1797514491370,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 58
+      },
+      "ms": 521
+    },
+    {
+      "t": 1797514497241,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1797514497325,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 485
+    },
+    {
+      "t": 1797514500638,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 308,
+        "eqsi_id": 600727,
+        "count": 10
+      },
+      "ms": 594
+    },
+    {
+      "t": 1797514507603,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41,
+      "routine": true
+    },
+    {
+      "t": 1797514510826,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 572
+    },
+    {
+      "t": 1797514544534,
+      "kind": "api",
+      "endpoint": "useritem_choose_secret_passive",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 58
+      },
+      "ms": 497
+    },
+    {
+      "t": 1797514545610,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50,
+      "routine": true
+    },
+    {
+      "t": 1797514549776,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1797514551549,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 58
+      },
+      "ms": 465
+    },
+    {
+      "t": 1797514562617,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 58
+      },
+      "ms": 647
+    },
+    {
+      "t": 1797514568474,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 58,
+        "summon_id": 50,
+        "board_id": 50,
+        "board_num": 0
+      },
+      "ms": 705
+    },
+    {
+      "t": 1797514578691,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1797514580347,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 58
+      },
+      "ms": 482
+    },
+    {
+      "t": 1797514587044,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 58,
+        "ins_weapon_id": 100005475,
+        "ins_guard_id": 100005472,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 507
+    },
+    {
+      "t": 1797514619788,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 58,
+        "ins_weapon_id": 100005475,
+        "ins_guard_id": 100005472,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 470
+    },
+    {
+      "t": 1797514637719,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 58,
+        "ins_weapon_id": 100005475,
+        "ins_guard_id": 100005472,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2805,
+        "decoration_skin_id": -1
+      },
+      "ms": 482
+    },
+    {
+      "t": 1797514658212,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 58,
+        "ins_weapon_id": 100005475,
+        "ins_guard_id": 100005472,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2805,
+        "decoration_skin_id": -1
+      },
+      "ms": 487
+    },
+    {
+      "t": 1797514666773,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 110
+    },
+    {
+      "t": 1797514671210,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 49824,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 909,
+      "field": {
+        "id": 792,
+        "name": "Operation Airborne Interception: Catalyst"
+      }
+    },
+    {
+      "t": 1797514767667,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1252
+    },
+    {
+      "t": 1797514778182,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 421
+    },
+    {
+      "t": 1797514859850,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 536
+    },
+    {
+      "t": 1797514862557,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1797514862935,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 792,
+        "difficulty_mode": 1
+      },
+      "ms": 777,
+      "field": {
+        "id": 792,
+        "name": "Operation Airborne Interception: Catalyst"
+      }
+    },
+    {
+      "t": 1797514863553,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 792,
+        "difficulty_mode": 1
+      },
+      "ms": 793,
+      "field": {
+        "id": 792,
+        "name": "Operation Airborne Interception: Catalyst"
+      }
+    },
+    {
+      "t": 1797514883594,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 134
+    },
+    {
+      "t": 1797514888376,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 49825,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 860,
+      "field": {
+        "id": 792,
+        "name": "Operation Airborne Interception: Catalyst"
+      }
+    },
+    {
+      "t": 1797514973530,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1205
+    },
+    {
+      "t": 1797514983978,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 452
+    },
+    {
+      "t": 1797515035211,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 617
+    },
+    {
+      "t": 1797515038004,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1797515055391,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 128
+    },
+    {
+      "t": 1797515064258,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 49826,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 761,
+      "field": {
+        "id": 792,
+        "name": "Operation Airborne Interception: Catalyst"
+      }
+    },
+    {
+      "t": 1797515130038,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1166
+    },
+    {
+      "t": 1797515140549,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 451
+    },
+    {
+      "t": 1797515189660,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 499
+    },
+    {
+      "t": 1797515192130,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1797515192480,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 792,
+        "difficulty_mode": 1
+      },
+      "ms": 714,
+      "field": {
+        "id": 792,
+        "name": "Operation Airborne Interception: Catalyst"
+      }
+    },
+    {
+      "t": 1797515192988,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 792,
+        "difficulty_mode": 1
+      },
+      "ms": 798,
+      "field": {
+        "id": 792,
+        "name": "Operation Airborne Interception: Catalyst"
+      }
+    },
+    {
+      "t": 1797515225345,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 146
+    },
+    {
+      "t": 1797515254624,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 49827,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 693,
+      "field": {
+        "id": 792,
+        "name": "Operation Airborne Interception: Catalyst"
+      }
+    },
+    {
+      "t": 1797515307912,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1262
+    },
+    {
+      "t": 1797515318414,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 493
+    },
+    {
+      "t": 1797515330924,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 572
+    },
+    {
+      "t": 1797515333782,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1797515365705,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 961
+    },
+    {
+      "t": 1797515366619,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 102
+    },
+    {
+      "t": 1797515373616,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1137
+    },
+    {
+      "t": 1797515373618,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2264
+    },
+    {
+      "t": 1797515381951,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "mission_id": 1170,
+        "day_id": 0
+      },
+      "ms": 529
+    },
+    {
+      "t": 1797515388903,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 793,
+        "difficulty_mode": 1
+      },
+      "ms": 662,
+      "field": {
+        "id": 793,
+        "name": "Operation Airborne Interception: Rising"
+      }
+    },
+    {
+      "t": 1797515389417,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 793,
+        "difficulty_mode": 1
+      },
+      "ms": 779,
+      "field": {
+        "id": 793,
+        "name": "Operation Airborne Interception: Rising"
+      }
+    },
+    {
+      "t": 1797515398244,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1117
+    },
+    {
+      "t": 1797515398245,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2249
+    },
+    {
+      "t": 1797515474079,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1198
+    },
+    {
+      "t": 1797515475125,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 209
+    },
+    {
+      "t": 1797515639196,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1797515639305,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40,
+      "routine": true
+    },
+    {
+      "t": 1797515639406,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 510
+    },
+    {
+      "t": 1797515639918,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 58
+    },
+    {
+      "t": 1797515639964,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 90
+    },
+    {
+      "t": 1797515645206,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1797515646423,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 38
+    },
+    {
+      "t": 1797515683172,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 633
+    },
+    {
+      "t": 1797515685973,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1797515688621,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 991
+    },
+    {
+      "t": 1797515689619,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1797515693279,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 793,
+        "difficulty_mode": 1
+      },
+      "ms": 733,
+      "field": {
+        "id": 793,
+        "name": "Operation Airborne Interception: Rising"
+      }
+    },
+    {
+      "t": 1797515693817,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 793,
+        "difficulty_mode": 1
+      },
+      "ms": 793,
+      "field": {
+        "id": 793,
+        "name": "Operation Airborne Interception: Rising"
+      }
+    },
+    {
+      "t": 1797515700487,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 113
+    },
+    {
+      "t": 1797515703701,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 49829,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 738,
+      "field": {
+        "id": 793,
+        "name": "Operation Airborne Interception: Rising"
+      }
+    },
+    {
+      "t": 1797515784607,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1364
+    },
+    {
+      "t": 1797515795108,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 482
+    },
+    {
+      "t": 1797515825608,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 477
+    },
+    {
+      "t": 1797515828293,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1797515836832,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 138
+    },
+    {
+      "t": 1797515858926,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 49830,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 703,
+      "field": {
+        "id": 793,
+        "name": "Operation Airborne Interception: Rising"
+      }
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.17-6.14.13PM-debug.log",
+    "bytes": 398895,
+    "cut": false
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20261217-140000-69b59c"
+}
