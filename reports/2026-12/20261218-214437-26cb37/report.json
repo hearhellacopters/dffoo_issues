@@ -1,0 +1,1151 @@
+{
+  "v": 1,
+  "sent_at": 1797630275947,
+  "title": "Weapons and armor max",
+  "description": "Weapons and armor max out at 632/900 after that they get sent to mail till I sell some equipment",
+  "expected": "Equipment should max at 900/900",
+  "steps": "",
+  "area": "party",
+  "problem": "wrong_data",
+  "frequency": "always",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000003",
+    "nickname": "ramza",
+    "rank": 534,
+    "party": [
+      {
+        "id": 36,
+        "name": "Tidus"
+      },
+      {
+        "id": 154,
+        "name": "Reno"
+      },
+      {
+        "id": 40,
+        "name": "Setzer Gabbiani"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 4"
+  },
+  "browser": {
+    "name": "Chrome",
+    "version": "159.0.0.0",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "aXLruTNr",
+    "tester": "ramza9745",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26200",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+      "cores": 24,
+      "memory_gb": 31,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.7"
+    },
+    "server_version": "0.0.7",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.10"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": true,
+    "log_level": "debug",
+    "uptime_minutes": 1121,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 4",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [3.01.13] Req <address>: /api/useritem/set_equipment.api closed before the answer was sent (nothing answered yet, 0 bytes sent, after 3 ms). The client stopped waiting or the connection dropped.",
+      "[warn] [3.01.13] Request time is 16280 ms off the clock skew this account showed (-1570 ms): OLD_REQUEST. A device clock that jumped is learned again by the next handshake.",
+      "[warn] [3.42.32] Account with player_id 100000000 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.42.32] Read of user_data on player_id #100000000 which has no account.",
+      "[warn] [3.42.32] Account with player_id 100000001 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.42.32] Read of user_data on player_id #100000001 which has no account.",
+      "[warn] [3.42.32] Account with player_id 100000005 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.42.32] Read of user_data on player_id #100000005 which has no account.",
+      "[warn] [3.42.32] Account with player_id 100000006 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.42.32] Read of user_data on player_id #100000006 which has no account.",
+      "[warn] [3.42.38] Account with player_id 100000000 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.42.38] Read of user_data on player_id #100000000 which has no account.",
+      "[warn] [3.42.38] Account with player_id 100000001 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.42.38] Read of user_data on player_id #100000001 which has no account.",
+      "[warn] [3.42.38] Account with player_id 100000005 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.42.38] Read of user_data on player_id #100000005 which has no account.",
+      "[warn] [3.42.38] Account with player_id 100000006 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.42.38] Read of user_data on player_id #100000006 which has no account."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797628678298,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29,
+      "routine": true
+    },
+    {
+      "t": 1797628697416,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 179
+    },
+    {
+      "t": 1797628702073,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21,
+      "routine": true
+    },
+    {
+      "t": 1797628708053,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 163
+    },
+    {
+      "t": 1797628713201,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27,
+      "routine": true
+    },
+    {
+      "t": 1797628719055,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 153
+    },
+    {
+      "t": 1797628723557,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19,
+      "routine": true
+    },
+    {
+      "t": 1797628735246,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1797628735664,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 190
+    },
+    {
+      "t": 1797628741571,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 142
+    },
+    {
+      "t": 1797628750337,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 228,
+        "eqsi_id": 1100069,
+        "count": 1
+      },
+      "ms": 192
+    },
+    {
+      "t": 1797628752688,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1797628753007,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 199
+    },
+    {
+      "t": 1797628759494,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28,
+      "routine": true
+    },
+    {
+      "t": 1797628767836,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 172
+    },
+    {
+      "t": 1797628771545,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22,
+      "routine": true
+    },
+    {
+      "t": 1797628777044,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 152
+    },
+    {
+      "t": 1797628781445,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26,
+      "routine": true
+    },
+    {
+      "t": 1797628789139,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 170
+    },
+    {
+      "t": 1797628794747,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26,
+      "routine": true
+    },
+    {
+      "t": 1797628820747,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154
+      },
+      "ms": 297
+    },
+    {
+      "t": 1797628840361,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154
+      },
+      "ms": 176
+    },
+    {
+      "t": 1797628848408,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154,
+        "summon_id": 50,
+        "board_id": 50,
+        "board_num": 0
+      },
+      "ms": 749
+    },
+    {
+      "t": 1797628859282,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 1,
+        "chara_id": 154
+      },
+      "ms": 123
+    },
+    {
+      "t": 1797628860476,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154,
+        "summon_id": 1,
+        "board_id": 1,
+        "board_num": 0
+      },
+      "ms": 144
+    },
+    {
+      "t": 1797628867071,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 2,
+        "chara_id": 154
+      },
+      "ms": 145
+    },
+    {
+      "t": 1797628868417,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154,
+        "summon_id": 2,
+        "board_id": 2,
+        "board_num": 0
+      },
+      "ms": 152
+    },
+    {
+      "t": 1797628898741,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23,
+      "routine": true
+    },
+    {
+      "t": 1797629002917,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154
+      },
+      "ms": 188
+    },
+    {
+      "t": 1797629005858,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 3,
+        "chara_id": 154
+      },
+      "ms": 114
+    },
+    {
+      "t": 1797629006843,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154,
+        "summon_id": 3,
+        "board_id": 3,
+        "board_num": 0
+      },
+      "ms": 201
+    },
+    {
+      "t": 1797629015530,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 4,
+        "chara_id": 154
+      },
+      "ms": 161
+    },
+    {
+      "t": 1797629016591,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154,
+        "summon_id": 4,
+        "board_id": 4,
+        "board_num": 0
+      },
+      "ms": 148
+    },
+    {
+      "t": 1797629021681,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 5,
+        "chara_id": 154
+      },
+      "ms": 191
+    },
+    {
+      "t": 1797629022775,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154,
+        "summon_id": 5,
+        "board_id": 5,
+        "board_num": 0
+      },
+      "ms": 173
+    },
+    {
+      "t": 1797629027799,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 6,
+        "chara_id": 154
+      },
+      "ms": 134
+    },
+    {
+      "t": 1797629028548,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154,
+        "summon_id": 6,
+        "board_id": 6,
+        "board_num": 0
+      },
+      "ms": 227
+    },
+    {
+      "t": 1797629033278,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 7,
+        "chara_id": 154
+      },
+      "ms": 174
+    },
+    {
+      "t": 1797629034319,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154,
+        "summon_id": 7,
+        "board_id": 7,
+        "board_num": 0
+      },
+      "ms": 162
+    },
+    {
+      "t": 1797629041697,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 10,
+        "chara_id": 154
+      },
+      "ms": 165
+    },
+    {
+      "t": 1797629042465,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154,
+        "summon_id": 10,
+        "board_id": 10,
+        "board_num": 0
+      },
+      "ms": 138
+    },
+    {
+      "t": 1797629049449,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 9,
+        "chara_id": 154
+      },
+      "ms": 137
+    },
+    {
+      "t": 1797629050444,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154,
+        "summon_id": 9,
+        "board_id": 9,
+        "board_num": 0
+      },
+      "ms": 144
+    },
+    {
+      "t": 1797629055551,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 8,
+        "chara_id": 154
+      },
+      "ms": 139
+    },
+    {
+      "t": 1797629056491,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154,
+        "summon_id": 8,
+        "board_id": 8,
+        "board_num": 0
+      },
+      "ms": 148
+    },
+    {
+      "t": 1797629113340,
+      "kind": "api",
+      "endpoint": "useritem_use_exp_item",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154
+      },
+      "ms": 172
+    },
+    {
+      "t": 1797629142753,
+      "kind": "api",
+      "endpoint": "user_link_strengthen",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154
+      },
+      "ms": 181
+    },
+    {
+      "t": 1797629190519,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1797629190908,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30,
+      "routine": true
+    },
+    {
+      "t": 1797629191141,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 154
+    },
+    {
+      "t": 1797629191751,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1797629191972,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1797629225591,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 156
+    },
+    {
+      "t": 1797629229227,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1797629230787,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 230
+    },
+    {
+      "t": 1797629231740,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1797629233826,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1075,
+        "difficulty_mode": 1
+      },
+      "ms": 253,
+      "field": {
+        "id": 1075,
+        "name": "The Forbidden Mesa"
+      }
+    },
+    {
+      "t": 1797629234264,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1075,
+        "difficulty_mode": 1
+      },
+      "ms": 164,
+      "field": {
+        "id": 1075,
+        "name": "The Forbidden Mesa"
+      }
+    },
+    {
+      "t": 1797629244406,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 154,
+        "ins_weapon_id": 100007038,
+        "ins_guard_id": 100013690,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 169
+    },
+    {
+      "t": 1797629270551,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 61475,
+        "party_num": 5,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 241,
+      "field": {
+        "id": 1075,
+        "name": "The Forbidden Mesa"
+      }
+    },
+    {
+      "t": 1797629270995,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 5,
+        "current_six_party_num": 0
+      },
+      "ms": 155
+    },
+    {
+      "t": 1797629343716,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 340
+    },
+    {
+      "t": 1797629354263,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 162
+    },
+    {
+      "t": 1797629372250,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 155
+    },
+    {
+      "t": 1797629375946,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1797629392245,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 61476,
+        "party_num": 6,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 175,
+      "field": {
+        "id": 1075,
+        "name": "The Forbidden Mesa"
+      }
+    },
+    {
+      "t": 1797629392666,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 6,
+        "current_six_party_num": 0
+      },
+      "ms": 144
+    },
+    {
+      "t": 1797629711303,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 314
+    },
+    {
+      "t": 1797629721675,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 173
+    },
+    {
+      "t": 1797629739607,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 216
+    },
+    {
+      "t": 1797629743136,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1797629743458,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1075,
+        "difficulty_mode": 1
+      },
+      "ms": 244,
+      "field": {
+        "id": 1075,
+        "name": "The Forbidden Mesa"
+      }
+    },
+    {
+      "t": 1797629743841,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1075,
+        "difficulty_mode": 1
+      },
+      "ms": 144,
+      "field": {
+        "id": 1075,
+        "name": "The Forbidden Mesa"
+      }
+    },
+    {
+      "t": 1797630116736,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1797630117033,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31,
+      "routine": true
+    },
+    {
+      "t": 1797630117446,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 170
+    },
+    {
+      "t": 1797630118014,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1797630118237,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1797630148513,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1797630151472,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 15
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.17-9.03.07PM-debug.log",
+    "bytes": 986287,
+    "cut": false
+  },
+  "reported_by": "ramza9745",
+  "install_id": "aXLruTNr",
+  "report_id": "20261218-214437-26cb37"
+}
