@@ -1,0 +1,851 @@
+[info] Beta test build, registered to ramza9745. Problems are reported in game: Notices, "Beta Test: Report a Problem".
+[info] Server updated from v0.0.6 to v0.0.7: 158 file(s) replaced, 2 removed.
+[info] Upgrading this install's data: 3 step(s). db/ was copied to db\upgrade_backups\2026-12-18T03-03-07-788Z first.
+[info] Upgrade 0003_reset_golden_gigantuar_boss: Starts the Golden Gigantuar Raid's boss again where a save holds more damage than its new HP.
+[info] Upgrade 0003_reset_golden_gigantuar_boss done: 0 change(s).
+[info] Upgrade 0004_jp_multi_draw_ticket: Turns the Multi-Draw Tickets JP players hold as ticket 85 into ticket 72, the one the JP client draws with.
+[info] Upgrade 0004_jp_multi_draw_ticket done: 0 change(s).
+[info] Upgrade 0005_raid_damage_tenth: Divides the raid damage each save holds (the boss's damage and the damage missions) by 10, as every raid number was.
+[info]   [0005_raid_damage_tenth] 100000003: field 472 boss damage 7500000 -> 750000
+[info]   [0005_raid_damage_tenth] 100000003: field 472 25 damage mission totals divided by 10
+[info]   [0005_raid_damage_tenth] 100000003: field 474 boss damage 7500000 -> 750000
+[info]   [0005_raid_damage_tenth] 100000003: field 474 25 damage mission totals divided by 10
+[info]   [0005_raid_damage_tenth] 100000003: field 478 boss damage 5000000 -> 500000
+[info]   [0005_raid_damage_tenth] 100000003: field 478 25 damage mission totals divided by 10
+[info]   [0005_raid_damage_tenth] 100000003: field 479 25 damage mission totals divided by 10
+[info]   [0005_raid_damage_tenth] 100000003: field 481 25 damage mission totals divided by 10
+[info]   [0005_raid_damage_tenth] 100000003: field 482 boss damage 5000000 -> 500000
+[info]   [0005_raid_damage_tenth] 100000003: field 482 25 damage mission totals divided by 10
+[info]   [0005_raid_damage_tenth] 100000003: field 485 boss damage 12500000 -> 1250000
+[info]   [0005_raid_damage_tenth] 100000003: field 485 25 damage mission totals divided by 10
+[info]   [0005_raid_damage_tenth] 100000003: field 937 boss damage 7500000 -> 750000
+[info] Upgrade 0005_raid_damage_tenth done: 13 change(s).
+[info] This data was last built by server v0.0.6, now running v0.0.7: rebuilding the file lists and master data from the configs. This happens once.
+[info] Initializing Android file list...
+[info] Finished Initializing Android file list!
+[info] Initializing configs index list...
+[info] Finished creating configs master index.
+[info] Initializing CDN...
+[info] Finished initializing CDN!
+[debug][9.03.32] instance.js:190:16 - Client clock shift: 28 years back.
+[info] quest_recommend: the auto cache is from other field files, rebuilding.
+[info] quest_recommend: 230 LUFENIA entries built from the field files in 436 ms.
+[info] quest_recommend: entries kept in configs\auto\GL\quest_recommend.jpk for the next start.
+[info] Caches warmed: 308 fields, 230 recommend entries, 659 ms.
+[info] GL Server v0.0.7 on win32 x64 is running on http://<address>:8000/
+[info] Alpha board (647 items, GL) is running on http://127.0.0.1:8010/
+[info] Photon co-op server is running on <address>:5055 (udp)
+[info] Admin Panel active on http://127.0.0.1:8081/adminPanel (this machine only)
+[warn] [9.04.06] Patch file Default_GL_Patch.zip doesn't match hash. Will need to download.
+[info] Downloading Default_GL_Patch.zip...
+[info] Checking patch folder for previously downloaded zip files.
+[info] [Default_GL_Patch.zip.001]: Downloaded!
+[info] [Default_GL_Patch.zip.001]: File Verified!
+[info] [Default_GL_Patch.zip.002]: Downloaded!
+[info] [Default_GL_Patch.zip.002]: File Verified!
+[info] [Default_GL_Patch.zip]: Files ok!
+[info] [Default_GL_Patch.zip]: Creating master zip file!
+[info] [Default_GL_Patch.zip]: Checking hash... (large file please wait)
+[info] [Default_GL_Patch.zip]: Hash ok!
+[info] [Default_GL_Patch.zip]: Created!
+[info] [Default_GL_Patch.zip.zip]: Removing part files.
+[info] Starting install of patch Default_GL_Patch.zip...
+[info] Moved the installed copy of Default_GL_Patch aside.
+[info] Copying patch files.
+[info] Copied 2177 file(s).
+[info] Patch Default_GL_Patch file copying complete!
+[info] Initializing Android file list...
+[info] Finished Initializing Android file list!
+[info] Initializing configs index list...
+[info] Finished creating configs master index.
+[info] Initializing CDN...
+[info] Finished initializing CDN!
+[info] Successfully finished installing patch Default_GL_Patch. Please restart your server!
+[debug][9.06.13] routes.js:959:20 - Req <address>: /api/util/get_init_params.api
+[debug][9.06.13] client_codes.js:136:20 - GL Android client: GL 1.35.1 Android client, update 4.
+[debug][9.06.13] routes.js:959:20 - Req <address>: /api/session/create_native_token.api
+[debug][9.06.13] routes.js:959:20 - Req <address>: /native/session
+[debug][9.06.13] routes.js:959:20 - Req <address>: /api/session/start.api
+[info] Session started for player_id 100000003.
+[debug][9.06.15] routes.js:959:20 - Req <address>: /api/master/get_master.api
+[debug][9.06.15] debug_trace.js:368:16 - trace api master_get_master player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 34 ms -> logs\debug\20261217-210615.071-1-master_get_master-100000003.json
+[debug][9.06.15] routes.js:959:20 - Req <address>: /api/master/get_master.api
+[debug][9.06.15] debug_trace.js:368:16 - trace api master_get_master player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 28 ms -> logs\debug\20261217-210615.288-2-master_get_master-100000003.json
+[debug][9.06.15] routes.js:959:20 - Req <address>: /api/master/check_update_cdn.api
+[debug][9.06.15] debug_trace.js:368:16 - trace api master_check_update_cdn player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 28 ms -> logs\debug\20261217-210615.880-3-master_check_update_cdn-100000003.json
+[debug][9.06.16] routes.js:959:20 - Req <address>: /api/mastercdn/568/file_list_Android.dat
+[debug][9.06.29] routes.js:959:20 - Req <address>: /api/mastercdn/2/mst_available_equipment_shop.dat
+[debug][9.06.32] routes.js:959:20 - Req <address>: /resource/Android/Default_GL_Patch/MessageData_MapEventDesc.bin.dz
+[debug][9.06.32] routes.js:959:20 - Req <address>: /resource/Android/Default_GL_Patch/MessageData_Game.bin.dz
+[debug][9.06.32] routes.js:959:20 - Req <address>: /api/util/user_data.api
+[debug][9.06.33] debug_trace.js:368:16 - trace api util_user_data player 100000003: encrypted status 0, 14 reads, 1 write, 0 notes, 209 ms -> logs\debug\20261217-210632.749-4-util_user_data-100000003.json
+[debug][9.06.33] routes.js:959:20 - Req <address>: /api/useritem/get_equipment.api
+[debug][9.06.33] debug_trace.js:368:16 - trace api useritem_get_equipment player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 98 ms -> logs\debug\20261217-210633.125-5-useritem_get_equipment-100000003.json
+[debug][9.06.33] routes.js:959:20 - Req <address>: /api/useritem/get_consume_item.api
+[debug][9.06.34] debug_trace.js:368:16 - trace api useritem_get_consume_item player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 86 ms -> logs\debug\20261217-210633.903-6-useritem_get_consume_item-100000003.json
+[debug][9.06.34] routes.js:959:20 - Req <address>: /api/useritem/get_summon_beast.api
+[debug][9.06.34] debug_trace.js:368:16 - trace api useritem_get_summon_beast player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 82 ms -> logs\debug\20261217-210634.155-7-useritem_get_summon_beast-100000003.json
+[debug][9.06.34] routes.js:959:20 - Req <address>: /api/useritem/get_passive_ability.api
+[debug][9.06.34] debug_trace.js:368:16 - trace api useritem_get_passive_ability player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 143 ms -> logs\debug\20261217-210634.457-8-useritem_get_passive_ability-100000003.json
+[debug][9.06.35] routes.js:959:20 - Req <address>: /api/useritem/get_character.api
+[debug][9.06.35] debug_trace.js:368:16 - trace api useritem_get_character player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 108 ms -> logs\debug\20261217-210635.729-9-useritem_get_character-100000003.json
+[debug][9.06.36] routes.js:959:20 - Req <address>: /api/user/get_party_info.api
+[debug][9.06.36] debug_trace.js:368:16 - trace api user_get_party_info player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 84 ms -> logs\debug\20261217-210636.612-10-user_get_party_info-100000003.json
+[debug][9.06.36] routes.js:959:20 - Req <address>: /api/util/load_client_data.api
+[debug][9.06.37] debug_trace.js:368:16 - trace api util_load_client_data player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 80 ms -> logs\debug\20261217-210636.863-11-util_load_client_data-100000003.json
+[debug][9.06.37] routes.js:959:20 - Req <address>: /api/useritem/get_stamp.api
+[debug][9.06.37] debug_trace.js:368:16 - trace api useritem_get_stamp player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 89 ms -> logs\debug\20261217-210637.105-12-useritem_get_stamp-100000003.json
+[debug][9.06.37] routes.js:959:20 - Req <address>: /api/useritem/get_saying.api
+[debug][9.06.37] debug_trace.js:368:16 - trace api useritem_get_saying player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 88 ms -> logs\debug\20261217-210637.419-13-useritem_get_saying-100000003.json
+[debug][9.06.37] routes.js:959:20 - Req <address>: /api/useritem/get_status_icon.api
+[debug][9.06.37] debug_trace.js:368:16 - trace api useritem_get_status_icon player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 82 ms -> logs\debug\20261217-210637.654-14-useritem_get_status_icon-100000003.json
+[debug][9.06.37] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.06.38] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 5 reads, 0 writes, 0 notes, 194 ms -> logs\debug\20261217-210637.887-15-quest_field-100000003.json
+[debug][9.06.38] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.06.38] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 624 reads, 0 writes, 0 notes, 277 ms -> logs\debug\20261217-210638.317-16-quest_world-100000003.json
+[debug][9.06.39] routes.js:959:20 - Req <address>: /api/mission/get_mission.api
+[debug][9.06.39] debug_trace.js:368:16 - trace api mission_get_mission player 100000003: encrypted status 0, 336 reads, 0 writes, 0 notes, 366 ms -> logs\debug\20261217-210639.054-17-mission_get_mission-100000003.json
+[debug][9.06.41] routes.js:959:20 - Req <address>: /api/login/login_check.api
+[debug][9.06.41] debug_trace.js:368:16 - trace api login_login_check player 100000003: encrypted status 0, 8 reads, 1 write, 0 notes, 110 ms -> logs\debug\20261217-210641.266-18-login_login_check-100000003.json
+[debug][9.06.42] routes.js:959:20 - Req <address>: /api/user/get_summonboard_condition.api
+[debug][9.06.42] debug_trace.js:368:16 - trace api user_get_summonboard_condition player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 97 ms -> logs\debug\20261217-210642.505-19-user_get_summonboard_condition-100000003.json
+[debug][9.06.44] routes.js:959:20 - Req <address>: /api/quest/get_quest_schedule.api
+[debug][9.06.44] debug_trace.js:368:16 - trace api quest_get_quest_schedule player 100000003: encrypted status 0, 0 reads, 0 writes, 0 notes, 18 ms -> logs\debug\20261217-210644.642-20-quest_get_quest_schedule-100000003.json
+[debug][9.06.44] routes.js:959:20 - Req <address>: /api/payment/get_products.api
+[debug][9.06.44] debug_trace.js:368:16 - trace api payment_get_products player 100000003: encrypted status 2210, 0 reads, 0 writes, 0 notes, 17 ms -> logs\debug\20261217-210644.802-21-payment_get_products-100000003.json
+[debug][9.06.44] routes.js:959:20 - Req <address>: /api/presentbox/get_list.api
+[debug][9.06.45] debug_trace.js:368:16 - trace api presentbox_get_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 91 ms -> logs\debug\20261217-210644.967-22-presentbox_get_list-100000003.json
+[debug][9.06.45] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.06.45] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 21 ms -> logs\debug\20261217-210645.247-23-coop_get_list-100000003.json
+[debug][9.06.45] routes.js:959:20 - Req <address>: /api/info/get_information_list.api
+[debug][9.06.45] debug_trace.js:368:16 - trace api info_get_information_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 18 ms -> logs\debug\20261217-210645.385-24-info_get_information_list-100000003.json
+[debug][9.07.00] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.07.01] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 185 ms -> logs\debug\20261217-210700.922-25-quest_world-100000003.json
+[debug][9.07.04] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.07.04] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 22 ms -> logs\debug\20261217-210704.223-26-coop_get_list-100000003.json
+[debug][9.07.07] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.07.07] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 1008 reads, 0 writes, 0 notes, 541 ms -> logs\debug\20261217-210707.144-27-quest_get_event_list-100000003.json
+[debug][9.07.08] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.07.08] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 3 reads, 0 writes, 0 notes, 52 ms -> logs\debug\20261217-210708.501-28-shop_get_equipment_shop_list-100000003.json
+[debug][9.07.13] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.07.13] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 5 reads, 1 write, 0 notes, 173 ms -> logs\debug\20261217-210713.704-29-quest_field-100000003.json
+[debug][9.07.14] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.07.14] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 104 ms -> logs\debug\20261217-210714.075-30-quest_get_quest_condition-100000003.json
+[debug][9.07.17] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.07.17] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 216 ms -> logs\debug\20261217-210717.381-31-quest_get_event_list-100000003.json
+[debug][9.07.17] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.07.17] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 21 ms -> logs\debug\20261217-210717.961-32-shop_get_equipment_shop_list-100000003.json
+[debug][9.07.20] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.07.20] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 133 ms -> logs\debug\20261217-210720.395-33-quest_field-100000003.json
+[debug][9.07.20] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.07.20] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 87 ms -> logs\debug\20261217-210720.689-34-quest_get_quest_condition-100000003.json
+[debug][9.07.22] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.07.23] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 268 ms -> logs\debug\20261217-210722.717-35-quest_get_event_list-100000003.json
+[debug][9.07.23] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.07.23] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 17 ms -> logs\debug\20261217-210723.370-36-shop_get_equipment_shop_list-100000003.json
+[debug][9.07.26] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.07.26] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 5 reads, 1 write, 0 notes, 133 ms -> logs\debug\20261217-210726.646-37-quest_field-100000003.json
+[debug][9.07.26] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.07.27] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 98 ms -> logs\debug\20261217-210726.975-38-quest_get_quest_condition-100000003.json
+[debug][9.07.28] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.07.29] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 219 ms -> logs\debug\20261217-210728.935-39-quest_get_event_list-100000003.json
+[debug][9.07.29] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.07.29] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 17 ms -> logs\debug\20261217-210729.494-40-shop_get_equipment_shop_list-100000003.json
+[debug][9.07.31] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.07.31] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 132 ms -> logs\debug\20261217-210731.135-41-quest_field-100000003.json
+[debug][9.07.31] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.07.31] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 94 ms -> logs\debug\20261217-210731.411-42-quest_get_quest_condition-100000003.json
+[debug][9.07.53] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.07.54] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 247 ms -> logs\debug\20261217-210753.853-43-quest_get_event_list-100000003.json
+[debug][9.07.54] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.07.54] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 17 ms -> logs\debug\20261217-210754.814-44-shop_get_equipment_shop_list-100000003.json
+[debug][9.07.59] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.07.59] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 128 ms -> logs\debug\20261217-210759.079-45-quest_field-100000003.json
+[debug][9.07.59] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.07.59] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 88 ms -> logs\debug\20261217-210759.351-46-quest_get_quest_condition-100000003.json
+[debug][9.08.06] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.08.07] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 217 ms -> logs\debug\20261217-210806.960-47-quest_get_event_list-100000003.json
+[debug][9.08.07] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.08.07] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 14 ms -> logs\debug\20261217-210807.896-48-shop_get_equipment_shop_list-100000003.json
+[debug][9.08.12] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.08.13] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 5 reads, 1 write, 0 notes, 142 ms -> logs\debug\20261217-210812.848-49-quest_field-100000003.json
+[debug][9.08.13] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.08.13] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 96 ms -> logs\debug\20261217-210813.159-50-quest_get_quest_condition-100000003.json
+[debug][9.08.17] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.08.17] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 230 ms -> logs\debug\20261217-210817.546-51-quest_get_event_list-100000003.json
+[debug][9.08.18] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.08.18] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 22 ms -> logs\debug\20261217-210818.118-52-shop_get_equipment_shop_list-100000003.json
+[debug][9.08.29] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.08.29] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 140 ms -> logs\debug\20261217-210829.084-53-quest_field-100000003.json
+[debug][9.08.29] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.08.29] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 111 ms -> logs\debug\20261217-210829.370-54-quest_get_quest_condition-100000003.json
+[debug][9.08.36] routes.js:959:20 - Req <address>: /api/friend/supporters.api
+[debug][9.08.36] debug_trace.js:368:16 - trace api friend_supporters player 100000003: encrypted status 0, 17 reads, 0 writes, 0 notes, 86 ms -> logs\debug\20261217-210836.464-55-friend_supporters-100000003.json
+[debug][9.08.40] routes.js:959:20 - Req <address>: /api/quest/quest_start.api
+[debug][9.08.40] debug_trace.js:368:16 - trace api quest_quest_start player 100000003: encrypted status 0, 8 reads, 2 writes, 1 note, 152 ms -> logs\debug\20261217-210840.219-56-quest_quest_start-100000003.json
+[debug][9.09.28] routes.js:959:20 - Req <address>: /api/quest/quest_end.api
+[debug][9.09.28] debug_trace.js:368:16 - trace api quest_quest_end player 100000003: encrypted status 0, 645 reads, 6 writes, 3 notes, 461 ms -> logs\debug\20261217-210928.065-57-quest_quest_end-100000003.json
+[debug][9.12.24] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.12.24] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 200 ms -> logs\debug\20261217-211224.715-58-quest_world-100000003.json
+[debug][9.12.28] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.12.28] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 28 ms -> logs\debug\20261217-211228.827-59-coop_get_list-100000003.json
+[debug][9.12.33] routes.js:959:20 - Req <address>: /api/friend/supporters.api
+[debug][9.12.33] debug_trace.js:368:16 - trace api friend_supporters player 100000003: encrypted status 0, 16 reads, 0 writes, 0 notes, 73 ms -> logs\debug\20261217-211233.221-60-friend_supporters-100000003.json
+[debug][9.12.36] routes.js:959:20 - Req <address>: /api/quest/quest_start.api
+[debug][9.12.36] debug_trace.js:368:16 - trace api quest_quest_start player 100000003: encrypted status 0, 8 reads, 2 writes, 1 note, 194 ms -> logs\debug\20261217-211236.389-61-quest_quest_start-100000003.json
+[debug][9.13.33] routes.js:959:20 - Req <address>: /api/quest/quest_end.api
+[debug][9.13.33] debug_trace.js:368:16 - trace api quest_quest_end player 100000003: encrypted status 0, 639 reads, 6 writes, 3 notes, 351 ms -> logs\debug\20261217-211333.424-62-quest_quest_end-100000003.json
+[debug][9.13.58] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.13.58] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 195 ms -> logs\debug\20261217-211358.102-63-quest_world-100000003.json
+[debug][9.14.01] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.14.01] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 24 ms -> logs\debug\20261217-211401.292-64-coop_get_list-100000003.json
+[debug][9.14.01] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.14.01] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 167 ms -> logs\debug\20261217-211401.664-65-quest_field-100000003.json
+[debug][9.14.01] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.14.02] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 122 ms -> logs\debug\20261217-211401.993-66-quest_get_quest_condition-100000003.json
+[debug][9.14.06] routes.js:959:20 - Req <address>: /api/friend/supporters.api
+[debug][9.14.06] debug_trace.js:368:16 - trace api friend_supporters player 100000003: encrypted status 0, 16 reads, 0 writes, 0 notes, 63 ms -> logs\debug\20261217-211406.406-67-friend_supporters-100000003.json
+[debug][9.14.10] routes.js:959:20 - Req <address>: /api/quest/quest_start.api
+[debug][9.14.10] debug_trace.js:368:16 - trace api quest_quest_start player 100000003: encrypted status 0, 8 reads, 2 writes, 1 note, 157 ms -> logs\debug\20261217-211410.158-68-quest_quest_start-100000003.json
+[debug][9.15.08] routes.js:959:20 - Req <address>: /api/quest/quest_end.api
+[debug][9.15.08] debug_trace.js:368:16 - trace api quest_quest_end player 100000003: encrypted status 0, 639 reads, 6 writes, 3 notes, 304 ms -> logs\debug\20261217-211508.074-69-quest_quest_end-100000003.json
+[debug][9.15.34] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.15.34] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 242 ms -> logs\debug\20261217-211534.672-70-quest_world-100000003.json
+[debug][9.15.38] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.15.38] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 19 ms -> logs\debug\20261217-211538.033-71-coop_get_list-100000003.json
+[debug][9.15.49] routes.js:959:20 - Req <address>: /api/friend/supporters.api
+[debug][9.15.49] debug_trace.js:368:16 - trace api friend_supporters player 100000003: encrypted status 0, 16 reads, 0 writes, 0 notes, 66 ms -> logs\debug\20261217-211549.203-72-friend_supporters-100000003.json
+[debug][9.15.52] routes.js:959:20 - Req <address>: /api/quest/quest_start.api
+[debug][9.15.52] debug_trace.js:368:16 - trace api quest_quest_start player 100000003: encrypted status 0, 8 reads, 2 writes, 1 note, 158 ms -> logs\debug\20261217-211552.099-73-quest_quest_start-100000003.json
+[debug][9.16.48] routes.js:959:20 - Req <address>: /api/quest/quest_end.api
+[debug][9.16.48] debug_trace.js:368:16 - trace api quest_quest_end player 100000003: encrypted status 0, 640 reads, 6 writes, 3 notes, 304 ms -> logs\debug\20261217-211648.401-74-quest_quest_end-100000003.json
+[debug][9.17.13] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.17.13] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 139 ms -> logs\debug\20261217-211713.488-75-quest_world-100000003.json
+[debug][9.17.16] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.17.16] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 22 ms -> logs\debug\20261217-211716.576-76-coop_get_list-100000003.json
+[debug][9.17.27] routes.js:959:20 - Req <address>: /api/quest/get_quest_schedule.api
+[debug][9.17.27] debug_trace.js:368:16 - trace api quest_get_quest_schedule player 100000003: encrypted status 0, 0 reads, 0 writes, 0 notes, 13 ms -> logs\debug\20261217-211727.210-77-quest_get_quest_schedule-100000003.json
+[debug][9.17.27] routes.js:959:20 - Req <address>: /api/payment/get_products.api
+[debug][9.17.27] debug_trace.js:368:16 - trace api payment_get_products player 100000003: encrypted status 2210, 0 reads, 0 writes, 0 notes, 21 ms -> logs\debug\20261217-211727.484-78-payment_get_products-100000003.json
+[debug][9.17.27] routes.js:959:20 - Req <address>: /api/presentbox/get_list.api
+[debug][9.17.27] debug_trace.js:368:16 - trace api presentbox_get_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 91 ms -> logs\debug\20261217-211727.685-79-presentbox_get_list-100000003.json
+[debug][9.17.28] routes.js:959:20 - Req <address>: /api/info/get_information_list.api
+[debug][9.17.28] debug_trace.js:368:16 - trace api info_get_information_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 17 ms -> logs\debug\20261217-211728.278-80-info_get_information_list-100000003.json
+[debug][9.17.29] routes.js:959:20 - Req <address>: /api/info/get_information_list.api
+[debug][9.17.29] debug_trace.js:368:16 - trace api info_get_information_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 16 ms -> logs\debug\20261217-211729.917-81-info_get_information_list-100000003.json
+[debug][9.17.30] routes.js:959:20 - Req <address>: /api/info/get_information_detail.api
+[debug][9.17.31] debug_trace.js:368:16 - trace api info_get_information_detail player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 14 ms -> logs\debug\20261217-211730.983-82-info_get_information_detail-100000003.json
+[debug][9.17.31] routes.js:959:20 - Req <address>: /api/info/information_detail.html
+[debug][9.17.31] routes.js:959:20 - Req <address>: /static/js/index-CLjLekz0.js
+[debug][9.17.31] routes.js:959:20 - Req <address>: /static/css/index-BjyeWRPU.css
+[debug][9.17.32] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.17.32] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 21 ms -> logs\debug\20261217-211732.369-83-coop_get_list-100000003.json
+[debug][9.17.32] routes.js:959:20 - Req <address>: /static/css/Events-CzRixoR-.css
+[debug][9.17.32] routes.js:959:20 - Req <address>: /static/js/Events-Dfyt5TGP.js
+[debug][9.17.32] routes.js:959:20 - Req <address>: /static/img/favicon-1vFliNNL.ico
+[debug][9.17.32] routes.js:959:20 - Req <address>: /static/img/favicon-1vFliNNL.ico
+[debug][9.17.32] routes.js:959:20 - Req <address>: /login/events_resume
+[debug][9.17.33] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0022.g1t
+[debug][9.17.33] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0044.g1t
+[debug][9.17.33] routes.js:959:20 - Req <address>: /login/events_player
+[debug][9.17.33] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0063.g1t
+[debug][9.17.33] routes.js:959:20 - Req <address>: /rawAsset/EventTitle1034.g1t
+[debug][9.17.33] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0061.g1t
+[debug][9.17.33] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0085.g1t
+[debug][9.17.33] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0093.g1t
+[debug][9.17.33] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0103.g1t
+[debug][9.17.34] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0117.g1t
+[debug][9.17.34] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0118.g1t
+[debug][9.17.34] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0121.g1t
+[debug][9.17.34] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0134.g1t
+[debug][9.17.34] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0131.g1t
+[debug][9.17.34] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0128.g1t
+[debug][9.17.34] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0145.g1t
+[debug][9.17.35] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0133.g1t
+[debug][9.17.35] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0157.g1t
+[debug][9.17.35] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0164.g1t
+[debug][9.17.35] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0169.g1t
+[debug][9.17.36] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0171.g1t
+[debug][9.17.36] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0176.g1t
+[debug][9.17.36] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0208.g1t
+[debug][9.17.36] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0199.g1t
+[debug][9.17.36] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0231.g1t
+[debug][9.17.36] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0230.g1t
+[debug][9.17.36] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0247.g1t
+[debug][9.17.37] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0253.g1t
+[debug][9.17.37] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0260.g1t
+[debug][9.17.37] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0273.g1t
+[debug][9.17.37] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0270.g1t
+[debug][9.17.37] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0277.g1t
+[debug][9.17.37] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0292.g1t
+[debug][9.17.37] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0286.g1t
+[debug][9.17.37] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0293.g1t
+[debug][9.17.38] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0298.g1t
+[debug][9.17.38] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0301.g1t
+[debug][9.17.38] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0311.g1t
+[debug][9.17.38] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0314.g1t
+[debug][9.17.38] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0320.g1t
+[debug][9.17.39] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0331.g1t
+[debug][9.17.39] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0330.g1t
+[debug][9.17.39] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0335.g1t
+[debug][9.17.39] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0521.g1t
+[debug][9.17.39] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0339.g1t
+[debug][9.17.39] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0341.g1t
+[debug][9.17.39] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0346.g1t
+[debug][9.17.39] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0347.g1t
+[debug][9.17.40] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0356.g1t
+[debug][9.17.40] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0360.g1t
+[debug][9.17.40] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0364.g1t
+[debug][9.17.40] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0366.g1t
+[debug][9.17.40] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0367.g1t
+[debug][9.17.40] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0376.g1t
+[debug][9.17.41] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0384.g1t
+[debug][9.17.41] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0392.g1t
+[debug][9.17.41] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0398.g1t
+[debug][9.17.41] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0414.g1t
+[debug][9.17.41] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0424.g1t
+[debug][9.17.41] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0430.g1t
+[debug][9.17.42] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0439.g1t
+[debug][9.17.42] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0455.g1t
+[debug][9.17.42] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0480.g1t
+[debug][9.17.42] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0501.g1t
+[debug][9.17.43] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0463.g1t
+[debug][9.17.43] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0469.g1t
+[debug][9.18.08] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0475.g1t
+[debug][9.18.08] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0487.g1t
+[debug][9.18.08] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0494.g1t
+[debug][9.18.09] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0500.g1t
+[debug][9.18.09] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0503.g1t
+[debug][9.18.10] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0507.g1t
+[debug][9.18.10] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0509.g1t
+[debug][9.18.11] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0514.g1t
+[debug][9.18.11] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0517.g1t
+[debug][9.18.11] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0527.g1t
+[debug][9.18.11] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0531.g1t
+[debug][9.18.11] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0533.g1t
+[debug][9.18.12] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0537.g1t
+[debug][9.18.12] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0539.g1t
+[debug][9.18.12] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0541.g1t
+[debug][9.18.12] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0544.g1t
+[debug][9.18.12] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0556.g1t
+[debug][9.18.12] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0560.g1t
+[debug][9.18.54] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0561.g1t
+[debug][9.18.55] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0563.g1t
+[debug][9.18.59] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0567.g1t
+[debug][9.19.00] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0569.g1t
+[debug][9.19.01] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0572.g1t
+[debug][9.19.51] routes.js:959:20 - Req <address>: /api/info/update_events.api
+[debug][9.20.02] routes.js:959:20 - Req <address>: /api/util/get_init_params.api
+[debug][9.20.02] client_codes.js:136:20 - GL Android client: GL 1.35.1 Android client, update 4.
+[debug][9.20.02] routes.js:959:20 - Req <address>: /api/session/create_native_token.api
+[debug][9.20.03] routes.js:959:20 - Req <address>: /native/session
+[debug][9.20.03] routes.js:959:20 - Req <address>: /api/session/start.api
+[info] Session started for player_id 100000003.
+[debug][9.20.03] routes.js:959:20 - Req <address>: /api/master/get_master.api
+[debug][9.20.03] debug_trace.js:368:16 - trace api master_get_master player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 19 ms -> logs\debug\20261217-212003.923-84-master_get_master-100000003.json
+[debug][9.20.04] routes.js:959:20 - Req <address>: /api/master/get_master.api
+[debug][9.20.04] debug_trace.js:368:16 - trace api master_get_master player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 25 ms -> logs\debug\20261217-212004.194-85-master_get_master-100000003.json
+[debug][9.20.04] routes.js:959:20 - Req <address>: /api/master/check_update_cdn.api
+[debug][9.20.04] debug_trace.js:368:16 - trace api master_check_update_cdn player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 21 ms -> logs\debug\20261217-212004.506-86-master_check_update_cdn-100000003.json
+[debug][9.20.14] routes.js:959:20 - Req <address>: /api/util/user_data.api
+[debug][9.20.14] debug_trace.js:368:16 - trace api util_user_data player 100000003: encrypted status 0, 12 reads, 1 write, 0 notes, 180 ms -> logs\debug\20261217-212014.544-87-util_user_data-100000003.json
+[debug][9.20.14] routes.js:959:20 - Req <address>: /api/useritem/get_equipment.api
+[debug][9.20.15] debug_trace.js:368:16 - trace api useritem_get_equipment player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 101 ms -> logs\debug\20261217-212014.910-88-useritem_get_equipment-100000003.json
+[debug][9.20.15] routes.js:959:20 - Req <address>: /api/useritem/get_consume_item.api
+[debug][9.20.15] debug_trace.js:368:16 - trace api useritem_get_consume_item player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 84 ms -> logs\debug\20261217-212015.690-89-useritem_get_consume_item-100000003.json
+[debug][9.20.15] routes.js:959:20 - Req <address>: /api/useritem/get_summon_beast.api
+[debug][9.20.16] debug_trace.js:368:16 - trace api useritem_get_summon_beast player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 95 ms -> logs\debug\20261217-212015.950-90-useritem_get_summon_beast-100000003.json
+[debug][9.20.16] routes.js:959:20 - Req <address>: /api/useritem/get_passive_ability.api
+[debug][9.20.16] debug_trace.js:368:16 - trace api useritem_get_passive_ability player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 135 ms -> logs\debug\20261217-212016.228-91-useritem_get_passive_ability-100000003.json
+[debug][9.20.17] routes.js:959:20 - Req <address>: /api/useritem/get_character.api
+[debug][9.20.17] debug_trace.js:368:16 - trace api useritem_get_character player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 111 ms -> logs\debug\20261217-212017.006-92-useritem_get_character-100000003.json
+[debug][9.20.17] routes.js:959:20 - Req <address>: /api/user/get_party_info.api
+[debug][9.20.17] debug_trace.js:368:16 - trace api user_get_party_info player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 88 ms -> logs\debug\20261217-212017.802-93-user_get_party_info-100000003.json
+[debug][9.20.18] routes.js:959:20 - Req <address>: /api/util/load_client_data.api
+[debug][9.20.18] debug_trace.js:368:16 - trace api util_load_client_data player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 85 ms -> logs\debug\20261217-212018.051-94-util_load_client_data-100000003.json
+[debug][9.20.18] routes.js:959:20 - Req <address>: /api/useritem/get_stamp.api
+[debug][9.20.18] debug_trace.js:368:16 - trace api useritem_get_stamp player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 81 ms -> logs\debug\20261217-212018.303-95-useritem_get_stamp-100000003.json
+[debug][9.20.18] routes.js:959:20 - Req <address>: /api/useritem/get_saying.api
+[debug][9.20.18] debug_trace.js:368:16 - trace api useritem_get_saying player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 85 ms -> logs\debug\20261217-212018.654-96-useritem_get_saying-100000003.json
+[debug][9.20.18] routes.js:959:20 - Req <address>: /api/useritem/get_status_icon.api
+[debug][9.20.19] debug_trace.js:368:16 - trace api useritem_get_status_icon player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 78 ms -> logs\debug\20261217-212018.890-97-useritem_get_status_icon-100000003.json
+[debug][9.20.19] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.20.19] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 165 ms -> logs\debug\20261217-212019.128-98-quest_field-100000003.json
+[debug][9.20.19] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.20.19] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 158 ms -> logs\debug\20261217-212019.502-99-quest_world-100000003.json
+[debug][9.20.19] routes.js:959:20 - Req <address>: /api/mission/get_mission.api
+[debug][9.20.20] debug_trace.js:368:16 - trace api mission_get_mission player 100000003: encrypted status 0, 329 reads, 0 writes, 0 notes, 261 ms -> logs\debug\20261217-212019.886-100-mission_get_mission-100000003.json
+[debug][9.20.21] routes.js:959:20 - Req <address>: /api/login/login_check.api
+[debug][9.20.21] debug_trace.js:368:16 - trace api login_login_check player 100000003: encrypted status 0, 5 reads, 1 write, 0 notes, 100 ms -> logs\debug\20261217-212021.108-101-login_login_check-100000003.json
+[debug][9.20.22] routes.js:959:20 - Req <address>: /api/user/get_summonboard_condition.api
+[debug][9.20.22] debug_trace.js:368:16 - trace api user_get_summonboard_condition player 100000003: encrypted status 0, 0 reads, 0 writes, 0 notes, 89 ms -> logs\debug\20261217-212022.467-102-user_get_summonboard_condition-100000003.json
+[debug][9.20.24] routes.js:959:20 - Req <address>: /api/quest/get_quest_schedule.api
+[debug][9.20.24] debug_trace.js:368:16 - trace api quest_get_quest_schedule player 100000003: encrypted status 0, 0 reads, 0 writes, 0 notes, 16 ms -> logs\debug\20261217-212024.702-103-quest_get_quest_schedule-100000003.json
+[debug][9.20.24] routes.js:959:20 - Req <address>: /api/payment/get_products.api
+[debug][9.20.24] debug_trace.js:368:16 - trace api payment_get_products player 100000003: encrypted status 2210, 0 reads, 0 writes, 0 notes, 24 ms -> logs\debug\20261217-212024.933-104-payment_get_products-100000003.json
+[debug][9.20.25] routes.js:959:20 - Req <address>: /api/presentbox/get_list.api
+[debug][9.20.25] debug_trace.js:368:16 - trace api presentbox_get_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 81 ms -> logs\debug\20261217-212025.171-105-presentbox_get_list-100000003.json
+[debug][9.20.25] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.20.25] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 42 ms -> logs\debug\20261217-212025.515-106-coop_get_list-100000003.json
+[debug][9.20.25] routes.js:959:20 - Req <address>: /api/info/get_information_list.api
+[debug][9.20.25] debug_trace.js:368:16 - trace api info_get_information_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 15 ms -> logs\debug\20261217-212025.652-107-info_get_information_list-100000003.json
+[debug][9.20.28] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.20.28] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 149 ms -> logs\debug\20261217-212028.710-108-quest_world-100000003.json
+[debug][9.20.32] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.20.32] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 260 ms -> logs\debug\20261217-212032.545-109-quest_get_event_list-100000003.json
+[debug][9.20.33] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.20.33] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 17 ms -> logs\debug\20261217-212033.131-110-shop_get_equipment_shop_list-100000003.json
+[debug][9.20.40] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.20.40] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 165 ms -> logs\debug\20261217-212040.140-111-quest_field-100000003.json
+[debug][9.20.40] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.20.40] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 128 ms -> logs\debug\20261217-212040.713-112-quest_get_quest_condition-100000003.json
+[debug][9.20.41] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.20.41] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 49 ms -> logs\debug\20261217-212041.476-113-coop_get_list-100000003.json
+[debug][9.20.43] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.20.43] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 275 ms -> logs\debug\20261217-212043.297-114-quest_get_event_list-100000003.json
+[debug][9.20.44] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.20.44] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 22 ms -> logs\debug\20261217-212044.129-115-shop_get_equipment_shop_list-100000003.json
+[debug][9.20.47] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.20.47] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 127 ms -> logs\debug\20261217-212047.257-116-quest_field-100000003.json
+[debug][9.20.47] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.20.47] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 7 reads, 1 write, 0 notes, 102 ms -> logs\debug\20261217-212047.542-117-quest_get_quest_condition-100000003.json
+[debug][9.20.57] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.20.57] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 42 ms -> logs\debug\20261217-212057.547-118-coop_get_list-100000003.json
+[debug][9.20.58] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.20.59] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 252 ms -> logs\debug\20261217-212058.949-119-quest_get_event_list-100000003.json
+[debug][9.20.59] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.20.59] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 19 ms -> logs\debug\20261217-212059.854-120-shop_get_equipment_shop_list-100000003.json
+[debug][9.22.01] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.22.01] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 36 ms -> logs\debug\20261217-212201.085-121-coop_get_list-100000003.json
+[debug][9.22.03] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.22.03] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 147 ms -> logs\debug\20261217-212203.446-122-quest_field-100000003.json
+[debug][9.22.03] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.22.03] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 112 ms -> logs\debug\20261217-212203.762-123-quest_get_quest_condition-100000003.json
+[debug][9.22.05] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.22.06] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 264 ms -> logs\debug\20261217-212205.829-124-quest_get_event_list-100000003.json
+[debug][9.22.06] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.22.06] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 17 ms -> logs\debug\20261217-212206.721-125-shop_get_equipment_shop_list-100000003.json
+[debug][9.22.09] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.22.09] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 5 reads, 0 writes, 0 notes, 159 ms -> logs\debug\20261217-212209.478-126-quest_field-100000003.json
+[debug][9.22.09] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.22.09] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 107 ms -> logs\debug\20261217-212209.781-127-quest_get_quest_condition-100000003.json
+[debug][9.22.11] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.22.11] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 228 ms -> logs\debug\20261217-212211.642-128-quest_get_event_list-100000003.json
+[debug][9.22.12] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.22.12] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 20 ms -> logs\debug\20261217-212212.179-129-shop_get_equipment_shop_list-100000003.json
+[debug][9.22.14] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.22.14] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 139 ms -> logs\debug\20261217-212214.513-130-quest_field-100000003.json
+[debug][9.22.14] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.22.15] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 111 ms -> logs\debug\20261217-212214.826-131-quest_get_quest_condition-100000003.json
+[debug][9.22.16] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.22.16] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 47 ms -> logs\debug\20261217-212216.368-132-coop_get_list-100000003.json
+[debug][9.22.19] routes.js:959:20 - Req <address>: /api/friend/supporters.api
+[debug][9.22.19] debug_trace.js:368:16 - trace api friend_supporters player 100000003: encrypted status 0, 16 reads, 0 writes, 0 notes, 68 ms -> logs\debug\20261217-212219.332-133-friend_supporters-100000003.json
+[debug][9.22.22] routes.js:959:20 - Req <address>: /api/quest/quest_start.api
+[debug][9.22.23] debug_trace.js:368:16 - trace api quest_quest_start player 100000003: encrypted status 0, 8 reads, 2 writes, 1 note, 153 ms -> logs\debug\20261217-212222.895-134-quest_quest_start-100000003.json
+[debug][9.23.31] routes.js:959:20 - Req <address>: /api/quest/quest_end.api
+[debug][9.23.31] debug_trace.js:368:16 - trace api quest_quest_end player 100000003: encrypted status 0, 639 reads, 6 writes, 3 notes, 285 ms -> logs\debug\20261217-212331.122-135-quest_quest_end-100000003.json
+[debug][9.24.24] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.24.24] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 219 ms -> logs\debug\20261217-212424.706-136-quest_world-100000003.json
+[debug][9.24.28] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.24.28] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 47 ms -> logs\debug\20261217-212428.139-137-coop_get_list-100000003.json
+[debug][9.24.32] routes.js:959:20 - Req <address>: /api/friend/supporters.api
+[debug][9.24.32] debug_trace.js:368:16 - trace api friend_supporters player 100000003: encrypted status 0, 16 reads, 0 writes, 0 notes, 66 ms -> logs\debug\20261217-212432.245-138-friend_supporters-100000003.json
+[debug][9.24.41] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.24.41] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 268 ms -> logs\debug\20261217-212441.510-139-quest_get_event_list-100000003.json
+[debug][9.24.42] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.24.42] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 22 ms -> logs\debug\20261217-212442.435-140-shop_get_equipment_shop_list-100000003.json
+[debug][9.24.43] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.24.43] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 45 ms -> logs\debug\20261217-212443.369-141-coop_get_list-100000003.json
+[debug][9.24.48] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.24.48] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 5 reads, 0 writes, 0 notes, 160 ms -> logs\debug\20261217-212448.113-142-quest_field-100000003.json
+[debug][9.24.48] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.24.48] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 95 ms -> logs\debug\20261217-212448.538-143-quest_get_quest_condition-100000003.json
+[debug][9.24.59] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.24.59] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 43 ms -> logs\debug\20261217-212459.836-144-coop_get_list-100000003.json
+[debug][9.25.01] routes.js:959:20 - Req <address>: /api/useritem/set_equipment.api
+[debug][9.25.01] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000003: encrypted status 0, 6 reads, 0 writes, 0 notes, 506 ms -> logs\debug\20261217-212501.175-145-useritem_set_equipment-100000003.json
+[debug][9.25.08] routes.js:959:20 - Req <address>: /api/useritem/set_equipment.api
+[debug][9.25.08] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000003: encrypted status 0, 3 reads, 1 write, 0 notes, 107 ms -> logs\debug\20261217-212508.437-146-useritem_set_equipment-100000003.json
+[debug][9.25.14] routes.js:959:20 - Req <address>: /api/useritem/set_equipment.api
+[debug][9.25.15] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000003: encrypted status 0, 3 reads, 1 write, 0 notes, 98 ms -> logs\debug\20261217-212514.889-147-useritem_set_equipment-100000003.json
+[debug][9.25.22] routes.js:959:20 - Req <address>: /api/quest/quest_start.api
+[debug][9.25.22] debug_trace.js:368:16 - trace api quest_quest_start player 100000003: encrypted status 0, 8 reads, 2 writes, 1 note, 173 ms -> logs\debug\20261217-212522.193-148-quest_quest_start-100000003.json
+[debug][9.30.39] routes.js:959:20 - Req <address>: /api/quest/quest_end.api
+[debug][9.30.39] debug_trace.js:368:16 - trace api quest_quest_end player 100000003: encrypted status 0, 641 reads, 7 writes, 3 notes, 407 ms -> logs\debug\20261217-213039.490-149-quest_quest_end-100000003.json
+[debug][9.30.59] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.30.59] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 153 ms -> logs\debug\20261217-213059.776-150-quest_world-100000003.json
+[debug][9.31.02] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.31.02] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 58 ms -> logs\debug\20261217-213102.874-151-coop_get_list-100000003.json
+[debug][9.31.03] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.31.03] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 5 reads, 0 writes, 0 notes, 146 ms -> logs\debug\20261217-213103.261-152-quest_field-100000003.json
+[debug][9.31.03] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.31.03] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 145 ms -> logs\debug\20261217-213103.561-153-quest_get_quest_condition-100000003.json
+[debug][9.31.08] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.31.08] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 231 ms -> logs\debug\20261217-213108.466-154-quest_get_event_list-100000003.json
+[debug][9.31.08] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.31.09] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 22 ms -> logs\debug\20261217-213108.993-155-shop_get_equipment_shop_list-100000003.json
+[debug][9.31.13] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.31.14] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 152 ms -> logs\debug\20261217-213113.969-156-quest_field-100000003.json
+[debug][9.31.14] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.31.14] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 106 ms -> logs\debug\20261217-213114.305-157-quest_get_quest_condition-100000003.json
+[debug][9.31.18] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.31.18] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 47 ms -> logs\debug\20261217-213118.344-158-coop_get_list-100000003.json
+[debug][9.31.25] routes.js:959:20 - Req <address>: /api/useritem/set_equipment.api
+[debug][9.31.25] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000003: encrypted status 0, 3 reads, 0 writes, 0 notes, 98 ms -> logs\debug\20261217-213125.410-159-useritem_set_equipment-100000003.json
+[debug][9.31.36] routes.js:959:20 - Req <address>: /api/useritem/set_equipment.api
+[debug][9.31.36] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000003: encrypted status 0, 3 reads, 1 write, 0 notes, 86 ms -> logs\debug\20261217-213136.671-160-useritem_set_equipment-100000003.json
+[debug][9.31.42] routes.js:959:20 - Req <address>: /api/useritem/set_equipment.api
+[debug][9.31.42] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000003: encrypted status 0, 3 reads, 1 write, 0 notes, 99 ms -> logs\debug\20261217-213142.628-161-useritem_set_equipment-100000003.json
+[debug][9.31.46] routes.js:959:20 - Req <address>: /api/friend/supporters.api
+[debug][9.31.46] debug_trace.js:368:16 - trace api friend_supporters player 100000003: encrypted status 0, 16 reads, 0 writes, 0 notes, 70 ms -> logs\debug\20261217-213146.178-162-friend_supporters-100000003.json
+[debug][9.31.50] routes.js:959:20 - Req <address>: /api/quest/quest_start.api
+[debug][9.31.50] debug_trace.js:368:16 - trace api quest_quest_start player 100000003: encrypted status 0, 8 reads, 2 writes, 1 note, 127 ms -> logs\debug\20261217-213150.062-163-quest_quest_start-100000003.json
+[debug][9.32.49] routes.js:959:20 - Req <address>: /api/quest/quest_end.api
+[debug][9.32.49] debug_trace.js:368:16 - trace api quest_quest_end player 100000003: encrypted status 0, 639 reads, 6 writes, 3 notes, 292 ms -> logs\debug\20261217-213249.283-164-quest_quest_end-100000003.json
+[debug][9.33.15] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.33.15] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 143 ms -> logs\debug\20261217-213315.702-165-quest_world-100000003.json
+[debug][9.33.18] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.33.18] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 35 ms -> logs\debug\20261217-213318.811-166-coop_get_list-100000003.json
+[debug][9.33.26] routes.js:959:20 - Req <address>: /api/friend/supporters.api
+[debug][9.33.26] debug_trace.js:368:16 - trace api friend_supporters player 100000003: encrypted status 0, 16 reads, 0 writes, 0 notes, 65 ms -> logs\debug\20261217-213326.293-167-friend_supporters-100000003.json
+[debug][9.33.30] routes.js:959:20 - Req <address>: /api/quest/quest_start.api
+[debug][9.33.30] debug_trace.js:368:16 - trace api quest_quest_start player 100000003: encrypted status 0, 8 reads, 2 writes, 1 note, 129 ms -> logs\debug\20261217-213330.335-168-quest_quest_start-100000003.json
+[debug][9.34.51] routes.js:959:20 - Req <address>: /api/quest/quest_end.api
+[debug][9.34.51] debug_trace.js:368:16 - trace api quest_quest_end player 100000003: encrypted status 0, 639 reads, 6 writes, 3 notes, 319 ms -> logs\debug\20261217-213451.205-169-quest_quest_end-100000003.json
+[debug][9.35.16] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.35.16] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 183 ms -> logs\debug\20261217-213516.218-170-quest_world-100000003.json
+[debug][9.35.19] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.35.19] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 42 ms -> logs\debug\20261217-213519.385-171-coop_get_list-100000003.json
+[debug][9.35.27] routes.js:959:20 - Req <address>: /loadbalancing/api/v100/inquiry
+[debug][9.35.27] debug_trace.js:368:16 - trace multi loadbalancing_inquiry: unencrypted status 200, 0 reads, 0 writes, 0 notes, 11 ms -> logs\debug\20261217-213527.486-172-loadbalancing_inquiry.json
+[debug][9.35.27] routes.js:959:20 - Req <address>: /api/useritem/get_saying.api
+[debug][9.35.27] routes.js:959:20 - Req <address>: /api/quest/get_photon_authkey.api
+[debug][9.35.27] debug_trace.js:368:16 - trace api useritem_get_saying player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 97 ms -> logs\debug\20261217-213527.581-173-useritem_get_saying-100000003.json
+[debug][9.35.27] debug_trace.js:368:16 - trace api quest_get_photon_authkey player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 23 ms -> logs\debug\20261217-213527.761-174-quest_get_photon_authkey-100000003.json
+[debug][9.35.27] debug_trace.js:597:20 - photon peer 1 connect connect
+[debug][9.35.28] debug_trace.js:597:20 - photon peer 1 recv INIT
+[debug][9.35.28] debug_trace.js:597:20 - photon peer 1 send INIT_RESPONSE
+[debug][9.35.28] debug_trace.js:597:20 - photon peer 1 send EVENT APP_STATS
+[debug][9.35.28] debug_trace.js:597:20 - photon peer 1 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][9.35.28] debug_trace.js:597:20 - photon peer 1 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][9.35.28] debug_trace.js:597:20 - photon peer 1 recv OPERATION AUTHENTICATE
+[debug][9.35.28] debug_trace.js:597:20 - photon peer 1 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][9.35.28] routes.js:959:20 - Req <address>: /loadbalancing/api/v100/enter
+[debug][9.35.28] debug_trace.js:368:16 - trace multi loadbalancing_enter: unencrypted status 200, 0 reads, 0 writes, 0 notes, 12 ms -> logs\debug\20261217-213528.669-175-loadbalancing_enter.json
+[debug][9.35.29] debug_trace.js:597:20 - photon peer 1 recv OPERATION CREATE_ROOM
+[debug][9.35.29] debug_trace.js:597:20 - photon peer 1 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][9.35.29] debug_trace.js:597:20 - photon peer 1 disconnect disconnect
+[debug][9.35.29] debug_trace.js:597:20 - photon peer 2 connect connect
+[debug][9.35.29] debug_trace.js:597:20 - photon peer 2 recv INIT
+[debug][9.35.29] debug_trace.js:597:20 - photon peer 2 send INIT_RESPONSE
+[debug][9.35.29] debug_trace.js:597:20 - photon peer 2 send EVENT APP_STATS
+[debug][9.35.29] debug_trace.js:597:20 - photon peer 2 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][9.35.29] debug_trace.js:597:20 - photon peer 2 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][9.35.30] debug_trace.js:597:20 - photon peer 2 recv OPERATION AUTHENTICATE
+[debug][9.35.30] debug_trace.js:597:20 - photon peer 2 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][9.35.30] debug_trace.js:597:20 - photon peer 2 recv OPERATION CREATE_ROOM
+[debug][9.35.30] debug_trace.js:597:20 - photon peer 2 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][9.35.30] debug_trace.js:597:20 - photon peer 2 send EVENT JOIN
+[debug][9.35.30] debug_trace.js:597:20 - photon peer 2 recv OPERATION SET_PROPERTIES
+[debug][9.35.30] debug_trace.js:597:20 - photon peer 2 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][9.35.30] routes.js:959:20 - Req <address>: /loadbalancing/api/v100/status
+[debug][9.35.30] debug_trace.js:368:16 - trace multi loadbalancing_status: unencrypted status 200, 0 reads, 0 writes, 0 notes, 12 ms -> logs\debug\20261217-213530.296-176-loadbalancing_status.json
+[debug][9.35.30] routes.js:959:20 - Req <address>: /api/friend/friends.api
+[debug][9.35.30] debug_trace.js:368:16 - trace api friend_friends player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 30 ms -> logs\debug\20261217-213530.628-177-friend_friends-100000003.json
+[debug][9.35.32] debug_trace.js:597:20 - photon peer 2 recv OPERATION SET_PROPERTIES
+[debug][9.35.32] debug_trace.js:597:20 - photon peer 2 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][9.35.37] debug_trace.js:597:20 - photon peer 2 recv OPERATION SET_PROPERTIES
+[debug][9.35.37] debug_trace.js:597:20 - photon peer 2 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][9.35.37] routes.js:959:20 - Req <address>: /api/user/set_party_info.api
+[debug][9.35.37] debug_trace.js:368:16 - trace api user_set_party_info player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 93 ms -> logs\debug\20261217-213537.368-178-user_set_party_info-100000003.json
+[debug][9.35.37] routes.js:959:20 - Req <address>: /api/coop/create_coop_key.api
+[info] coop/create_coop_key: uid 1000003 locked a party for quest 60288 (uck 1).
+[debug][9.35.37] debug_trace.js:368:16 - trace api coop_create_coop_key player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 19 ms -> logs\debug\20261217-213537.617-179-coop_create_coop_key-100000003.json
+[debug][9.35.37] routes.js:959:20 - Req <address>: /matching/api/v100/battlestart
+[debug][9.35.37] debug_trace.js:368:16 - trace multi matching_battlestart: unencrypted status 200, 0 reads, 0 writes, 0 notes, 7 ms -> logs\debug\20261217-213537.871-180-matching_battlestart.json
+[debug][9.35.38] routes.js:959:20 - Req <address>: /api/coop/get_party.api
+[debug][9.35.38] debug_trace.js:368:16 - trace api coop_get_party player 100000003: encrypted status 0, 16 reads, 0 writes, 0 notes, 89 ms -> logs\debug\20261217-213538.119-181-coop_get_party-100000003.json
+[debug][9.35.39] routes.js:959:20 - Req <address>: /api/quest/quest_start.api
+[debug][9.35.39] debug_trace.js:368:16 - trace api quest_quest_start player 100000003: encrypted status 0, 9 reads, 2 writes, 1 note, 119 ms -> logs\debug\20261217-213539.256-182-quest_quest_start-100000003.json
+[debug][9.35.39] debug_trace.js:597:20 - photon peer 2 recv OPERATION LEAVE
+[debug][9.35.39] debug_trace.js:597:20 - photon peer 2 send OPERATION_RESPONSE LEAVE return 0
+[debug][9.35.40] debug_trace.js:597:20 - photon peer 2 disconnect disconnect
+[debug][9.35.41] debug_trace.js:597:20 - photon peer 3 connect connect
+[debug][9.35.41] debug_trace.js:597:20 - photon peer 3 recv INIT
+[debug][9.35.41] debug_trace.js:597:20 - photon peer 3 send INIT_RESPONSE
+[debug][9.35.41] debug_trace.js:597:20 - photon peer 3 send EVENT APP_STATS
+[debug][9.35.41] debug_trace.js:597:20 - photon peer 3 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][9.35.41] debug_trace.js:597:20 - photon peer 3 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][9.35.41] debug_trace.js:597:20 - photon peer 3 recv OPERATION AUTHENTICATE
+[debug][9.35.41] debug_trace.js:597:20 - photon peer 3 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][9.35.42] debug_trace.js:597:20 - photon peer 3 disconnect disconnect
+[debug][9.35.42] routes.js:959:20 - Req <address>: /loadbalancing/api/v100/leave
+[debug][9.35.42] debug_trace.js:368:16 - trace multi loadbalancing_leave: unencrypted status 200, 0 reads, 0 writes, 0 notes, 9 ms -> logs\debug\20261217-213542.311-183-loadbalancing_leave.json
+[debug][9.37.05] routes.js:959:20 - Req <address>: /api/quest/quest_end.api
+[debug][9.37.05] debug_trace.js:368:16 - trace api quest_quest_end player 100000003: encrypted status 0, 640 reads, 7 writes, 3 notes, 307 ms -> logs\debug\20261217-213705.092-184-quest_quest_end-100000003.json
+[debug][9.37.26] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.37.26] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 173 ms -> logs\debug\20261217-213726.688-185-quest_world-100000003.json
+[debug][9.37.29] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.37.29] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 48 ms -> logs\debug\20261217-213729.810-186-coop_get_list-100000003.json
+[debug][9.37.30] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.37.30] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 165 ms -> logs\debug\20261217-213730.170-187-quest_field-100000003.json
+[debug][9.37.30] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.37.30] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 110 ms -> logs\debug\20261217-213730.498-188-quest_get_quest_condition-100000003.json
+[debug][9.37.38] routes.js:959:20 - Req <address>: /api/quest/get_quest_schedule.api
+[debug][9.37.38] debug_trace.js:368:16 - trace api quest_get_quest_schedule player 100000003: encrypted status 0, 0 reads, 0 writes, 0 notes, 19 ms -> logs\debug\20261217-213738.362-189-quest_get_quest_schedule-100000003.json
+[debug][9.37.38] routes.js:959:20 - Req <address>: /api/payment/get_products.api
+[debug][9.37.38] debug_trace.js:368:16 - trace api payment_get_products player 100000003: encrypted status 2210, 0 reads, 0 writes, 0 notes, 13 ms -> logs\debug\20261217-213738.641-190-payment_get_products-100000003.json
+[debug][9.37.38] routes.js:959:20 - Req <address>: /api/presentbox/get_list.api
+[debug][9.37.38] debug_trace.js:368:16 - trace api presentbox_get_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 84 ms -> logs\debug\20261217-213738.841-191-presentbox_get_list-100000003.json
+[debug][9.37.39] routes.js:959:20 - Req <address>: /api/info/get_information_list.api
+[debug][9.37.39] debug_trace.js:368:16 - trace api info_get_information_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 16 ms -> logs\debug\20261217-213739.318-192-info_get_information_list-100000003.json
+[debug][9.37.41] routes.js:959:20 - Req <address>: /api/info/get_information_list.api
+[debug][9.37.41] debug_trace.js:368:16 - trace api info_get_information_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 17 ms -> logs\debug\20261217-213741.374-193-info_get_information_list-100000003.json
+[debug][9.37.42] routes.js:959:20 - Req <address>: /api/info/get_information_detail.api
+[debug][9.37.42] debug_trace.js:368:16 - trace api info_get_information_detail player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 19 ms -> logs\debug\20261217-213742.943-194-info_get_information_detail-100000003.json
+[debug][9.37.43] routes.js:959:20 - Req <address>: /api/info/information_detail.html
+[debug][9.37.43] routes.js:959:20 - Req <address>: /static/css/index-BjyeWRPU.css
+[debug][9.37.43] routes.js:959:20 - Req <address>: /static/js/index-CLjLekz0.js
+[debug][9.37.44] routes.js:959:20 - Req <address>: /static/css/Events-CzRixoR-.css
+[debug][9.37.44] routes.js:959:20 - Req <address>: /static/js/Events-Dfyt5TGP.js
+[debug][9.37.44] routes.js:959:20 - Req <address>: /static/img/favicon-1vFliNNL.ico
+[debug][9.37.44] routes.js:959:20 - Req <address>: /static/img/favicon-1vFliNNL.ico
+[debug][9.37.44] routes.js:959:20 - Req <address>: /login/events_resume
+[debug][9.37.44] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0022.g1t
+[debug][9.37.44] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0044.g1t
+[debug][9.37.44] routes.js:959:20 - Req <address>: /login/events_player
+[debug][9.37.45] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0063.g1t
+[debug][9.37.45] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.37.45] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 34 ms -> logs\debug\20261217-213745.362-195-coop_get_list-100000003.json
+[debug][9.37.46] routes.js:959:20 - Req <address>: /rawAsset/EventTitle1034.g1t
+[debug][9.37.46] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0061.g1t
+[debug][9.37.46] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0085.g1t
+[debug][9.37.46] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0093.g1t
+[debug][9.37.46] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0103.g1t
+[debug][9.37.46] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0117.g1t
+[debug][9.37.46] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0118.g1t
+[debug][9.37.46] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0121.g1t
+[debug][9.37.46] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0131.g1t
+[debug][9.37.46] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0134.g1t
+[debug][9.37.46] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0128.g1t
+[debug][9.37.46] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0145.g1t
+[debug][9.37.47] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0133.g1t
+[debug][9.37.47] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0157.g1t
+[debug][9.37.47] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0164.g1t
+[debug][9.37.47] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0169.g1t
+[debug][9.37.47] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0171.g1t
+[debug][9.37.48] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0176.g1t
+[debug][9.37.48] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0208.g1t
+[debug][9.37.48] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0199.g1t
+[debug][9.37.48] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0231.g1t
+[debug][9.37.48] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0230.g1t
+[debug][9.37.48] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0247.g1t
+[debug][9.37.48] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0253.g1t
+[debug][9.37.48] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0260.g1t
+[debug][9.37.49] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0273.g1t
+[debug][9.37.49] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0270.g1t
+[debug][9.37.49] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0277.g1t
+[debug][9.37.49] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0286.g1t
+[debug][9.37.49] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0292.g1t
+[debug][9.37.49] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0293.g1t
+[debug][9.37.49] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0298.g1t
+[debug][9.37.50] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0301.g1t
+[debug][9.37.50] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0311.g1t
+[debug][9.37.50] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0314.g1t
+[debug][9.37.50] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0320.g1t
+[debug][9.37.50] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0331.g1t
+[debug][9.37.50] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0330.g1t
+[debug][9.37.50] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0335.g1t
+[debug][9.37.50] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0521.g1t
+[debug][9.37.50] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0339.g1t
+[debug][9.37.51] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0341.g1t
+[debug][9.37.51] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0346.g1t
+[debug][9.37.51] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0347.g1t
+[debug][9.37.51] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0356.g1t
+[debug][9.37.51] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0360.g1t
+[debug][9.37.52] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0364.g1t
+[debug][9.37.52] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0366.g1t
+[debug][9.37.52] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0367.g1t
+[debug][9.37.52] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0376.g1t
+[debug][9.37.52] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0384.g1t
+[debug][9.37.52] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0392.g1t
+[debug][9.37.53] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0398.g1t
+[debug][9.37.53] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0414.g1t
+[debug][9.37.53] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0424.g1t
+[debug][9.37.53] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0430.g1t
+[debug][9.37.53] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0439.g1t
+[debug][9.37.53] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0455.g1t
+[debug][9.37.53] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0480.g1t
+[debug][9.37.53] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0501.g1t
+[debug][9.37.53] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0463.g1t
+[debug][9.37.56] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0469.g1t
+[debug][9.37.56] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0475.g1t
+[debug][9.37.56] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0487.g1t
+[debug][9.37.56] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0494.g1t
+[debug][9.37.56] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0500.g1t
+[debug][9.37.56] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0503.g1t
+[debug][9.37.56] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0507.g1t
+[debug][9.37.57] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0509.g1t
+[debug][9.37.57] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0514.g1t
+[debug][9.37.57] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0517.g1t
+[debug][9.37.57] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0527.g1t
+[debug][9.37.57] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0531.g1t
+[debug][9.37.57] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0533.g1t
+[debug][9.37.58] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0537.g1t
+[debug][9.37.58] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0539.g1t
+[debug][9.37.58] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0541.g1t
+[debug][9.37.58] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0544.g1t
+[debug][9.37.58] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0556.g1t
+[debug][9.37.58] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0560.g1t
+[debug][9.37.59] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0561.g1t
+[debug][9.37.59] routes.js:959:20 - Req <address>: /rawAsset/EventTitle0563.g1t
+[debug][9.38.04] routes.js:959:20 - Req <address>: /api/info/update_events.api
+[debug][9.38.12] routes.js:959:20 - Req <address>: /api/info/update_events.api
+[debug][9.38.29] routes.js:959:20 - Req <address>: /api/util/get_init_params.api
+[debug][9.38.29] client_codes.js:136:20 - GL Android client: GL 1.35.1 Android client, update 4.
+[debug][9.38.29] routes.js:959:20 - Req <address>: /api/session/create_native_token.api
+[debug][9.38.29] routes.js:959:20 - Req <address>: /native/session
+[debug][9.38.29] routes.js:959:20 - Req <address>: /api/session/start.api
+[info] Session started for player_id 100000003.
+[debug][9.38.30] routes.js:959:20 - Req <address>: /api/master/get_master.api
+[debug][9.38.30] debug_trace.js:368:16 - trace api master_get_master player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 22 ms -> logs\debug\20261217-213830.019-196-master_get_master-100000003.json
+[debug][9.38.30] routes.js:959:20 - Req <address>: /api/master/get_master.api
+[debug][9.38.30] debug_trace.js:368:16 - trace api master_get_master player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 17 ms -> logs\debug\20261217-213830.266-197-master_get_master-100000003.json
+[debug][9.38.30] routes.js:959:20 - Req <address>: /api/master/check_update_cdn.api
+[debug][9.38.30] debug_trace.js:368:16 - trace api master_check_update_cdn player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 21 ms -> logs\debug\20261217-213830.471-198-master_check_update_cdn-100000003.json
+[debug][9.38.40] routes.js:959:20 - Req <address>: /api/util/user_data.api
+[debug][9.38.41] debug_trace.js:368:16 - trace api util_user_data player 100000003: encrypted status 0, 12 reads, 1 write, 0 notes, 146 ms -> logs\debug\20261217-213840.980-199-util_user_data-100000003.json
+[debug][9.38.41] routes.js:959:20 - Req <address>: /api/useritem/get_equipment.api
+[debug][9.38.41] debug_trace.js:368:16 - trace api useritem_get_equipment player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 88 ms -> logs\debug\20261217-213841.289-200-useritem_get_equipment-100000003.json
+[debug][9.38.41] routes.js:959:20 - Req <address>: /api/useritem/get_consume_item.api
+[debug][9.38.42] debug_trace.js:368:16 - trace api useritem_get_consume_item player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 97 ms -> logs\debug\20261217-213841.965-201-useritem_get_consume_item-100000003.json
+[debug][9.38.42] routes.js:959:20 - Req <address>: /api/useritem/get_summon_beast.api
+[debug][9.38.42] debug_trace.js:368:16 - trace api useritem_get_summon_beast player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 97 ms -> logs\debug\20261217-213842.224-202-useritem_get_summon_beast-100000003.json
+[debug][9.38.42] routes.js:959:20 - Req <address>: /api/useritem/get_passive_ability.api
+[debug][9.38.42] debug_trace.js:368:16 - trace api useritem_get_passive_ability player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 132 ms -> logs\debug\20261217-213842.536-203-useritem_get_passive_ability-100000003.json
+[debug][9.38.43] routes.js:959:20 - Req <address>: /api/useritem/get_character.api
+[debug][9.38.43] debug_trace.js:368:16 - trace api useritem_get_character player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 117 ms -> logs\debug\20261217-213843.309-204-useritem_get_character-100000003.json
+[debug][9.38.44] routes.js:959:20 - Req <address>: /api/user/get_party_info.api
+[debug][9.38.44] debug_trace.js:368:16 - trace api user_get_party_info player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 89 ms -> logs\debug\20261217-213844.059-205-user_get_party_info-100000003.json
+[debug][9.38.44] routes.js:959:20 - Req <address>: /api/util/load_client_data.api
+[debug][9.38.44] debug_trace.js:368:16 - trace api util_load_client_data player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 76 ms -> logs\debug\20261217-213844.305-206-util_load_client_data-100000003.json
+[debug][9.38.44] routes.js:959:20 - Req <address>: /api/useritem/get_stamp.api
+[debug][9.38.44] debug_trace.js:368:16 - trace api useritem_get_stamp player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 77 ms -> logs\debug\20261217-213844.566-207-useritem_get_stamp-100000003.json
+[debug][9.38.44] routes.js:959:20 - Req <address>: /api/useritem/get_saying.api
+[debug][9.38.45] debug_trace.js:368:16 - trace api useritem_get_saying player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 71 ms -> logs\debug\20261217-213844.890-208-useritem_get_saying-100000003.json
+[debug][9.38.45] routes.js:959:20 - Req <address>: /api/useritem/get_status_icon.api
+[debug][9.38.45] debug_trace.js:368:16 - trace api useritem_get_status_icon player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 89 ms -> logs\debug\20261217-213845.101-209-useritem_get_status_icon-100000003.json
+[debug][9.38.45] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.38.45] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 140 ms -> logs\debug\20261217-213845.362-210-quest_field-100000003.json
+[debug][9.38.45] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.38.45] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 136 ms -> logs\debug\20261217-213845.726-211-quest_world-100000003.json
+[debug][9.38.46] routes.js:959:20 - Req <address>: /api/mission/get_mission.api
+[debug][9.38.46] debug_trace.js:368:16 - trace api mission_get_mission player 100000003: encrypted status 0, 326 reads, 0 writes, 0 notes, 240 ms -> logs\debug\20261217-213846.099-212-mission_get_mission-100000003.json
+[debug][9.38.47] routes.js:959:20 - Req <address>: /api/login/login_check.api
+[debug][9.38.47] debug_trace.js:368:16 - trace api login_login_check player 100000003: encrypted status 0, 5 reads, 1 write, 0 notes, 109 ms -> logs\debug\20261217-213847.533-213-login_login_check-100000003.json
+[debug][9.38.48] routes.js:959:20 - Req <address>: /api/user/get_summonboard_condition.api
+[debug][9.38.49] debug_trace.js:368:16 - trace api user_get_summonboard_condition player 100000003: encrypted status 0, 0 reads, 0 writes, 0 notes, 77 ms -> logs\debug\20261217-213848.902-214-user_get_summonboard_condition-100000003.json
+[debug][9.38.51] routes.js:959:20 - Req <address>: /api/quest/get_quest_schedule.api
+[debug][9.38.51] debug_trace.js:368:16 - trace api quest_get_quest_schedule player 100000003: encrypted status 0, 0 reads, 0 writes, 0 notes, 16 ms -> logs\debug\20261217-213851.161-215-quest_get_quest_schedule-100000003.json
+[debug][9.38.51] routes.js:959:20 - Req <address>: /api/payment/get_products.api
+[debug][9.38.51] debug_trace.js:368:16 - trace api payment_get_products player 100000003: encrypted status 2210, 0 reads, 0 writes, 0 notes, 13 ms -> logs\debug\20261217-213851.437-216-payment_get_products-100000003.json
+[debug][9.38.51] routes.js:959:20 - Req <address>: /api/presentbox/get_list.api
+[debug][9.38.51] debug_trace.js:368:16 - trace api presentbox_get_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 91 ms -> logs\debug\20261217-213851.649-217-presentbox_get_list-100000003.json
+[debug][9.38.52] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.38.52] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 16 ms -> logs\debug\20261217-213852.011-218-coop_get_list-100000003.json
+[debug][9.38.52] routes.js:959:20 - Req <address>: /api/info/get_information_list.api
+[debug][9.38.52] debug_trace.js:368:16 - trace api info_get_information_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 19 ms -> logs\debug\20261217-213852.150-219-info_get_information_list-100000003.json
+[debug][9.38.55] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.38.55] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 206 ms -> logs\debug\20261217-213855.333-220-quest_world-100000003.json
+[debug][9.38.59] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.38.59] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 251 ms -> logs\debug\20261217-213859.250-221-quest_get_event_list-100000003.json
+[debug][9.38.59] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.38.59] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 17 ms -> logs\debug\20261217-213859.845-222-shop_get_equipment_shop_list-100000003.json
+[debug][9.39.05] routes.js:959:20 - Req <address>: /api/quest/field.api
+[debug][9.39.05] debug_trace.js:368:16 - trace api quest_field player 100000003: encrypted status 0, 4 reads, 0 writes, 0 notes, 157 ms -> logs\debug\20261217-213905.309-223-quest_field-100000003.json
+[debug][9.39.05] routes.js:959:20 - Req <address>: /api/quest/get_quest_condition.api
+[debug][9.39.05] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 106 ms -> logs\debug\20261217-213905.614-224-quest_get_quest_condition-100000003.json
+[debug][9.39.07] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.39.07] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 21 ms -> logs\debug\20261217-213907.419-225-coop_get_list-100000003.json
+[debug][9.39.20] routes.js:959:20 - Req <address>: /api/useritem/set_equipment.api
+[debug][9.39.20] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000003: encrypted status 0, 3 reads, 2 writes, 0 notes, 101 ms -> logs\debug\20261217-213920.358-226-useritem_set_equipment-100000003.json
+[debug][9.39.23] routes.js:959:20 - Req <address>: /api/useritem/set_equipment.api
+[debug][9.39.23] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000003: encrypted status 0, 3 reads, 1 write, 0 notes, 98 ms -> logs\debug\20261217-213923.255-227-useritem_set_equipment-100000003.json
+[debug][9.39.27] routes.js:959:20 - Req <address>: /api/useritem/set_equipment.api
+[debug][9.39.28] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000003: encrypted status 0, 3 reads, 1 write, 0 notes, 112 ms -> logs\debug\20261217-213927.856-228-useritem_set_equipment-100000003.json
+[debug][9.39.32] routes.js:959:20 - Req <address>: /api/useritem/set_equipment.api
+[debug][9.39.32] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000003: encrypted status 0, 3 reads, 0 writes, 0 notes, 100 ms -> logs\debug\20261217-213932.343-229-useritem_set_equipment-100000003.json
+[debug][9.39.36] routes.js:959:20 - Req <address>: /api/user/set_party_info.api
+[debug][9.39.37] debug_trace.js:368:16 - trace api user_set_party_info player 100000003: encrypted status 0, 4 reads, 1 write, 0 notes, 82 ms -> logs\debug\20261217-213936.969-230-user_set_party_info-100000003.json
+[debug][9.39.38] routes.js:959:20 - Req <address>: /api/friend/supporters.api
+[debug][9.39.38] debug_trace.js:368:16 - trace api friend_supporters player 100000003: encrypted status 0, 16 reads, 0 writes, 0 notes, 78 ms -> logs\debug\20261217-213938.356-231-friend_supporters-100000003.json
+[debug][9.39.50] routes.js:959:20 - Req <address>: /api/quest/quest_start.api
+[debug][9.39.50] debug_trace.js:368:16 - trace api quest_quest_start player 100000003: encrypted status 0, 8 reads, 2 writes, 1 note, 140 ms -> logs\debug\20261217-213950.255-232-quest_quest_start-100000003.json
+[debug][9.40.14] routes.js:959:20 - Req <address>: /api/quest/quest_end.api
+[debug][9.40.14] debug_trace.js:368:16 - trace api quest_quest_end player 100000003: encrypted status 0, 640 reads, 7 writes, 3 notes, 283 ms -> logs\debug\20261217-214014.420-233-quest_quest_end-100000003.json
+[debug][9.40.53] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.40.53] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 223 ms -> logs\debug\20261217-214053.029-234-quest_world-100000003.json
+[debug][9.40.56] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.40.56] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 21 ms -> logs\debug\20261217-214056.160-235-coop_get_list-100000003.json
+[debug][9.41.00] routes.js:959:20 - Req <address>: /api/friend/supporters.api
+[debug][9.41.00] debug_trace.js:368:16 - trace api friend_supporters player 100000003: encrypted status 0, 16 reads, 0 writes, 0 notes, 56 ms -> logs\debug\20261217-214100.686-236-friend_supporters-100000003.json
+[debug][9.41.27] routes.js:959:20 - Req <address>: /api/quest/quest_start.api
+[debug][9.41.28] debug_trace.js:368:16 - trace api quest_quest_start player 100000003: encrypted status 0, 8 reads, 2 writes, 1 note, 148 ms -> logs\debug\20261217-214127.850-237-quest_quest_start-100000003.json
+[debug][9.41.51] routes.js:959:20 - Req <address>: /api/quest/quest_end.api
+[debug][9.41.52] debug_trace.js:368:16 - trace api quest_quest_end player 100000003: encrypted status 0, 640 reads, 7 writes, 4 notes, 278 ms -> logs\debug\20261217-214151.911-238-quest_quest_end-100000003.json
+[debug][9.42.24] routes.js:959:20 - Req <address>: /api/quest/world.api
+[debug][9.42.24] debug_trace.js:368:16 - trace api quest_world player 100000003: encrypted status 0, 621 reads, 0 writes, 0 notes, 154 ms -> logs\debug\20261217-214224.782-239-quest_world-100000003.json
+[debug][9.42.27] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.42.27] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 18 ms -> logs\debug\20261217-214227.923-240-coop_get_list-100000003.json
+[debug][9.42.40] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.42.40] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 248 ms -> logs\debug\20261217-214240.246-241-quest_get_event_list-100000003.json
+[debug][9.42.41] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.42.41] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 19 ms -> logs\debug\20261217-214241.168-242-shop_get_equipment_shop_list-100000003.json
+[debug][9.42.48] routes.js:959:20 - Req <address>: /api/quest/get_quest_schedule.api
+[debug][9.42.48] debug_trace.js:368:16 - trace api quest_get_quest_schedule player 100000003: encrypted status 0, 0 reads, 0 writes, 0 notes, 15 ms -> logs\debug\20261217-214248.846-243-quest_get_quest_schedule-100000003.json
+[debug][9.42.49] routes.js:959:20 - Req <address>: /api/payment/get_products.api
+[debug][9.42.49] debug_trace.js:368:16 - trace api payment_get_products player 100000003: encrypted status 2210, 0 reads, 0 writes, 0 notes, 15 ms -> logs\debug\20261217-214249.115-244-payment_get_products-100000003.json
+[debug][9.42.49] routes.js:959:20 - Req <address>: /api/presentbox/get_list.api
+[debug][9.42.49] debug_trace.js:368:16 - trace api presentbox_get_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 82 ms -> logs\debug\20261217-214249.334-245-presentbox_get_list-100000003.json
+[debug][9.42.49] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.42.49] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 18 ms -> logs\debug\20261217-214249.760-246-coop_get_list-100000003.json
+[debug][9.42.49] routes.js:959:20 - Req <address>: /api/info/get_information_list.api
+[debug][9.42.49] debug_trace.js:368:16 - trace api info_get_information_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 17 ms -> logs\debug\20261217-214249.975-247-info_get_information_list-100000003.json
+[debug][9.42.51] routes.js:959:20 - Req <address>: /api/info/get_information_list.api
+[debug][9.42.51] debug_trace.js:368:16 - trace api info_get_information_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 16 ms -> logs\debug\20261217-214251.080-248-info_get_information_list-100000003.json
+[debug][9.42.52] routes.js:959:20 - Req <address>: /api/info/get_information_detail.api
+[debug][9.42.52] debug_trace.js:368:16 - trace api info_get_information_detail player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 12 ms -> logs\debug\20261217-214252.097-249-info_get_information_detail-100000003.json
+[debug][9.42.52] routes.js:959:20 - Req <address>: /api/info/information_detail.html
+[debug][9.42.52] routes.js:959:20 - Req <address>: /beta/report/context
+[warn] [9.42.52] Account with player_id 100000000 has no basic info. Account wasn't created correctly.
+[warn] [9.42.52] Read of user_data on player_id #100000000 which has no account.
+[warn] [9.42.52] Account with player_id 100000001 has no basic info. Account wasn't created correctly.
+[warn] [9.42.52] Read of user_data on player_id #100000001 which has no account.
+[warn] [9.42.52] Account with player_id 100000005 has no basic info. Account wasn't created correctly.
+[warn] [9.42.52] Read of user_data on player_id #100000005 which has no account.
+[warn] [9.42.52] Account with player_id 100000006 has no basic info. Account wasn't created correctly.
+[warn] [9.42.52] Read of user_data on player_id #100000006 which has no account.
+[debug][9.42.53] routes.js:959:20 - Req <address>: /favicon.ico
+[debug][9.42.53] routes.js:959:20 - Req <address>: /beta/report/player
+[debug][9.42.53] routes.js:959:20 - Req <address>: /beta/report/status
+[debug][9.43.00] routes.js:959:20 - Req <address>: /favicon.ico
+[debug][9.43.00] routes.js:959:20 - Req <address>: /beta/report
+[debug][9.43.00] routes.js:959:20 - Req <address>: /beta/report/context
+[warn] [9.43.00] Account with player_id 100000000 has no basic info. Account wasn't created correctly.
+[warn] [9.43.00] Read of user_data on player_id #100000000 which has no account.
+[warn] [9.43.00] Account with player_id 100000001 has no basic info. Account wasn't created correctly.
+[warn] [9.43.00] Read of user_data on player_id #100000001 which has no account.
+[warn] [9.43.00] Account with player_id 100000005 has no basic info. Account wasn't created correctly.
+[warn] [9.43.00] Read of user_data on player_id #100000005 which has no account.
+[warn] [9.43.00] Account with player_id 100000006 has no basic info. Account wasn't created correctly.
+[warn] [9.43.00] Read of user_data on player_id #100000006 which has no account.
+[debug][9.43.01] routes.js:959:20 - Req <address>: /beta/report/player
+[debug][9.43.01] routes.js:959:20 - Req <address>: /beta/report/status
+[debug][9.43.09] routes.js:959:20 - Req <address>: /api/coop/get_list.api
+[debug][9.43.09] debug_trace.js:368:16 - trace api coop_get_list player 100000003: encrypted status 0, 2 reads, 0 writes, 0 notes, 18 ms -> logs\debug\20261217-214309.641-250-coop_get_list-100000003.json
+[debug][9.43.11] routes.js:959:20 - Req <address>: /api/quest/get_event_list.api
+[debug][9.43.11] debug_trace.js:368:16 - trace api quest_get_event_list player 100000003: encrypted status 0, 628 reads, 0 writes, 0 notes, 237 ms -> logs\debug\20261217-214311.045-251-quest_get_event_list-100000003.json
+[debug][9.43.11] routes.js:959:20 - Req <address>: /api/shop/get_equipment_shop_list.api
+[debug][9.43.11] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000003: encrypted status 0, 1 read, 0 writes, 0 notes, 13 ms -> logs\debug\20261217-214311.920-252-shop_get_equipment_shop_list-100000003.json
+[debug][9.45.34] routes.js:959:20 - Req <address>: /beta/report/send
