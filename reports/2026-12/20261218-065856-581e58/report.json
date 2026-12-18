@@ -1,0 +1,1191 @@
+{
+  "v": 1,
+  "sent_at": 1797577134521,
+  "title": "Formation again",
+  "description": "Wrong formations wave 2 and 3",
+  "expected": "",
+  "steps": "",
+  "area": "other",
+  "problem": "other",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 1073,
+    "name": "From the Forest's Depths"
+  },
+  "quest_id": 51260,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 258,
+    "party": [
+      {
+        "id": 11,
+        "name": "Y'shtola"
+      },
+      {
+        "id": 40,
+        "name": "Setzer Gabbiani"
+      }
+    ],
+    "open_quest": {
+      "quest_id": 51260,
+      "field_id": 1073,
+      "difficulty_mode": 1
+    }
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 4"
+  },
+  "browser": {
+    "name": "Firefox",
+    "version": "162.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.7"
+    },
+    "server_version": "0.0.7",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.10"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 101,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 4",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 3",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "JP 1.82.0 Android client, update 3",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [2.35.22] GL Android client with an unlisted app_code \"dffoo-gl-android-chain-3\": refused (GL/client_codes).",
+      "[warn] [2.36.40] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [2.36.40] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [2.36.40] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [2.36.40] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered)."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797575099875,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 798
+    },
+    {
+      "t": 1797575103873,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 91
+    },
+    {
+      "t": 1797575104272,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 799,
+        "difficulty_mode": 1
+      },
+      "ms": 1334,
+      "field": {
+        "id": 799,
+        "name": "Terrible Mechanical Tentacles: Pitch"
+      }
+    },
+    {
+      "t": 1797575105200,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 799,
+        "difficulty_mode": 1
+      },
+      "ms": 1463,
+      "field": {
+        "id": 799,
+        "name": "Terrible Mechanical Tentacles: Pitch"
+      }
+    },
+    {
+      "t": 1797575122873,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 882
+    },
+    {
+      "t": 1797575135844,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 178
+    },
+    {
+      "t": 1797575139198,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51229,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 1091,
+      "field": {
+        "id": 799,
+        "name": "Terrible Mechanical Tentacles: Pitch"
+      }
+    },
+    {
+      "t": 1797575416956,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2488
+    },
+    {
+      "t": 1797575545209,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 811
+    },
+    {
+      "t": 1797575549122,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 89
+    },
+    {
+      "t": 1797575549514,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 799,
+        "difficulty_mode": 1
+      },
+      "ms": 927,
+      "field": {
+        "id": 799,
+        "name": "Terrible Mechanical Tentacles: Pitch"
+      }
+    },
+    {
+      "t": 1797575550151,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 799,
+        "difficulty_mode": 1
+      },
+      "ms": 1016,
+      "field": {
+        "id": 799,
+        "name": "Terrible Mechanical Tentacles: Pitch"
+      }
+    },
+    {
+      "t": 1797575613349,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1236
+    },
+    {
+      "t": 1797575614505,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 163
+    },
+    {
+      "t": 1797575621812,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1073,
+        "difficulty_mode": 1
+      },
+      "ms": 714,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1797575622343,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1073,
+        "difficulty_mode": 1
+      },
+      "ms": 913,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1797575673614,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1368
+    },
+    {
+      "t": 1797575673616,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 3132
+    },
+    {
+      "t": 1797575679656,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 935
+    },
+    {
+      "t": 1797575742753,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 777
+    },
+    {
+      "t": 1797575767955,
+      "kind": "api",
+      "endpoint": "useritem_equipment_generate",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "item_type": 1,
+        "item_id": 2806
+      },
+      "ms": 769
+    },
+    {
+      "t": 1797575788756,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "base_ins_id": 100006777,
+        "item_type": 1
+      },
+      "ms": 838
+    },
+    {
+      "t": 1797575818536,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "base_ins_id": 100006777,
+        "item_type": 1
+      },
+      "ms": 939
+    },
+    {
+      "t": 1797575836523,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "base_ins_id": 100006777,
+        "item_type": 1
+      },
+      "ms": 871
+    },
+    {
+      "t": 1797575850445,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "base_ins_id": 100006777,
+        "item_type": 1
+      },
+      "ms": 758
+    },
+    {
+      "t": 1797575866892,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "base_ins_id": 100006777,
+        "item_type": 1
+      },
+      "ms": 771
+    },
+    {
+      "t": 1797575956531,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 782
+    },
+    {
+      "t": 1797575960215,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 76
+    },
+    {
+      "t": 1797575960547,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1073,
+        "difficulty_mode": 1
+      },
+      "ms": 1128,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1797575961348,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1073,
+        "difficulty_mode": 1
+      },
+      "ms": 1328,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1797575973219,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11,
+        "ins_weapon_id": 100006777,
+        "ins_guard_id": 100002547,
+        "ins_skin_id": 100002055,
+        "favorite_num": 0,
+        "weapon_skin_id": 4810,
+        "decoration_skin_id": -1
+      },
+      "ms": 775
+    },
+    {
+      "t": 1797575988739,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11,
+        "ins_weapon_id": 100006777,
+        "ins_guard_id": 100002547,
+        "ins_skin_id": 100002055,
+        "favorite_num": 0,
+        "weapon_skin_id": 4810,
+        "decoration_skin_id": -1
+      },
+      "ms": 791
+    },
+    {
+      "t": 1797575991822,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11
+      },
+      "ms": 690
+    },
+    {
+      "t": 1797576010533,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 98,
+      "routine": true
+    },
+    {
+      "t": 1797576017277,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 741
+    },
+    {
+      "t": 1797576024922,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 118
+    },
+    {
+      "t": 1797576026899,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11
+      },
+      "ms": 723
+    },
+    {
+      "t": 1797576033134,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 113
+    },
+    {
+      "t": 1797576033291,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 710
+    },
+    {
+      "t": 1797576036440,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 560,
+        "eqsi_id": 209874,
+        "count": 4
+      },
+      "ms": 1541
+    },
+    {
+      "t": 1797576042681,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 77,
+      "routine": true
+    },
+    {
+      "t": 1797576049350,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 922
+    },
+    {
+      "t": 1797576060187,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 73
+    },
+    {
+      "t": 1797576061957,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11
+      },
+      "ms": 638
+    },
+    {
+      "t": 1797576072626,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 63
+    },
+    {
+      "t": 1797576072720,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 722
+    },
+    {
+      "t": 1797576077881,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 308,
+        "eqsi_id": 600859,
+        "count": 30
+      },
+      "ms": 803
+    },
+    {
+      "t": 1797576083889,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50,
+      "routine": true
+    },
+    {
+      "t": 1797576113113,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1092
+    },
+    {
+      "t": 1797576158972,
+      "kind": "api",
+      "endpoint": "useritem_choose_secret_passive",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11
+      },
+      "ms": 864
+    },
+    {
+      "t": 1797576160405,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 65,
+      "routine": true
+    },
+    {
+      "t": 1797576162636,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 755
+    },
+    {
+      "t": 1797576194014,
+      "kind": "api",
+      "endpoint": "useritem_choose_secret_passive",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11
+      },
+      "ms": 721
+    },
+    {
+      "t": 1797576195387,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60,
+      "routine": true
+    },
+    {
+      "t": 1797576198045,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 853
+    },
+    {
+      "t": 1797576430582,
+      "kind": "api",
+      "endpoint": "useritem_choose_secret_passive",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11
+      },
+      "ms": 711
+    },
+    {
+      "t": 1797576431814,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 59,
+      "routine": true
+    },
+    {
+      "t": 1797576436757,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 697
+    },
+    {
+      "t": 1797576440896,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 83
+    },
+    {
+      "t": 1797576443866,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11
+      },
+      "ms": 790
+    },
+    {
+      "t": 1797576503238,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 134
+    },
+    {
+      "t": 1797576503420,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 928
+    },
+    {
+      "t": 1797576504985,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 33,
+        "eqsi_id": 300011,
+        "count": 1
+      },
+      "ms": 869
+    },
+    {
+      "t": 1797576511956,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 58,
+      "routine": true
+    },
+    {
+      "t": 1797576517298,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 970
+    },
+    {
+      "t": 1797576595591,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 152
+    },
+    {
+      "t": 1797576597912,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11
+      },
+      "ms": 736
+    },
+    {
+      "t": 1797576609373,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11,
+        "ins_weapon_id": 100006777,
+        "ins_guard_id": 100002547,
+        "ins_skin_id": 100002055,
+        "favorite_num": 0,
+        "weapon_skin_id": 4810,
+        "decoration_skin_id": -1
+      },
+      "ms": 766
+    },
+    {
+      "t": 1797576612858,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11,
+        "ins_weapon_id": 100006777,
+        "ins_guard_id": 100002547,
+        "ins_skin_id": 100002055,
+        "favorite_num": 0,
+        "weapon_skin_id": 4810,
+        "decoration_skin_id": -1
+      },
+      "ms": 746
+    },
+    {
+      "t": 1797576626612,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11,
+        "ins_weapon_id": 100006777,
+        "ins_guard_id": 100002547,
+        "ins_skin_id": 100002055,
+        "favorite_num": 0,
+        "weapon_skin_id": 4810,
+        "decoration_skin_id": -1
+      },
+      "ms": 762
+    },
+    {
+      "t": 1797576650522,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 40,
+        "ins_weapon_id": 100000907,
+        "ins_guard_id": 100000342,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 4805,
+        "decoration_skin_id": -1
+      },
+      "ms": 887
+    },
+    {
+      "t": 1797576661628,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11,
+        "ins_weapon_id": 100006777,
+        "ins_guard_id": 100002547,
+        "ins_skin_id": 100002055,
+        "favorite_num": 0,
+        "weapon_skin_id": 4810,
+        "decoration_skin_id": -1
+      },
+      "ms": 677
+    },
+    {
+      "t": 1797576665797,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51259,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 916,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1797576843226,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1655
+    },
+    {
+      "t": 1797576853839,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 692
+    },
+    {
+      "t": 1797576891614,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 866
+    },
+    {
+      "t": 1797576895869,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 75
+    },
+    {
+      "t": 1797576896218,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1073,
+        "difficulty_mode": 1
+      },
+      "ms": 1016,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1797576896908,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1073,
+        "difficulty_mode": 1
+      },
+      "ms": 1325,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1797576920505,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51260,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 844,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg",
+    "screenshot-2.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.18-2.23.15PM-debug.log",
+    "bytes": 60801,
+    "cut": false
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20261218-065856-581e58"
+}
