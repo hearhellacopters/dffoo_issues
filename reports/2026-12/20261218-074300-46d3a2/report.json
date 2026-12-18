@@ -1,0 +1,1138 @@
+{
+  "v": 1,
+  "sent_at": 1797579778500,
+  "title": "The moth wondered into the wrong fight",
+  "description": "Moth was suppose to be in Wave 1.",
+  "expected": "",
+  "steps": "",
+  "area": "other",
+  "problem": "other",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 492,
+    "name": "Burrow of the Phoenix HARD"
+  },
+  "quest_id": 42273,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 258,
+    "party": [
+      {
+        "id": 24,
+        "name": "Fujin"
+      },
+      {
+        "id": 8,
+        "name": "Hope Estheim"
+      },
+      {
+        "id": 11,
+        "name": "Y'shtola"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 4"
+  },
+  "browser": {
+    "name": "Firefox",
+    "version": "162.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.7"
+    },
+    "server_version": "0.0.7",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.10"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 145,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 4",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 3",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "JP 1.82.0 Android client, update 3",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [2.35.22] GL Android client with an unlisted app_code \"dffoo-gl-android-chain-3\": refused (GL/client_codes).",
+      "[warn] [2.36.40] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [2.36.40] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [2.36.40] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [2.36.40] Connection from 192.168.1.30 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [4.12.10] JSON API data did NOT pass validation.",
+      "[warn] [4.12.10] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [4.12.10] must have required property 'ins_id'"
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797578559384,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 640
+    },
+    {
+      "t": 1797578559801,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 835
+    },
+    {
+      "t": 1797578560385,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 921
+    },
+    {
+      "t": 1797578561052,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 885
+    },
+    {
+      "t": 1797578561665,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 859
+    },
+    {
+      "t": 1797578562334,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 1357,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1797578563441,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1245
+    },
+    {
+      "t": 1797578564808,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2227
+    },
+    {
+      "t": 1797578567915,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 820
+    },
+    {
+      "t": 1797578571997,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 73
+    },
+    {
+      "t": 1797578572142,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53,
+      "routine": true
+    },
+    {
+      "t": 1797578572258,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 996
+    },
+    {
+      "t": 1797578573114,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 246
+    },
+    {
+      "t": 1797578573172,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 277
+    },
+    {
+      "t": 1797578577385,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1176
+    },
+    {
+      "t": 1797578583631,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1331
+    },
+    {
+      "t": 1797578584813,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 220
+    },
+    {
+      "t": 1797578588416,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 87
+    },
+    {
+      "t": 1797578592623,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 491,
+        "difficulty_mode": 1
+      },
+      "ms": 1013,
+      "field": {
+        "id": 491,
+        "name": "Burrow of the Phoenix NORMAL"
+      }
+    },
+    {
+      "t": 1797578593465,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 491,
+        "difficulty_mode": 1
+      },
+      "ms": 953,
+      "field": {
+        "id": 491,
+        "name": "Burrow of the Phoenix NORMAL"
+      }
+    },
+    {
+      "t": 1797578603416,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1797578606339,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42137,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 995,
+      "field": {
+        "id": 491,
+        "name": "Burrow of the Phoenix NORMAL"
+      }
+    },
+    {
+      "t": 1797578607370,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1531
+    },
+    {
+      "t": 1797578623106,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 764
+    },
+    {
+      "t": 1797578626172,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 69
+    },
+    {
+      "t": 1797578626524,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1392
+    },
+    {
+      "t": 1797578627748,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 224
+    },
+    {
+      "t": 1797578632566,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 492,
+        "difficulty_mode": 1
+      },
+      "ms": 1009,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797578633272,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 492,
+        "difficulty_mode": 1
+      },
+      "ms": 1175,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797578641410,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 108
+    },
+    {
+      "t": 1797578646241,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42262,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 895,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797578647276,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1654
+    },
+    {
+      "t": 1797578697495,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 843
+    },
+    {
+      "t": 1797578706651,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 261
+    },
+    {
+      "t": 1797578712901,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42269,
+        "party_num": 1,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 1024,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797578820096,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1599
+    },
+    {
+      "t": 1797578831291,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 725
+    },
+    {
+      "t": 1797578846656,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 736
+    },
+    {
+      "t": 1797578846876,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 593
+    },
+    {
+      "t": 1797578878076,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 825
+    },
+    {
+      "t": 1797578880826,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 153
+    },
+    {
+      "t": 1797578884854,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42270,
+        "party_num": 1,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 947,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797578955713,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1555
+    },
+    {
+      "t": 1797578966253,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 823
+    },
+    {
+      "t": 1797578981250,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 702
+    },
+    {
+      "t": 1797578981603,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 450
+    },
+    {
+      "t": 1797578982151,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 492,
+        "difficulty_mode": 1
+      },
+      "ms": 977,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797578982942,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 492,
+        "difficulty_mode": 1
+      },
+      "ms": 1232,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797579011086,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 949
+    },
+    {
+      "t": 1797579013527,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 229
+    },
+    {
+      "t": 1797579018366,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42271,
+        "party_num": 1,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 1019,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797579071212,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1680
+    },
+    {
+      "t": 1797579082387,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 648
+    },
+    {
+      "t": 1797579097541,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 846
+    },
+    {
+      "t": 1797579097957,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 509
+    },
+    {
+      "t": 1797579114720,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 89
+    },
+    {
+      "t": 1797579114849,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48,
+      "routine": true
+    },
+    {
+      "t": 1797579114948,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 776
+    },
+    {
+      "t": 1797579115798,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1797579115855,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 62
+    },
+    {
+      "t": 1797579122647,
+      "kind": "api",
+      "endpoint": "mission_set_flg_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "flg_id": 1
+      },
+      "ms": 698
+    },
+    {
+      "t": 1797579151591,
+      "kind": "api",
+      "endpoint": "util_update_device_token",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 81
+    },
+    {
+      "t": 1797579157277,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 166
+    },
+    {
+      "t": 1797579161122,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42261,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 893,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797579162107,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1516
+    },
+    {
+      "t": 1797579182426,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 202
+    },
+    {
+      "t": 1797579185738,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42272,
+        "party_num": 1,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 1255,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797579374826,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2250
+    },
+    {
+      "t": 1797579385389,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 625
+    },
+    {
+      "t": 1797579424250,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 579
+    },
+    {
+      "t": 1797579424441,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 492
+    },
+    {
+      "t": 1797579425086,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 492,
+        "difficulty_mode": 1
+      },
+      "ms": 834,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797579425828,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 492,
+        "difficulty_mode": 1
+      },
+      "ms": 763,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797579433138,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42260,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 1190,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797579434052,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1964
+    },
+    {
+      "t": 1797579457119,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 882
+    },
+    {
+      "t": 1797579459344,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 186
+    },
+    {
+      "t": 1797579464584,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 42273,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 1347,
+      "field": {
+        "id": 492,
+        "name": "Burrow of the Phoenix HARD"
+      }
+    },
+    {
+      "t": 1797579728037,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2813
+    },
+    {
+      "t": 1797579738981,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 976
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.18-2.23.15PM-debug.log",
+    "bytes": 120078,
+    "cut": false
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20261218-074300-46d3a2"
+}
