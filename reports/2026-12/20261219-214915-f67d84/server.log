@@ -1,0 +1,895 @@
+[debug][5.30.10] instance.js:190:16 - Client clock shift: 28 years back.
+[info] quest_recommend: 230 LUFENIA entries loaded from the auto cache in 124 ms.
+[info] Caches warmed: 308 fields, 230 recommend entries, 933 ms.
+[info] GL Server v0.0.8 on win32 x64 is running on http://192.168.1.30:8000/
+[info] Alpha board (647 items, GL) is running on http://127.0.0.1:8010/
+[info] Restart complete.
+[info] Photon co-op server is running on 192.168.1.30:5055 (udp)
+[debug][5.30.20] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_event_list.api
+[debug][5.30.22] routes.js:959:20 - Req 192.168.1.30: /api/shop/get_equipment_shop_list.api
+[debug][5.30.22] debug_trace.js:368:16 - trace api quest_get_event_list player 100000000: encrypted status 0, 1013 reads, 0 writes, 0 notes, 1433 ms -> logs\debug\20261220-053020.681-72-quest_get_event_list-100000000.json
+[debug][5.30.22] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000000: encrypted status 0, 3 reads, 0 writes, 0 notes, 54 ms -> logs\debug\20261220-053022.463-73-shop_get_equipment_shop_list-100000000.json
+[debug][5.30.35] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_quest_schedule.api
+[debug][5.30.35] debug_trace.js:368:16 - trace api quest_get_quest_schedule player 100000000: encrypted status 0, 0 reads, 0 writes, 0 notes, 35 ms -> logs\debug\20261220-053035.022-74-quest_get_quest_schedule-100000000.json
+[debug][5.30.35] routes.js:959:20 - Req 192.168.1.30: /api/payment/get_products.api
+[debug][5.30.35] debug_trace.js:368:16 - trace api payment_get_products player 100000000: encrypted status 2210, 0 reads, 0 writes, 0 notes, 33 ms -> logs\debug\20261220-053035.104-75-payment_get_products-100000000.json
+[debug][5.30.35] routes.js:959:20 - Req 192.168.1.30: /api/presentbox/get_list.api
+[debug][5.30.35] debug_trace.js:368:16 - trace api presentbox_get_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 385 ms -> logs\debug\20261220-053035.187-76-presentbox_get_list-100000000.json
+[debug][5.30.35] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][5.30.35] routes.js:959:20 - Req 192.168.1.30: /api/info/get_information_list.api
+[debug][5.30.35] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 54 ms -> logs\debug\20261220-053035.911-77-coop_get_list-100000000.json
+[debug][5.30.36] debug_trace.js:368:16 - trace api info_get_information_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 41 ms -> logs\debug\20261220-053035.971-78-info_get_information_list-100000000.json
+[debug][5.30.50] routes.js:959:20 - Req 192.168.1.30: /api/util/get_init_params.api
+[debug][5.30.50] client_codes.js:136:20 - GL Android client: GL 1.35.1 Android client, update 5.
+[debug][5.30.50] routes.js:959:20 - Req 192.168.1.30: /api/session/create_native_token.api
+[debug][5.30.50] routes.js:959:20 - Req 192.168.1.30: /native/session
+[debug][5.30.50] routes.js:959:20 - Req 192.168.1.30: /api/session/start.api
+[info] Session started for player_id 100000000.
+[debug][5.30.50] routes.js:959:20 - Req 192.168.1.30: /api/master/get_master.api
+[debug][5.30.50] debug_trace.js:368:16 - trace api master_get_master player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 45 ms -> logs\debug\20261220-053050.695-79-master_get_master-100000000.json
+[debug][5.30.50] routes.js:959:20 - Req 192.168.1.30: /api/master/get_master.api
+[debug][5.30.51] debug_trace.js:368:16 - trace api master_get_master player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 70 ms -> logs\debug\20261220-053050.944-80-master_get_master-100000000.json
+[debug][5.30.51] routes.js:959:20 - Req 192.168.1.30: /api/master/check_update_cdn.api
+[debug][5.30.51] debug_trace.js:368:16 - trace api master_check_update_cdn player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 55 ms -> logs\debug\20261220-053051.118-81-master_check_update_cdn-100000000.json
+[debug][5.31.09] routes.js:959:20 - Req 192.168.1.30: /api/util/user_data.api
+[debug][5.31.10] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_equipment.api
+[debug][5.31.10] debug_trace.js:368:16 - trace api util_user_data player 100000000: encrypted status 0, 14 reads, 1 write, 0 notes, 849 ms -> logs\debug\20261220-053109.354-82-util_user_data-100000000.json
+[debug][5.31.11] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_consume_item.api
+[debug][5.31.11] debug_trace.js:368:16 - trace api useritem_get_equipment player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 456 ms -> logs\debug\20261220-053110.552-83-useritem_get_equipment-100000000.json
+[debug][5.31.12] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_summon_beast.api
+[debug][5.31.12] debug_trace.js:368:16 - trace api useritem_get_consume_item player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 573 ms -> logs\debug\20261220-053111.469-84-useritem_get_consume_item-100000000.json
+[debug][5.31.12] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_passive_ability.api
+[debug][5.31.13] debug_trace.js:368:16 - trace api useritem_get_summon_beast player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 356 ms -> logs\debug\20261220-053112.443-85-useritem_get_summon_beast-100000000.json
+[debug][5.31.14] debug_trace.js:368:16 - trace api useritem_get_passive_ability player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 1117 ms -> logs\debug\20261220-053113.120-86-useritem_get_passive_ability-100000000.json
+[debug][5.31.14] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_character.api
+[debug][5.31.15] debug_trace.js:368:16 - trace api useritem_get_character player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 353 ms -> logs\debug\20261220-053114.683-87-useritem_get_character-100000000.json
+[debug][5.31.16] routes.js:959:20 - Req 192.168.1.30: /api/user/get_party_info.api
+[debug][5.31.16] routes.js:959:20 - Req 192.168.1.30: /api/util/load_client_data.api
+[debug][5.31.17] debug_trace.js:368:16 - trace api user_get_party_info player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 362 ms -> logs\debug\20261220-053116.562-88-user_get_party_info-100000000.json
+[debug][5.31.17] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_stamp.api
+[debug][5.31.17] debug_trace.js:368:16 - trace api util_load_client_data player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 311 ms -> logs\debug\20261220-053117.206-89-util_load_client_data-100000000.json
+[debug][5.31.18] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_saying.api
+[debug][5.31.18] debug_trace.js:368:16 - trace api useritem_get_stamp player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 355 ms -> logs\debug\20261220-053117.905-90-useritem_get_stamp-100000000.json
+[debug][5.31.18] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_status_icon.api
+[debug][5.31.19] debug_trace.js:368:16 - trace api useritem_get_saying player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 333 ms -> logs\debug\20261220-053118.586-91-useritem_get_saying-100000000.json
+[debug][5.31.19] routes.js:959:20 - Req 192.168.1.30: /api/quest/field.api
+[debug][5.31.19] debug_trace.js:368:16 - trace api useritem_get_status_icon player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 384 ms -> logs\debug\20261220-053119.225-92-useritem_get_status_icon-100000000.json
+[debug][5.31.20] routes.js:959:20 - Req 192.168.1.30: /api/quest/world.api
+[debug][5.31.20] debug_trace.js:368:16 - trace api quest_field player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 597 ms -> logs\debug\20261220-053119.983-93-quest_field-100000000.json
+[debug][5.31.21] debug_trace.js:368:16 - trace api quest_world player 100000000: encrypted status 0, 617 reads, 0 writes, 0 notes, 679 ms -> logs\debug\20261220-053120.937-94-quest_world-100000000.json
+[debug][5.31.21] routes.js:959:20 - Req 192.168.1.30: /api/mission/get_mission.api
+[debug][5.31.24] debug_trace.js:368:16 - trace api mission_get_mission player 100000000: encrypted status 0, 321 reads, 0 writes, 0 notes, 2388 ms -> logs\debug\20261220-053121.901-95-mission_get_mission-100000000.json
+[debug][5.31.25] routes.js:959:20 - Req 192.168.1.30: /api/login/login_check.api
+[debug][5.31.26] debug_trace.js:368:16 - trace api login_login_check player 100000000: encrypted status 0, 8 reads, 1 write, 0 notes, 489 ms -> logs\debug\20261220-053125.549-96-login_login_check-100000000.json
+[debug][5.31.29] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_quest_schedule.api
+[debug][5.31.29] debug_trace.js:368:16 - trace api quest_get_quest_schedule player 100000000: encrypted status 0, 0 reads, 0 writes, 0 notes, 42 ms -> logs\debug\20261220-053129.516-97-quest_get_quest_schedule-100000000.json
+[debug][5.31.29] routes.js:959:20 - Req 192.168.1.30: /api/payment/get_products.api
+[debug][5.31.29] debug_trace.js:368:16 - trace api payment_get_products player 100000000: encrypted status 2210, 0 reads, 0 writes, 0 notes, 64 ms -> logs\debug\20261220-053129.625-98-payment_get_products-100000000.json
+[debug][5.31.29] routes.js:959:20 - Req 192.168.1.30: /api/presentbox/get_list.api
+[debug][5.31.30] debug_trace.js:368:16 - trace api presentbox_get_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 529 ms -> logs\debug\20261220-053129.758-99-presentbox_get_list-100000000.json
+[debug][5.31.30] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][5.31.30] routes.js:959:20 - Req 192.168.1.30: /api/info/get_information_list.api
+[debug][5.31.30] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 79 ms -> logs\debug\20261220-053130.843-100-coop_get_list-100000000.json
+[debug][5.31.30] debug_trace.js:368:16 - trace api info_get_information_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 58 ms -> logs\debug\20261220-053130.928-101-info_get_information_list-100000000.json
+[debug][5.31.35] routes.js:959:20 - Req 192.168.1.30: /api/quest/world.api
+[debug][5.31.36] debug_trace.js:368:16 - trace api quest_world player 100000000: encrypted status 0, 617 reads, 0 writes, 0 notes, 684 ms -> logs\debug\20261220-053135.390-102-quest_world-100000000.json
+[debug][5.31.43] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_event_list.api
+[debug][5.31.44] routes.js:959:20 - Req 192.168.1.30: /api/shop/get_equipment_shop_list.api
+[debug][5.31.44] debug_trace.js:368:16 - trace api quest_get_event_list player 100000000: encrypted status 0, 624 reads, 0 writes, 0 notes, 956 ms -> logs\debug\20261220-053143.064-103-quest_get_event_list-100000000.json
+[debug][5.31.44] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 52 ms -> logs\debug\20261220-053144.407-104-shop_get_equipment_shop_list-100000000.json
+[debug][5.31.46] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][5.31.46] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 56 ms -> logs\debug\20261220-053146.333-105-coop_get_list-100000000.json
+[debug][5.31.47] routes.js:959:20 - Req 192.168.1.30: /api/quest/field.api
+[debug][5.31.47] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_quest_condition.api
+[debug][5.31.48] debug_trace.js:368:16 - trace api quest_field player 100000000: encrypted status 0, 5 reads, 0 writes, 0 notes, 682 ms -> logs\debug\20261220-053147.007-106-quest_field-100000000.json
+[debug][5.31.48] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 576 ms -> logs\debug\20261220-053148.028-107-quest_get_quest_condition-100000000.json
+[debug][5.31.56] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/fieldmap10_26_chara6.g1t
+[debug][5.31.57] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/inquiry
+[debug][5.31.57] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/fieldmap10_26_chara6_list_52nd.g1t
+[debug][5.31.57] debug_trace.js:368:16 - trace multi loadbalancing_inquiry: unencrypted status 200, 0 reads, 0 writes, 0 notes, 29 ms -> logs\debug\20261220-053157.214-108-loadbalancing_inquiry.json
+[debug][5.31.57] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_photon_authkey.api
+[debug][5.31.57] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_saying.api
+[debug][5.31.57] debug_trace.js:368:16 - trace api quest_get_photon_authkey player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 89 ms -> logs\debug\20261220-053157.697-109-quest_get_photon_authkey-100000000.json
+[debug][5.31.57] debug_trace.js:597:20 - photon peer 1 connect connect
+[debug][5.31.57] debug_trace.js:597:20 - photon peer 1 recv INIT
+[debug][5.31.57] debug_trace.js:597:20 - photon peer 1 send INIT_RESPONSE
+[debug][5.31.57] debug_trace.js:597:20 - photon peer 1 send EVENT APP_STATS
+[debug][5.31.57] debug_trace.js:597:20 - photon peer 1 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.31.57] debug_trace.js:597:20 - photon peer 1 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 1 recv OPERATION AUTHENTICATE
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 1 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.31.58] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/enter
+[debug][5.31.58] debug_trace.js:368:16 - trace multi loadbalancing_enter: unencrypted status 200, 0 reads, 0 writes, 0 notes, 31 ms -> logs\debug\20261220-053158.070-111-loadbalancing_enter.json
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 1 recv OPERATION CREATE_ROOM
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 1 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 1 disconnect disconnect
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 2 connect connect
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 2 recv INIT
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 2 send INIT_RESPONSE
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 2 send EVENT APP_STATS
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 2 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 2 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 2 recv OPERATION AUTHENTICATE
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 2 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.31.58] debug_trace.js:368:16 - trace api useritem_get_saying player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 571 ms -> logs\debug\20261220-053157.827-110-useritem_get_saying-100000000.json
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 2 recv OPERATION CREATE_ROOM
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 2 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 2 send EVENT JOIN
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 2 recv OPERATION SET_PROPERTIES
+[debug][5.31.58] debug_trace.js:597:20 - photon peer 2 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][5.31.58] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/status
+[debug][5.31.58] debug_trace.js:368:16 - trace multi loadbalancing_status: unencrypted status 200, 0 reads, 0 writes, 0 notes, 23 ms -> logs\debug\20261220-053158.901-112-loadbalancing_status.json
+[debug][5.31.59] routes.js:959:20 - Req 192.168.1.30: /api/friend/friends.api
+[debug][5.31.59] debug_trace.js:368:16 - trace api friend_friends player 100000000: encrypted status 0, 6 reads, 0 writes, 0 notes, 100 ms -> logs\debug\20261220-053159.197-113-friend_friends-100000000.json
+[debug][5.32.04] debug_trace.js:597:20 - photon peer 2 recv OPERATION LEAVE
+[debug][5.32.04] debug_trace.js:597:20 - photon peer 2 send OPERATION_RESPONSE LEAVE return 0
+[debug][5.32.04] debug_trace.js:597:20 - photon peer 2 disconnect disconnect
+[debug][5.32.04] debug_trace.js:597:20 - photon peer 3 connect connect
+[debug][5.32.04] debug_trace.js:597:20 - photon peer 3 recv INIT
+[debug][5.32.04] debug_trace.js:597:20 - photon peer 3 send INIT_RESPONSE
+[debug][5.32.04] debug_trace.js:597:20 - photon peer 3 send EVENT APP_STATS
+[debug][5.32.04] debug_trace.js:597:20 - photon peer 3 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.32.04] debug_trace.js:597:20 - photon peer 3 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.32.04] debug_trace.js:597:20 - photon peer 3 recv OPERATION AUTHENTICATE
+[debug][5.32.04] debug_trace.js:597:20 - photon peer 3 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.32.04] debug_trace.js:597:20 - photon peer 3 disconnect disconnect
+[debug][5.32.04] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/leave
+[debug][5.32.04] debug_trace.js:368:16 - trace multi loadbalancing_leave: unencrypted status 200, 0 reads, 0 writes, 0 notes, 25 ms -> logs\debug\20261220-053204.252-114-loadbalancing_leave.json
+[debug][5.33.58] routes.js:959:20 - Req 192.168.1.30: /beta/report/send
+[info] Beta report: sent as #116 ("Invaders 6 man can not be run is solo").
+[debug][5.34.05] routes.js:959:20 - Req 192.168.1.30: /beta/report/status
+[debug][5.34.08] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/inquiry
+[debug][5.34.08] debug_trace.js:368:16 - trace multi loadbalancing_inquiry: unencrypted status 200, 0 reads, 0 writes, 0 notes, 119 ms -> logs\debug\20261220-053408.638-115-loadbalancing_inquiry.json
+[debug][5.34.08] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_photon_authkey.api
+[debug][5.34.09] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_saying.api
+[debug][5.34.09] debug_trace.js:368:16 - trace api quest_get_photon_authkey player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 85 ms -> logs\debug\20261220-053408.962-116-quest_get_photon_authkey-100000000.json
+[debug][5.34.09] debug_trace.js:597:20 - photon peer 4 connect connect
+[debug][5.34.09] debug_trace.js:597:20 - photon peer 4 recv INIT
+[debug][5.34.09] debug_trace.js:597:20 - photon peer 4 send INIT_RESPONSE
+[debug][5.34.09] debug_trace.js:597:20 - photon peer 4 send EVENT APP_STATS
+[debug][5.34.09] debug_trace.js:597:20 - photon peer 4 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.34.09] debug_trace.js:597:20 - photon peer 4 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.34.09] debug_trace.js:597:20 - photon peer 4 recv OPERATION AUTHENTICATE
+[debug][5.34.09] debug_trace.js:597:20 - photon peer 4 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.34.09] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/enter
+[debug][5.34.09] debug_trace.js:368:16 - trace multi loadbalancing_enter: unencrypted status 200, 0 reads, 0 writes, 0 notes, 67 ms -> logs\debug\20261220-053409.287-118-loadbalancing_enter.json
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 4 recv OPERATION CREATE_ROOM
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 4 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 4 disconnect disconnect
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 5 connect connect
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 5 recv INIT
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 5 send INIT_RESPONSE
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 5 send EVENT APP_STATS
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 5 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 5 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 5 recv OPERATION AUTHENTICATE
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 5 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 5 recv OPERATION CREATE_ROOM
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 5 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 5 send EVENT JOIN
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 5 recv OPERATION SET_PROPERTIES
+[debug][5.34.10] debug_trace.js:597:20 - photon peer 5 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][5.34.10] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/status
+[debug][5.34.10] debug_trace.js:368:16 - trace multi loadbalancing_status: unencrypted status 200, 0 reads, 0 writes, 0 notes, 53 ms -> logs\debug\20261220-053410.466-119-loadbalancing_status.json
+[debug][5.34.10] debug_trace.js:368:16 - trace api useritem_get_saying player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 919 ms -> logs\debug\20261220-053409.077-117-useritem_get_saying-100000000.json
+[debug][5.34.10] routes.js:959:20 - Req 192.168.1.30: /api/friend/friends.api
+[debug][5.34.10] debug_trace.js:368:16 - trace api friend_friends player 100000000: encrypted status 0, 5 reads, 0 writes, 0 notes, 119 ms -> logs\debug\20261220-053410.781-120-friend_friends-100000000.json
+[debug][5.34.14] debug_trace.js:597:20 - photon peer 5 recv OPERATION SET_PROPERTIES
+[debug][5.34.14] debug_trace.js:597:20 - photon peer 5 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][5.34.35] debug_trace.js:597:20 - photon peer 5 recv OPERATION SET_PROPERTIES
+[debug][5.34.35] debug_trace.js:597:20 - photon peer 5 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][5.34.35] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][5.34.36] routes.js:959:20 - Req 192.168.1.30: /api/coop/create_coop_key.api
+[debug][5.34.36] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 6 reads, 0 writes, 0 notes, 374 ms -> logs\debug\20261220-053435.971-121-user_set_party_info-100000000.json
+[info] coop/create_coop_key: uid 1000000 locked a party for quest 53538 (uck 1).
+[debug][5.34.36] debug_trace.js:368:16 - trace api coop_create_coop_key player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 60 ms -> logs\debug\20261220-053436.636-122-coop_create_coop_key-100000000.json
+[debug][5.34.36] routes.js:959:20 - Req 192.168.1.30: /matching/api/v100/battlestart
+[debug][5.34.36] debug_trace.js:368:16 - trace multi matching_battlestart: unencrypted status 200, 0 reads, 0 writes, 0 notes, 25 ms -> logs\debug\20261220-053436.762-123-matching_battlestart.json
+[debug][5.34.36] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_party.api
+[debug][5.34.37] debug_trace.js:368:16 - trace api coop_get_party player 100000000: encrypted status 0, 16 reads, 0 writes, 0 notes, 241 ms -> logs\debug\20261220-053436.903-124-coop_get_party-100000000.json
+[debug][5.34.37] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/battle_event_172.bin.dz
+[debug][5.34.39] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_start.api
+[debug][5.34.39] debug_trace.js:597:20 - photon peer 5 recv OPERATION LEAVE
+[debug][5.34.39] debug_trace.js:597:20 - photon peer 5 send OPERATION_RESPONSE LEAVE return 0
+[debug][5.34.39] debug_trace.js:597:20 - photon peer 5 disconnect disconnect
+[debug][5.34.40] debug_trace.js:368:16 - trace api quest_quest_start player 100000000: encrypted status 0, 9 reads, 2 writes, 1 note, 557 ms -> logs\debug\20261220-053439.212-125-quest_quest_start-100000000.json
+[debug][5.34.40] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/stl_chara_btl_ctb_00000582.g1t.dz
+[debug][5.34.40] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/stl_chara_btl_status_00000582.g1t.dz
+[debug][5.34.42] debug_trace.js:597:20 - photon peer 6 connect connect
+[debug][5.34.43] debug_trace.js:597:20 - photon peer 6 recv INIT
+[debug][5.34.43] debug_trace.js:597:20 - photon peer 6 send INIT_RESPONSE
+[debug][5.34.43] debug_trace.js:597:20 - photon peer 6 send EVENT APP_STATS
+[debug][5.34.44] debug_trace.js:597:20 - photon peer 6 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.34.44] debug_trace.js:597:20 - photon peer 6 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.34.44] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_chara_event_03010053.g1t.dz
+[debug][5.34.44] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/stl_chara_event_03010142.g1t.dz
+[debug][5.34.44] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/_EffChr582.bin.dz
+[debug][5.34.44] debug_trace.js:597:20 - photon peer 6 recv OPERATION AUTHENTICATE
+[debug][5.34.44] debug_trace.js:597:20 - photon peer 6 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.34.44] debug_trace.js:597:20 - photon peer 6 disconnect disconnect
+[debug][5.34.45] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/leave
+[debug][5.34.45] debug_trace.js:368:16 - trace multi loadbalancing_leave: unencrypted status 200, 0 reads, 0 writes, 0 notes, 34 ms -> logs\debug\20261220-053445.053-126-loadbalancing_leave.json
+[debug][5.34.45] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/AV582_b.sbin
+[debug][5.34.45] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/MOT_0801.bin.dz
+[debug][5.34.45] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/_EffChr801.bin.dz
+[debug][5.34.47] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4525.bin
+[debug][5.34.47] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_chara_event_00000150.g1t.dz
+[debug][5.34.47] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/motion_camera_3275.bin
+[debug][5.34.47] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/motion_camera_3901.bin
+[debug][5.34.47] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/motion_camera_3276.bin
+[debug][5.34.47] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/motion_camera_3902.bin
+[debug][5.34.47] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/motion_camera_3903.bin
+[debug][5.34.47] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/motion_camera_3944.bin
+[debug][5.34.47] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4531.bin
+[debug][5.34.47] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4532.bin
+[debug][5.34.47] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4526.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4533.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4535.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4537.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4539.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4541.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4523.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4527.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4534.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4536.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4538.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4540.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4542.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4524.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4528.bin
+[debug][5.34.48] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_change_button.g1t.dz
+[debug][5.36.02] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_end.api
+[debug][5.36.04] debug_trace.js:368:16 - trace api quest_quest_end player 100000000: encrypted status 0, 646 reads, 10 writes, 3 notes, 1356 ms -> logs\debug\20261220-053602.740-127-quest_quest_end-100000000.json
+[debug][5.36.13] routes.js:959:20 - Req 192.168.1.30: /api/util/save_client_data.api
+[debug][5.36.13] debug_trace.js:368:16 - trace api util_save_client_data player 100000000: encrypted status 0, 1 read, 1 write, 0 notes, 330 ms -> logs\debug\20261220-053613.276-128-util_save_client_data-100000000.json
+[debug][5.37.36] routes.js:959:20 - Req 192.168.1.30: /api/quest/world.api
+[debug][5.37.36] debug_trace.js:368:16 - trace api quest_world player 100000000: encrypted status 0, 617 reads, 0 writes, 0 notes, 560 ms -> logs\debug\20261220-053736.413-129-quest_world-100000000.json
+[debug][5.37.39] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][5.37.39] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 71 ms -> logs\debug\20261220-053739.630-130-coop_get_list-100000000.json
+[debug][5.37.39] routes.js:959:20 - Req 192.168.1.30: /api/quest/field.api
+[debug][5.37.40] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_quest_condition.api
+[debug][5.37.40] debug_trace.js:368:16 - trace api quest_field player 100000000: encrypted status 0, 5 reads, 0 writes, 0 notes, 572 ms -> logs\debug\20261220-053739.999-131-quest_field-100000000.json
+[debug][5.37.41] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 484 ms -> logs\debug\20261220-053740.873-132-quest_get_quest_condition-100000000.json
+[debug][5.37.51] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/inquiry
+[debug][5.37.51] debug_trace.js:368:16 - trace multi loadbalancing_inquiry: unencrypted status 200, 0 reads, 0 writes, 0 notes, 33 ms -> logs\debug\20261220-053751.645-133-loadbalancing_inquiry.json
+[debug][5.37.51] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_photon_authkey.api
+[debug][5.37.51] debug_trace.js:368:16 - trace api quest_get_photon_authkey player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 47 ms -> logs\debug\20261220-053751.882-134-quest_get_photon_authkey-100000000.json
+[debug][5.37.51] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_saying.api
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 7 connect connect
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 7 recv INIT
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 7 send INIT_RESPONSE
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 7 send EVENT APP_STATS
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 7 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 7 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 7 recv OPERATION AUTHENTICATE
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 7 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.37.52] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/enter
+[debug][5.37.52] debug_trace.js:368:16 - trace multi loadbalancing_enter: unencrypted status 200, 0 reads, 0 writes, 0 notes, 29 ms -> logs\debug\20261220-053752.108-136-loadbalancing_enter.json
+[debug][5.37.52] debug_trace.js:368:16 - trace api useritem_get_saying player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 376 ms -> logs\debug\20261220-053751.939-135-useritem_get_saying-100000000.json
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 7 recv OPERATION CREATE_ROOM
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 7 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 7 disconnect disconnect
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 8 connect connect
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 8 recv INIT
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 8 send INIT_RESPONSE
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 8 send EVENT APP_STATS
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 8 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 8 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 8 recv OPERATION AUTHENTICATE
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 8 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 8 recv OPERATION CREATE_ROOM
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 8 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 8 send EVENT JOIN
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 8 recv OPERATION SET_PROPERTIES
+[debug][5.37.52] debug_trace.js:597:20 - photon peer 8 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][5.37.52] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/status
+[debug][5.37.52] debug_trace.js:368:16 - trace multi loadbalancing_status: unencrypted status 200, 0 reads, 0 writes, 0 notes, 29 ms -> logs\debug\20261220-053752.878-137-loadbalancing_status.json
+[debug][5.37.53] routes.js:959:20 - Req 192.168.1.30: /api/friend/friends.api
+[debug][5.37.53] debug_trace.js:368:16 - trace api friend_friends player 100000000: encrypted status 0, 5 reads, 0 writes, 0 notes, 66 ms -> logs\debug\20261220-053753.151-138-friend_friends-100000000.json
+[debug][5.37.54] debug_trace.js:597:20 - photon peer 8 recv OPERATION SET_PROPERTIES
+[debug][5.37.54] debug_trace.js:597:20 - photon peer 8 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][5.38.04] debug_trace.js:597:20 - photon peer 8 recv OPERATION SET_PROPERTIES
+[debug][5.38.04] debug_trace.js:597:20 - photon peer 8 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][5.38.04] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][5.38.04] routes.js:959:20 - Req 192.168.1.30: /api/coop/create_coop_key.api
+[debug][5.38.04] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 416 ms -> logs\debug\20261220-053804.241-139-user_set_party_info-100000000.json
+[info] coop/create_coop_key: uid 1000000 locked a party for quest 53539 (uck 2).
+[debug][5.38.05] debug_trace.js:368:16 - trace api coop_create_coop_key player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 50 ms -> logs\debug\20261220-053804.977-140-coop_create_coop_key-100000000.json
+[debug][5.38.05] routes.js:959:20 - Req 192.168.1.30: /matching/api/v100/battlestart
+[debug][5.38.05] debug_trace.js:368:16 - trace multi matching_battlestart: unencrypted status 200, 0 reads, 0 writes, 0 notes, 29 ms -> logs\debug\20261220-053805.088-141-matching_battlestart.json
+[debug][5.38.05] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_party.api
+[debug][5.38.05] debug_trace.js:368:16 - trace api coop_get_party player 100000000: encrypted status 0, 13 reads, 0 writes, 0 notes, 273 ms -> logs\debug\20261220-053805.250-142-coop_get_party-100000000.json
+[debug][5.38.06] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_start.api
+[debug][5.38.07] debug_trace.js:597:20 - photon peer 8 recv OPERATION LEAVE
+[debug][5.38.07] debug_trace.js:597:20 - photon peer 8 send OPERATION_RESPONSE LEAVE return 0
+[debug][5.38.07] debug_trace.js:597:20 - photon peer 8 disconnect disconnect
+[debug][5.38.07] debug_trace.js:368:16 - trace api quest_quest_start player 100000000: encrypted status 0, 9 reads, 2 writes, 1 note, 589 ms -> logs\debug\20261220-053806.590-143-quest_quest_start-100000000.json
+[debug][5.38.08] debug_trace.js:597:20 - photon peer 9 connect connect
+[debug][5.38.10] debug_trace.js:597:20 - photon peer 9 recv INIT
+[debug][5.38.10] debug_trace.js:597:20 - photon peer 9 send INIT_RESPONSE
+[debug][5.38.10] debug_trace.js:597:20 - photon peer 9 send EVENT APP_STATS
+[debug][5.38.10] debug_trace.js:597:20 - photon peer 9 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.38.10] debug_trace.js:597:20 - photon peer 9 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.38.10] debug_trace.js:597:20 - photon peer 9 recv OPERATION AUTHENTICATE
+[debug][5.38.10] debug_trace.js:597:20 - photon peer 9 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.38.11] debug_trace.js:597:20 - photon peer 9 disconnect disconnect
+[debug][5.38.11] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/leave
+[debug][5.38.11] debug_trace.js:368:16 - trace multi loadbalancing_leave: unencrypted status 200, 0 reads, 0 writes, 0 notes, 29 ms -> logs\debug\20261220-053811.097-144-loadbalancing_leave.json
+[debug][5.39.57] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_end.api
+[debug][5.39.59] debug_trace.js:368:16 - trace api quest_quest_end player 100000000: encrypted status 0, 638 reads, 9 writes, 3 notes, 1570 ms -> logs\debug\20261220-053957.716-145-quest_quest_end-100000000.json
+[debug][5.40.24] routes.js:959:20 - Req 192.168.1.30: /api/quest/world.api
+[debug][5.40.25] debug_trace.js:368:16 - trace api quest_world player 100000000: encrypted status 0, 617 reads, 0 writes, 0 notes, 652 ms -> logs\debug\20261220-054024.417-146-quest_world-100000000.json
+[debug][5.40.27] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][5.40.27] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 102 ms -> logs\debug\20261220-054027.636-147-coop_get_list-100000000.json
+[debug][5.40.41] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/inquiry
+[debug][5.40.41] debug_trace.js:368:16 - trace multi loadbalancing_inquiry: unencrypted status 200, 0 reads, 0 writes, 0 notes, 36 ms -> logs\debug\20261220-054041.370-148-loadbalancing_inquiry.json
+[debug][5.40.41] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_photon_authkey.api
+[debug][5.40.41] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_saying.api
+[debug][5.40.41] debug_trace.js:368:16 - trace api quest_get_photon_authkey player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 94 ms -> logs\debug\20261220-054041.609-149-quest_get_photon_authkey-100000000.json
+[debug][5.40.41] debug_trace.js:597:20 - photon peer 10 connect connect
+[debug][5.40.41] debug_trace.js:597:20 - photon peer 10 recv INIT
+[debug][5.40.41] debug_trace.js:597:20 - photon peer 10 send INIT_RESPONSE
+[debug][5.40.41] debug_trace.js:597:20 - photon peer 10 send EVENT APP_STATS
+[debug][5.40.41] debug_trace.js:597:20 - photon peer 10 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.40.41] debug_trace.js:597:20 - photon peer 10 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.40.41] debug_trace.js:597:20 - photon peer 10 recv OPERATION AUTHENTICATE
+[debug][5.40.41] debug_trace.js:597:20 - photon peer 10 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.40.41] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/enter
+[debug][5.40.41] debug_trace.js:368:16 - trace multi loadbalancing_enter: unencrypted status 200, 0 reads, 0 writes, 0 notes, 29 ms -> logs\debug\20261220-054041.918-151-loadbalancing_enter.json
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 10 recv OPERATION CREATE_ROOM
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 10 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 10 disconnect disconnect
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 11 connect connect
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 11 recv INIT
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 11 send INIT_RESPONSE
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 11 send EVENT APP_STATS
+[debug][5.40.42] debug_trace.js:368:16 - trace api useritem_get_saying player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 413 ms -> logs\debug\20261220-054041.709-150-useritem_get_saying-100000000.json
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 11 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 11 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 11 recv OPERATION AUTHENTICATE
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 11 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 11 recv OPERATION CREATE_ROOM
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 11 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 11 send EVENT JOIN
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 11 recv OPERATION SET_PROPERTIES
+[debug][5.40.42] debug_trace.js:597:20 - photon peer 11 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][5.40.42] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/status
+[debug][5.40.42] debug_trace.js:368:16 - trace multi loadbalancing_status: unencrypted status 200, 0 reads, 0 writes, 0 notes, 26 ms -> logs\debug\20261220-054042.595-152-loadbalancing_status.json
+[debug][5.40.42] routes.js:959:20 - Req 192.168.1.30: /api/friend/friends.api
+[debug][5.40.42] debug_trace.js:368:16 - trace api friend_friends player 100000000: encrypted status 0, 5 reads, 0 writes, 0 notes, 78 ms -> logs\debug\20261220-054042.869-153-friend_friends-100000000.json
+[debug][5.40.44] debug_trace.js:597:20 - photon peer 11 recv OPERATION SET_PROPERTIES
+[debug][5.40.44] debug_trace.js:597:20 - photon peer 11 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][5.40.49] debug_trace.js:597:20 - photon peer 11 recv OPERATION SET_PROPERTIES
+[debug][5.40.49] debug_trace.js:597:20 - photon peer 11 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][5.40.49] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][5.40.50] routes.js:959:20 - Req 192.168.1.30: /api/coop/create_coop_key.api
+[debug][5.40.50] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 341 ms -> logs\debug\20261220-054049.674-154-user_set_party_info-100000000.json
+[info] coop/create_coop_key: uid 1000000 locked a party for quest 53540 (uck 3).
+[debug][5.40.50] debug_trace.js:368:16 - trace api coop_create_coop_key player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 53 ms -> logs\debug\20261220-054050.290-155-coop_create_coop_key-100000000.json
+[debug][5.40.50] routes.js:959:20 - Req 192.168.1.30: /matching/api/v100/battlestart
+[debug][5.40.50] debug_trace.js:368:16 - trace multi matching_battlestart: unencrypted status 200, 0 reads, 0 writes, 0 notes, 31 ms -> logs\debug\20261220-054050.416-156-matching_battlestart.json
+[debug][5.40.50] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_party.api
+[debug][5.40.50] debug_trace.js:368:16 - trace api coop_get_party player 100000000: encrypted status 0, 13 reads, 0 writes, 0 notes, 276 ms -> logs\debug\20261220-054050.583-157-coop_get_party-100000000.json
+[debug][5.40.51] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_start.api
+[debug][5.40.52] debug_trace.js:597:20 - photon peer 11 recv OPERATION LEAVE
+[debug][5.40.52] debug_trace.js:597:20 - photon peer 11 send OPERATION_RESPONSE LEAVE return 0
+[debug][5.40.52] debug_trace.js:597:20 - photon peer 11 disconnect disconnect
+[debug][5.40.52] debug_trace.js:368:16 - trace api quest_quest_start player 100000000: encrypted status 0, 9 reads, 2 writes, 1 note, 714 ms -> logs\debug\20261220-054051.318-158-quest_quest_start-100000000.json
+[debug][5.40.53] debug_trace.js:597:20 - photon peer 12 connect connect
+[debug][5.40.54] debug_trace.js:597:20 - photon peer 12 recv INIT
+[debug][5.40.54] debug_trace.js:597:20 - photon peer 12 send INIT_RESPONSE
+[debug][5.40.54] debug_trace.js:597:20 - photon peer 12 send EVENT APP_STATS
+[debug][5.40.54] debug_trace.js:597:20 - photon peer 12 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.40.54] debug_trace.js:597:20 - photon peer 12 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.40.55] debug_trace.js:597:20 - photon peer 12 recv OPERATION AUTHENTICATE
+[debug][5.40.55] debug_trace.js:597:20 - photon peer 12 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.40.55] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/MOT_0824.bin.dz
+[debug][5.40.55] debug_trace.js:597:20 - photon peer 12 disconnect disconnect
+[debug][5.40.55] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/leave
+[debug][5.40.55] debug_trace.js:368:16 - trace multi loadbalancing_leave: unencrypted status 200, 0 reads, 0 writes, 0 notes, 27 ms -> logs\debug\20261220-054055.173-159-loadbalancing_leave.json
+[debug][5.40.55] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/_EffChr824.bin.dz
+[debug][5.40.55] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/WM_0247.g1m.dz
+[debug][5.40.55] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/WT_0247.g1t.dz
+[debug][5.43.29] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_end.api
+[debug][5.43.30] debug_trace.js:368:16 - trace api quest_quest_end player 100000000: encrypted status 0, 638 reads, 9 writes, 3 notes, 1256 ms -> logs\debug\20261220-054329.306-160-quest_quest_end-100000000.json
+[debug][5.43.56] routes.js:959:20 - Req 192.168.1.30: /api/quest/world.api
+[debug][5.43.56] debug_trace.js:368:16 - trace api quest_world player 100000000: encrypted status 0, 617 reads, 0 writes, 0 notes, 723 ms -> logs\debug\20261220-054356.181-161-quest_world-100000000.json
+[debug][5.43.59] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][5.43.59] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 78 ms -> logs\debug\20261220-054359.725-162-coop_get_list-100000000.json
+[debug][5.44.00] routes.js:959:20 - Req 192.168.1.30: /api/quest/field.api
+[debug][5.44.00] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_quest_condition.api
+[debug][5.44.01] debug_trace.js:368:16 - trace api quest_field player 100000000: encrypted status 0, 5 reads, 0 writes, 0 notes, 722 ms -> logs\debug\20261220-054400.102-163-quest_field-100000000.json
+[debug][5.44.02] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 586 ms -> logs\debug\20261220-054401.174-164-quest_get_quest_condition-100000000.json
+[debug][5.44.15] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][5.44.16] routes.js:959:20 - Req 192.168.1.30: /api/friend/supporters.api
+[debug][5.44.16] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 1 write, 0 notes, 428 ms -> logs\debug\20261220-054415.959-165-user_set_party_info-100000000.json
+[debug][5.44.17] debug_trace.js:368:16 - trace api friend_supporters player 100000000: encrypted status 0, 12 reads, 0 writes, 0 notes, 191 ms -> logs\debug\20261220-054416.851-166-friend_supporters-100000000.json
+[debug][5.44.21] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_start.api
+[debug][5.44.22] debug_trace.js:368:16 - trace api quest_quest_start player 100000000: encrypted status 0, 8 reads, 2 writes, 1 note, 892 ms -> logs\debug\20261220-054421.115-167-quest_quest_start-100000000.json
+[debug][5.48.32] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_end.api
+[debug][5.48.34] debug_trace.js:368:16 - trace api quest_quest_end player 100000000: encrypted status 0, 638 reads, 8 writes, 3 notes, 1762 ms -> logs\debug\20261220-054832.098-168-quest_quest_end-100000000.json
+[debug][5.49.28] routes.js:959:20 - Req 192.168.1.30: /api/quest/world.api
+[debug][5.49.29] debug_trace.js:368:16 - trace api quest_world player 100000000: encrypted status 0, 617 reads, 0 writes, 0 notes, 1070 ms -> logs\debug\20261220-054928.248-169-quest_world-100000000.json
+[debug][5.49.32] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][5.49.32] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 66 ms -> logs\debug\20261220-054932.840-170-coop_get_list-100000000.json
+[debug][5.49.33] routes.js:959:20 - Req 192.168.1.30: /api/quest/field.api
+[debug][5.49.34] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_quest_condition.api
+[debug][5.49.34] debug_trace.js:368:16 - trace api quest_field player 100000000: encrypted status 0, 5 reads, 0 writes, 0 notes, 848 ms -> logs\debug\20261220-054933.216-171-quest_field-100000000.json
+[debug][5.49.35] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 579 ms -> logs\debug\20261220-054934.379-172-quest_get_quest_condition-100000000.json
+[debug][5.49.46] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_event_list.api
+[debug][5.49.46] routes.js:959:20 - Req 192.168.1.30: /api/mission/get_mission.api
+[debug][5.49.47] debug_trace.js:368:16 - trace api quest_get_event_list player 100000000: encrypted status 0, 624 reads, 0 writes, 0 notes, 852 ms -> logs\debug\20261220-054946.786-173-quest_get_event_list-100000000.json
+[debug][5.49.49] debug_trace.js:368:16 - trace api mission_get_mission player 100000000: encrypted status 0, 318 reads, 0 writes, 0 notes, 817 ms -> logs\debug\20261220-054947.970-174-mission_get_mission-100000000.json
+[debug][5.49.52] routes.js:959:20 - Req 192.168.1.30: /api/mission/get_mission_rewards.api
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 155 of 9:25 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 200 of 9:30 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 200 of 9:25 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 90 of 9:26 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 90 of 9:27 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 200 of 9:30 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 90 of 9:29 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 200 of 9:31 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 200 of 9:32 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 200 of 9:33 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 200 of 9:36 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 200 of 9:35 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 200 of 9:31 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 200 of 9:32 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 200 of 9:33 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 200 of 9:36 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 200 of 9:35 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 30 of 9:31 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 30 of 9:33 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 30 of 9:35 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 30 of 9:32 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 30 of 9:36 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 30 of 9:25 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 30 of 9:27 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 30 of 9:29 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 30 of 9:26 past the cap, lost.
+[debug][5.49.53] player_rewards.js:992:32 - PlayerRewards: 30 of 9:30 past the cap, lost.
+[debug][5.49.53] debug_trace.js:368:16 - trace api mission_get_mission_rewards player 100000000: encrypted status 0, 12 reads, 3 writes, 28 notes, 679 ms -> logs\debug\20261220-054952.521-175-mission_get_mission_rewards-100000000.json
+[debug][5.49.59] routes.js:959:20 - Req 192.168.1.30: /api/mission/get_mission_rewards.api
+[debug][5.50.00] debug_trace.js:368:16 - trace api mission_get_mission_rewards player 100000000: encrypted status 0, 4 reads, 3 writes, 1 note, 438 ms -> logs\debug\20261220-054959.892-176-mission_get_mission_rewards-100000000.json
+[debug][5.54.22] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][5.54.23] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 1 write, 0 notes, 534 ms -> logs\debug\20261220-055422.550-177-user_set_party_info-100000000.json
+[debug][5.54.27] routes.js:959:20 - Req 192.168.1.30: /api/user/get_summonboard_condition.api
+[debug][5.54.28] debug_trace.js:368:16 - trace api user_get_summonboard_condition player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 499 ms -> logs\debug\20261220-055427.193-178-user_get_summonboard_condition-100000000.json
+[debug][5.54.33] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_chara_event_00000116.g1t.dz
+[debug][5.54.37] routes.js:959:20 - Req 192.168.1.30: /api/user/crystal_awakening.api
+[debug][5.54.38] debug_trace.js:368:16 - trace api user_crystal_awakening player 100000000: encrypted status 0, 7 reads, 4 writes, 0 notes, 592 ms -> logs\debug\20261220-055437.289-179-user_crystal_awakening-100000000.json
+[debug][5.54.41] routes.js:959:20 - Req 192.168.1.30: /api/quest/world.api
+[debug][5.54.42] debug_trace.js:368:16 - trace api quest_world player 100000000: encrypted status 0, 617 reads, 0 writes, 0 notes, 767 ms -> logs\debug\20261220-055441.902-180-quest_world-100000000.json
+[debug][5.54.45] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][5.54.45] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 132 ms -> logs\debug\20261220-055445.685-181-coop_get_list-100000000.json
+[debug][5.54.48] routes.js:959:20 - Req 192.168.1.30: /api/user/get_summonboard_condition.api
+[debug][5.54.49] debug_trace.js:368:16 - trace api user_get_summonboard_condition player 100000000: encrypted status 0, 3 reads, 0 writes, 0 notes, 393 ms -> logs\debug\20261220-055448.291-182-user_get_summonboard_condition-100000000.json
+[debug][5.54.59] routes.js:959:20 - Req 192.168.1.30: /api/useritem/use_exp_item.api
+[debug][5.55.00] debug_trace.js:368:16 - trace api useritem_use_exp_item player 100000000: encrypted status 0, 12 reads, 6 writes, 7 notes, 844 ms -> logs\debug\20261220-055459.390-183-useritem_use_exp_item-100000000.json
+[debug][5.55.12] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][5.55.12] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 99 ms -> logs\debug\20261220-055512.169-184-coop_get_list-100000000.json
+[debug][5.55.14] routes.js:959:20 - Req 192.168.1.30: /api/user/get_summonboard_condition.api
+[debug][5.55.14] debug_trace.js:368:16 - trace api user_get_summonboard_condition player 100000000: encrypted status 0, 3 reads, 0 writes, 0 notes, 368 ms -> logs\debug\20261220-055514.160-185-user_get_summonboard_condition-100000000.json
+[debug][5.55.30] routes.js:959:20 - Req 192.168.1.30: /api/useritem/set_equipment.api
+[debug][5.55.32] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000000: encrypted status 0, 4 reads, 1 write, 0 notes, 1730 ms -> logs\debug\20261220-055530.082-186-useritem_set_equipment-100000000.json
+[debug][5.55.37] routes.js:959:20 - Req 192.168.1.30: /api/useritem/set_equipment.api
+[debug][5.55.37] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000000: encrypted status 0, 3 reads, 1 write, 0 notes, 439 ms -> logs\debug\20261220-055537.097-187-useritem_set_equipment-100000000.json
+[debug][5.55.44] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/inquiry
+[debug][5.55.44] debug_trace.js:368:16 - trace multi loadbalancing_inquiry: unencrypted status 200, 0 reads, 0 writes, 0 notes, 30 ms -> logs\debug\20261220-055544.265-188-loadbalancing_inquiry.json
+[debug][5.55.44] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_photon_authkey.api
+[debug][5.55.44] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_saying.api
+[debug][5.55.44] debug_trace.js:368:16 - trace api quest_get_photon_authkey player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 58 ms -> logs\debug\20261220-055544.481-189-quest_get_photon_authkey-100000000.json
+[debug][5.55.44] debug_trace.js:597:20 - photon peer 13 connect connect
+[debug][5.55.44] debug_trace.js:597:20 - photon peer 13 recv INIT
+[debug][5.55.44] debug_trace.js:597:20 - photon peer 13 send INIT_RESPONSE
+[debug][5.55.44] debug_trace.js:597:20 - photon peer 13 send EVENT APP_STATS
+[debug][5.55.44] debug_trace.js:597:20 - photon peer 13 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.55.44] debug_trace.js:597:20 - photon peer 13 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.55.44] debug_trace.js:597:20 - photon peer 13 recv OPERATION AUTHENTICATE
+[debug][5.55.44] debug_trace.js:597:20 - photon peer 13 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.55.44] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/enter
+[debug][5.55.44] debug_trace.js:368:16 - trace multi loadbalancing_enter: unencrypted status 200, 0 reads, 0 writes, 0 notes, 32 ms -> logs\debug\20261220-055544.767-191-loadbalancing_enter.json
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 13 recv OPERATION CREATE_ROOM
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 13 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 13 disconnect disconnect
+[debug][5.55.45] debug_trace.js:368:16 - trace api useritem_get_saying player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 447 ms -> logs\debug\20261220-055544.546-190-useritem_get_saying-100000000.json
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 14 connect connect
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 14 recv INIT
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 14 send INIT_RESPONSE
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 14 send EVENT APP_STATS
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 14 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 14 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 14 recv OPERATION AUTHENTICATE
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 14 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 14 recv OPERATION CREATE_ROOM
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 14 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 14 send EVENT JOIN
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 14 recv OPERATION SET_PROPERTIES
+[debug][5.55.45] debug_trace.js:597:20 - photon peer 14 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][5.55.45] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/status
+[debug][5.55.45] debug_trace.js:368:16 - trace multi loadbalancing_status: unencrypted status 200, 0 reads, 0 writes, 0 notes, 26 ms -> logs\debug\20261220-055545.530-192-loadbalancing_status.json
+[debug][5.55.45] routes.js:959:20 - Req 192.168.1.30: /api/friend/friends.api
+[debug][5.55.45] debug_trace.js:368:16 - trace api friend_friends player 100000000: encrypted status 0, 5 reads, 0 writes, 0 notes, 75 ms -> logs\debug\20261220-055545.802-193-friend_friends-100000000.json
+[debug][5.55.47] debug_trace.js:597:20 - photon peer 14 recv OPERATION SET_PROPERTIES
+[debug][5.55.47] debug_trace.js:597:20 - photon peer 14 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][5.55.51] debug_trace.js:597:20 - photon peer 14 recv OPERATION SET_PROPERTIES
+[debug][5.55.51] debug_trace.js:597:20 - photon peer 14 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][5.55.51] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][5.55.51] routes.js:959:20 - Req 192.168.1.30: /api/coop/create_coop_key.api
+[debug][5.55.52] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 380 ms -> logs\debug\20261220-055551.451-194-user_set_party_info-100000000.json
+[info] coop/create_coop_key: uid 1000000 locked a party for quest 53540 (uck 4).
+[debug][5.55.52] debug_trace.js:368:16 - trace api coop_create_coop_key player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 46 ms -> logs\debug\20261220-055552.152-195-coop_create_coop_key-100000000.json
+[debug][5.55.52] routes.js:959:20 - Req 192.168.1.30: /matching/api/v100/battlestart
+[debug][5.55.52] debug_trace.js:368:16 - trace multi matching_battlestart: unencrypted status 200, 0 reads, 0 writes, 0 notes, 24 ms -> logs\debug\20261220-055552.273-196-matching_battlestart.json
+[debug][5.55.52] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_party.api
+[debug][5.55.52] debug_trace.js:368:16 - trace api coop_get_party player 100000000: encrypted status 0, 13 reads, 0 writes, 0 notes, 241 ms -> logs\debug\20261220-055552.441-197-coop_get_party-100000000.json
+[debug][5.55.53] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_start.api
+[debug][5.55.54] debug_trace.js:597:20 - photon peer 14 recv OPERATION LEAVE
+[debug][5.55.54] debug_trace.js:597:20 - photon peer 14 send OPERATION_RESPONSE LEAVE return 0
+[debug][5.55.54] debug_trace.js:597:20 - photon peer 14 disconnect disconnect
+[debug][5.55.55] debug_trace.js:368:16 - trace api quest_quest_start player 100000000: encrypted status 0, 9 reads, 2 writes, 1 note, 872 ms -> logs\debug\20261220-055553.835-198-quest_quest_start-100000000.json
+[debug][5.55.55] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_chara_btl_ctb_02010116.g1t.dz
+[debug][5.55.55] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_chara_btl_status_02010116.g1t.dz
+[debug][5.55.56] debug_trace.js:597:20 - photon peer 15 connect connect
+[debug][5.55.58] debug_trace.js:597:20 - photon peer 15 recv INIT
+[debug][5.55.58] debug_trace.js:597:20 - photon peer 15 send INIT_RESPONSE
+[debug][5.55.58] debug_trace.js:597:20 - photon peer 15 send EVENT APP_STATS
+[debug][5.55.58] debug_trace.js:597:20 - photon peer 15 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][5.55.58] debug_trace.js:597:20 - photon peer 15 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][5.55.59] debug_trace.js:597:20 - photon peer 15 recv OPERATION AUTHENTICATE
+[debug][5.55.59] debug_trace.js:597:20 - photon peer 15 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][5.55.59] debug_trace.js:597:20 - photon peer 15 disconnect disconnect
+[debug][5.55.59] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/leave
+[debug][5.55.59] debug_trace.js:368:16 - trace multi loadbalancing_leave: unencrypted status 200, 0 reads, 0 writes, 0 notes, 33 ms -> logs\debug\20261220-055559.177-199-loadbalancing_leave.json
+[debug][5.59.39] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_end.api
+[debug][5.59.42] debug_trace.js:368:16 - trace api quest_quest_end player 100000000: encrypted status 0, 637 reads, 8 writes, 3 notes, 2136 ms -> logs\debug\20261220-055939.584-200-quest_quest_end-100000000.json
+[debug][6.00.14] routes.js:959:20 - Req 192.168.1.30: /api/quest/world.api
+[debug][6.00.14] debug_trace.js:368:16 - trace api quest_world player 100000000: encrypted status 0, 617 reads, 0 writes, 0 notes, 766 ms -> logs\debug\20261220-060014.216-201-quest_world-100000000.json
+[debug][6.00.17] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][6.00.18] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 51 ms -> logs\debug\20261220-060017.946-202-coop_get_list-100000000.json
+[debug][6.00.18] routes.js:959:20 - Req 192.168.1.30: /api/quest/field.api
+[debug][6.00.19] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_quest_condition.api
+[debug][6.00.19] debug_trace.js:368:16 - trace api quest_field player 100000000: encrypted status 0, 5 reads, 0 writes, 0 notes, 763 ms -> logs\debug\20261220-060018.327-203-quest_field-100000000.json
+[debug][6.00.20] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 541 ms -> logs\debug\20261220-060019.389-204-quest_get_quest_condition-100000000.json
+[debug][6.00.27] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_event_list.api
+[debug][6.00.27] routes.js:959:20 - Req 192.168.1.30: /api/mission/get_mission.api
+[debug][6.00.28] debug_trace.js:368:16 - trace api quest_get_event_list player 100000000: encrypted status 0, 624 reads, 0 writes, 0 notes, 849 ms -> logs\debug\20261220-060027.429-205-quest_get_event_list-100000000.json
+[debug][6.00.29] debug_trace.js:368:16 - trace api mission_get_mission player 100000000: encrypted status 0, 318 reads, 0 writes, 0 notes, 867 ms -> logs\debug\20261220-060028.622-206-mission_get_mission-100000000.json
+[debug][6.00.42] routes.js:959:20 - Req 192.168.1.30: /api/mission/get_mission_rewards.api
+[debug][6.00.43] debug_trace.js:368:16 - trace api mission_get_mission_rewards player 100000000: encrypted status 0, 8 reads, 3 writes, 6 notes, 596 ms -> logs\debug\20261220-060042.385-207-mission_get_mission_rewards-100000000.json
+[debug][6.00.47] routes.js:959:20 - Req 192.168.1.30: /api/mission/get_mission_rewards.api
+[debug][6.00.48] debug_trace.js:368:16 - trace api mission_get_mission_rewards player 100000000: encrypted status 0, 3 reads, 2 writes, 2 notes, 408 ms -> logs\debug\20261220-060047.434-208-mission_get_mission_rewards-100000000.json
+[debug][6.02.54] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_event_list.api
+[debug][6.02.56] routes.js:959:20 - Req 192.168.1.30: /api/shop/get_equipment_shop_list.api
+[debug][6.02.57] debug_trace.js:368:16 - trace api quest_get_event_list player 100000000: encrypted status 0, 624 reads, 0 writes, 0 notes, 1756 ms -> logs\debug\20261220-060254.625-209-quest_get_event_list-100000000.json
+[debug][6.02.57] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 142 ms -> logs\debug\20261220-060257.124-210-shop_get_equipment_shop_list-100000000.json
+[debug][6.03.10] routes.js:959:20 - Req 192.168.1.30: /api/shop/get_equipment_shop_list.api
+[debug][6.03.10] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 53 ms -> logs\debug\20261220-060310.314-211-shop_get_equipment_shop_list-100000000.json
+[debug][6.03.10] routes.js:959:20 - Req 192.168.1.30: /api/shop/get_equipment_shop_products.api
+[debug][6.03.11] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_banner_shop_WW_0435.g1t.dz
+[debug][6.03.11] debug_trace.js:368:16 - trace api shop_get_equipment_shop_products player 100000000: encrypted status 0, 3 reads, 0 writes, 0 notes, 305 ms -> logs\debug\20261220-060310.799-212-shop_get_equipment_shop_products-100000000.json
+[debug][6.03.32] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/inquiry
+[debug][6.03.32] debug_trace.js:368:16 - trace multi loadbalancing_inquiry: unencrypted status 200, 0 reads, 0 writes, 0 notes, 40 ms -> logs\debug\20261220-060332.823-213-loadbalancing_inquiry.json
+[debug][6.03.33] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_photon_authkey.api
+[debug][6.03.33] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_saying.api
+[debug][6.03.33] debug_trace.js:368:16 - trace api quest_get_photon_authkey player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 47 ms -> logs\debug\20261220-060333.023-214-quest_get_photon_authkey-100000000.json
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 16 connect connect
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 16 recv INIT
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 16 send INIT_RESPONSE
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 16 send EVENT APP_STATS
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 16 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 16 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 16 recv OPERATION AUTHENTICATE
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 16 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][6.03.33] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/enter
+[debug][6.03.33] debug_trace.js:368:16 - trace multi loadbalancing_enter: unencrypted status 200, 0 reads, 0 writes, 0 notes, 24 ms -> logs\debug\20261220-060333.323-216-loadbalancing_enter.json
+[debug][6.03.33] debug_trace.js:368:16 - trace api useritem_get_saying player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 378 ms -> logs\debug\20261220-060333.076-215-useritem_get_saying-100000000.json
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 16 recv OPERATION CREATE_ROOM
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 16 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 16 disconnect disconnect
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 17 connect connect
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 17 recv INIT
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 17 send INIT_RESPONSE
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 17 send EVENT APP_STATS
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 17 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 17 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 17 recv OPERATION AUTHENTICATE
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 17 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 17 recv OPERATION CREATE_ROOM
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 17 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 17 send EVENT JOIN
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 17 recv OPERATION SET_PROPERTIES
+[debug][6.03.33] debug_trace.js:597:20 - photon peer 17 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][6.03.34] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/status
+[debug][6.03.34] debug_trace.js:368:16 - trace multi loadbalancing_status: unencrypted status 200, 0 reads, 0 writes, 0 notes, 22 ms -> logs\debug\20261220-060334.064-217-loadbalancing_status.json
+[debug][6.03.34] routes.js:959:20 - Req 192.168.1.30: /api/friend/friends.api
+[debug][6.03.34] debug_trace.js:368:16 - trace api friend_friends player 100000000: encrypted status 0, 5 reads, 0 writes, 0 notes, 67 ms -> logs\debug\20261220-060334.323-218-friend_friends-100000000.json
+[debug][6.03.35] debug_trace.js:597:20 - photon peer 17 recv OPERATION SET_PROPERTIES
+[debug][6.03.35] debug_trace.js:597:20 - photon peer 17 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][6.03.43] debug_trace.js:597:20 - photon peer 17 recv OPERATION LEAVE
+[debug][6.03.43] debug_trace.js:597:20 - photon peer 17 send OPERATION_RESPONSE LEAVE return 0
+[debug][6.03.43] debug_trace.js:597:20 - photon peer 17 disconnect disconnect
+[debug][6.03.43] debug_trace.js:597:20 - photon peer 18 connect connect
+[debug][6.03.43] debug_trace.js:597:20 - photon peer 18 recv INIT
+[debug][6.03.43] debug_trace.js:597:20 - photon peer 18 send INIT_RESPONSE
+[debug][6.03.43] debug_trace.js:597:20 - photon peer 18 send EVENT APP_STATS
+[debug][6.03.43] debug_trace.js:597:20 - photon peer 18 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][6.03.43] debug_trace.js:597:20 - photon peer 18 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][6.03.43] debug_trace.js:597:20 - photon peer 18 recv OPERATION AUTHENTICATE
+[debug][6.03.43] debug_trace.js:597:20 - photon peer 18 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][6.03.43] debug_trace.js:597:20 - photon peer 18 disconnect disconnect
+[debug][6.03.43] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/leave
+[debug][6.03.43] debug_trace.js:368:16 - trace multi loadbalancing_leave: unencrypted status 200, 0 reads, 0 writes, 0 notes, 28 ms -> logs\debug\20261220-060343.805-219-loadbalancing_leave.json
+[debug][6.03.43] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][6.03.44] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 293 ms -> logs\debug\20261220-060343.929-220-user_set_party_info-100000000.json
+[debug][6.03.54] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_event_list.api
+[debug][6.03.55] routes.js:959:20 - Req 192.168.1.30: /api/shop/get_equipment_shop_list.api
+[debug][6.03.55] debug_trace.js:368:16 - trace api quest_get_event_list player 100000000: encrypted status 0, 624 reads, 0 writes, 0 notes, 798 ms -> logs\debug\20261220-060354.885-221-quest_get_event_list-100000000.json
+[debug][6.03.56] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 46 ms -> logs\debug\20261220-060355.950-222-shop_get_equipment_shop_list-100000000.json
+[debug][6.03.59] routes.js:959:20 - Req 192.168.1.30: /api/quest/field.api
+[debug][6.04.00] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_quest_condition.api
+[debug][6.04.00] debug_trace.js:368:16 - trace api quest_field player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 531 ms -> logs\debug\20261220-060359.759-223-quest_field-100000000.json
+[debug][6.04.01] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 454 ms -> logs\debug\20261220-060400.593-224-quest_get_quest_condition-100000000.json
+[debug][6.04.42] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][6.04.43] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 1 write, 0 notes, 309 ms -> logs\debug\20261220-060442.542-225-user_set_party_info-100000000.json
+[debug][6.04.45] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/fieldmap10_10_win_2_56th.g1t
+[debug][6.05.40] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/stl_wpn_chara_03010048.g1t.dz
+[debug][6.06.00] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][6.06.01] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 1 write, 0 notes, 309 ms -> logs\debug\20261220-060600.851-226-user_set_party_info-100000000.json
+[debug][6.06.06] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/BGM777.sbin
+[debug][6.06.07] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/S084Model.bin.dz
+[debug][6.06.07] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/stl_chara_burst_00000582.g1t.dz
+[debug][6.06.07] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/_EffStg084.bin.dz
+[debug][6.06.07] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/_EffChr882.bin.dz
+[debug][6.06.07] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_chara_btl_status_00000379.g1t.dz
+[debug][6.06.07] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/WT_1427.g1t.dz
+[debug][6.06.07] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_chara_btl_ctb_00000379.g1t.dz
+[debug][6.06.07] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/MOT_0882.bin.dz
+[debug][6.06.07] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/S084Model.g1t.dz
+[debug][6.06.07] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/WM_1427.g1m.dz
+[debug][6.06.07] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/_EffChr955.bin.dz
+[debug][6.06.08] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_start.api
+[debug][6.06.09] debug_trace.js:368:16 - trace api quest_quest_start player 100000000: encrypted status 0, 9 reads, 2 writes, 1 note, 909 ms -> logs\debug\20261220-060608.237-227-quest_quest_start-100000000.json
+[debug][6.06.13] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_chara_event_03010250.g1t.dz
+[debug][6.06.15] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4473.bin
+[debug][6.14.14] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4471.bin
+[debug][6.14.14] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4472.bin
+[debug][6.14.14] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4474.bin
+[debug][6.14.14] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/motion_camera_4475.bin
+[debug][6.14.14] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/motion_camera_3577.bin
+[debug][6.22.19] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_continue.api
+[debug][6.22.21] debug_trace.js:368:16 - trace api quest_quest_continue player 100000000: encrypted status 0, 2 reads, 1 write, 0 notes, 710 ms -> logs\debug\20261220-062219.894-228-quest_quest_continue-100000000.json
+[debug][6.22.24] routes.js:959:20 - Req 192.168.1.30: /api/quest/world.api
+[debug][6.22.25] debug_trace.js:368:16 - trace api quest_world player 100000000: encrypted status 0, 617 reads, 0 writes, 0 notes, 1112 ms -> logs\debug\20261220-062224.283-229-quest_world-100000000.json
+[debug][6.22.28] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][6.22.29] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 72 ms -> logs\debug\20261220-062228.994-230-coop_get_list-100000000.json
+[debug][6.22.29] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_event_list.api
+[debug][6.22.30] routes.js:959:20 - Req 192.168.1.30: /api/shop/get_equipment_shop_list.api
+[debug][6.22.31] debug_trace.js:368:16 - trace api quest_get_event_list player 100000000: encrypted status 0, 624 reads, 0 writes, 0 notes, 1373 ms -> logs\debug\20261220-062229.350-231-quest_get_event_list-100000000.json
+[debug][6.22.31] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 92 ms -> logs\debug\20261220-062231.332-232-shop_get_equipment_shop_list-100000000.json
+[debug][6.22.33] routes.js:959:20 - Req 192.168.1.30: /api/quest/field.api
+[debug][6.22.34] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_quest_condition.api
+[debug][6.22.34] debug_trace.js:368:16 - trace api quest_field player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 590 ms -> logs\debug\20261220-062233.516-233-quest_field-100000000.json
+[debug][6.22.35] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 540 ms -> logs\debug\20261220-062234.395-234-quest_get_quest_condition-100000000.json
+[debug][6.22.48] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][6.22.49] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 1 write, 0 notes, 496 ms -> logs\debug\20261220-062248.370-235-user_set_party_info-100000000.json
+[debug][6.23.47] routes.js:959:20 - Req 192.168.1.30: /api/useritem/set_equipment.api
+[debug][6.23.48] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000000: encrypted status 0, 3 reads, 0 writes, 0 notes, 415 ms -> logs\debug\20261220-062347.466-236-useritem_set_equipment-100000000.json
+[debug][6.24.26] routes.js:959:20 - Req 192.168.1.30: /api/useritem/set_ex_skill.api
+[debug][6.24.27] debug_trace.js:368:16 - trace api useritem_set_ex_skill player 100000000: encrypted status 0, 4 reads, 2 writes, 0 notes, 655 ms -> logs\debug\20261220-062426.339-237-useritem_set_ex_skill-100000000.json
+[debug][6.25.10] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][6.25.11] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 1 write, 0 notes, 463 ms -> logs\debug\20261220-062510.518-238-user_set_party_info-100000000.json
+[debug][6.26.08] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][6.26.09] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 1 write, 0 notes, 732 ms -> logs\debug\20261220-062608.379-239-user_set_party_info-100000000.json
+[debug][6.26.13] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_start.api
+[debug][6.26.14] debug_trace.js:368:16 - trace api quest_quest_start player 100000000: encrypted status 0, 8 reads, 2 writes, 1 note, 674 ms -> logs\debug\20261220-062613.714-240-quest_quest_start-100000000.json
+[debug][6.37.02] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_end.api
+[debug][6.37.04] debug_trace.js:368:16 - trace api quest_quest_end player 100000000: encrypted status 0, 637 reads, 8 writes, 3 notes, 1766 ms -> logs\debug\20261220-063702.701-241-quest_quest_end-100000000.json
+[debug][6.38.36] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/anime_slideinout_tgt.swf
+[debug][6.38.36] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/anime_slideinout_src.swf
+[debug][6.38.36] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/common_anime_slideinout.g1t
+[debug][6.38.37] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_chara_face_00000182.g1t.dz
+[debug][6.39.38] routes.js:959:20 - Req 192.168.1.30: /api/quest/world.api
+[debug][6.39.39] debug_trace.js:368:16 - trace api quest_world player 100000000: encrypted status 0, 617 reads, 0 writes, 0 notes, 787 ms -> logs\debug\20261220-063938.450-242-quest_world-100000000.json
+[debug][6.39.42] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][6.39.42] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 57 ms -> logs\debug\20261220-063942.337-243-coop_get_list-100000000.json
+[debug][6.39.42] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_event_list.api
+[debug][6.39.43] routes.js:959:20 - Req 192.168.1.30: /api/shop/get_equipment_shop_list.api
+[debug][6.39.43] debug_trace.js:368:16 - trace api quest_get_event_list player 100000000: encrypted status 0, 624 reads, 0 writes, 0 notes, 930 ms -> logs\debug\20261220-063942.650-244-quest_get_event_list-100000000.json
+[debug][6.39.43] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 50 ms -> logs\debug\20261220-063943.864-245-shop_get_equipment_shop_list-100000000.json
+[debug][6.39.48] routes.js:959:20 - Req 192.168.1.30: /api/quest/field.api
+[debug][6.39.49] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_quest_condition.api
+[debug][6.39.49] debug_trace.js:368:16 - trace api quest_field player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 530 ms -> logs\debug\20261220-063948.651-246-quest_field-100000000.json
+[debug][6.39.50] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 462 ms -> logs\debug\20261220-063949.453-247-quest_get_quest_condition-100000000.json
+[debug][6.39.54] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_event_list.api
+[debug][6.39.55] routes.js:959:20 - Req 192.168.1.30: /api/shop/get_equipment_shop_list.api
+[debug][6.39.55] debug_trace.js:368:16 - trace api quest_get_event_list player 100000000: encrypted status 0, 624 reads, 0 writes, 0 notes, 834 ms -> logs\debug\20261220-063954.679-248-quest_get_event_list-100000000.json
+[debug][6.39.55] debug_trace.js:368:16 - trace api shop_get_equipment_shop_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 50 ms -> logs\debug\20261220-063955.818-249-shop_get_equipment_shop_list-100000000.json
+[debug][6.39.57] routes.js:959:20 - Req 192.168.1.30: /api/quest/field.api
+[debug][6.39.58] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_quest_condition.api
+[debug][6.39.58] debug_trace.js:368:16 - trace api quest_field player 100000000: encrypted status 0, 5 reads, 1 write, 0 notes, 687 ms -> logs\debug\20261220-063957.620-250-quest_field-100000000.json
+[debug][6.39.59] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 451 ms -> logs\debug\20261220-063958.609-251-quest_get_quest_condition-100000000.json
+[debug][6.39.59] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_event_medal_0079.g1t.dz
+[debug][6.39.59] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_event_medal_0080.g1t.dz
+[debug][6.40.41] routes.js:959:20 - Req 192.168.1.30: /api/useritem/set_equipment.api
+[debug][6.40.41] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000000: encrypted status 0, 3 reads, 1 write, 0 notes, 356 ms -> logs\debug\20261220-064041.167-252-useritem_set_equipment-100000000.json
+[debug][6.41.09] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][6.41.10] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 1 write, 0 notes, 316 ms -> logs\debug\20261220-064109.926-253-user_set_party_info-100000000.json
+[debug][6.41.13] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][6.41.14] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 1 write, 0 notes, 344 ms -> logs\debug\20261220-064113.856-254-user_set_party_info-100000000.json
+[debug][6.41.17] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/inquiry
+[debug][6.41.17] debug_trace.js:368:16 - trace multi loadbalancing_inquiry: unencrypted status 200, 0 reads, 0 writes, 0 notes, 27 ms -> logs\debug\20261220-064117.828-255-loadbalancing_inquiry.json
+[debug][6.41.17] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_photon_authkey.api
+[debug][6.41.17] debug_trace.js:368:16 - trace api quest_get_photon_authkey player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 39 ms -> logs\debug\20261220-064117.908-256-quest_get_photon_authkey-100000000.json
+[debug][6.41.17] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_saying.api
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 19 connect connect
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 19 recv INIT
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 19 send INIT_RESPONSE
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 19 send EVENT APP_STATS
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 19 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 19 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 19 recv OPERATION AUTHENTICATE
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 19 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][6.41.18] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/enter
+[debug][6.41.18] debug_trace.js:368:16 - trace multi loadbalancing_enter: unencrypted status 200, 0 reads, 0 writes, 0 notes, 23 ms -> logs\debug\20261220-064118.163-258-loadbalancing_enter.json
+[debug][6.41.18] debug_trace.js:368:16 - trace api useritem_get_saying player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 359 ms -> logs\debug\20261220-064117.954-257-useritem_get_saying-100000000.json
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 19 recv OPERATION CREATE_ROOM
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 19 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 19 disconnect disconnect
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 20 connect connect
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 20 recv INIT
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 20 send INIT_RESPONSE
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 20 send EVENT APP_STATS
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 20 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 20 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 20 recv OPERATION AUTHENTICATE
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 20 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 20 recv OPERATION CREATE_ROOM
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 20 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 20 send EVENT JOIN
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 20 recv OPERATION SET_PROPERTIES
+[debug][6.41.18] debug_trace.js:597:20 - photon peer 20 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][6.41.18] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/status
+[debug][6.41.18] debug_trace.js:368:16 - trace multi loadbalancing_status: unencrypted status 200, 0 reads, 0 writes, 0 notes, 22 ms -> logs\debug\20261220-064118.878-259-loadbalancing_status.json
+[debug][6.41.19] routes.js:959:20 - Req 192.168.1.30: /api/friend/friends.api
+[debug][6.41.19] debug_trace.js:368:16 - trace api friend_friends player 100000000: encrypted status 0, 5 reads, 0 writes, 0 notes, 70 ms -> logs\debug\20261220-064119.149-260-friend_friends-100000000.json
+[debug][6.41.31] debug_trace.js:597:20 - photon peer 20 recv OPERATION SET_PROPERTIES
+[debug][6.41.31] debug_trace.js:597:20 - photon peer 20 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][6.42.10] debug_trace.js:597:20 - photon peer 20 recv OPERATION SET_PROPERTIES
+[debug][6.42.10] debug_trace.js:597:20 - photon peer 20 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][6.42.10] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][6.42.10] routes.js:959:20 - Req 192.168.1.30: /api/coop/create_coop_key.api
+[debug][6.42.11] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 337 ms -> logs\debug\20261220-064210.386-261-user_set_party_info-100000000.json
+[info] coop/create_coop_key: uid 1000000 locked a party for quest 67309 (uck 5).
+[debug][6.42.11] debug_trace.js:368:16 - trace api coop_create_coop_key player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 49 ms -> logs\debug\20261220-064211.016-262-coop_create_coop_key-100000000.json
+[debug][6.42.11] routes.js:959:20 - Req 192.168.1.30: /matching/api/v100/battlestart
+[debug][6.42.11] debug_trace.js:368:16 - trace multi matching_battlestart: unencrypted status 200, 0 reads, 0 writes, 0 notes, 25 ms -> logs\debug\20261220-064211.120-263-matching_battlestart.json
+[debug][6.42.11] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_party.api
+[debug][6.42.11] debug_trace.js:368:16 - trace api coop_get_party player 100000000: encrypted status 0, 13 reads, 0 writes, 0 notes, 163 ms -> logs\debug\20261220-064211.230-264-coop_get_party-100000000.json
+[debug][6.42.12] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_start.api
+[debug][6.42.12] debug_trace.js:597:20 - photon peer 20 recv OPERATION LEAVE
+[debug][6.42.12] debug_trace.js:597:20 - photon peer 20 send OPERATION_RESPONSE LEAVE return 0
+[debug][6.42.12] debug_trace.js:597:20 - photon peer 20 disconnect disconnect
+[debug][6.42.13] debug_trace.js:368:16 - trace api quest_quest_start player 100000000: encrypted status 0, 9 reads, 2 writes, 1 note, 566 ms -> logs\debug\20261220-064212.273-265-quest_quest_start-100000000.json
+[debug][6.42.13] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_chara_btl_ctb_02010082.g1t.dz
+[debug][6.42.13] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/stl_chara_btl_status_02010082.g1t.dz
+[debug][6.42.14] debug_trace.js:597:20 - photon peer 21 connect connect
+[debug][6.42.16] debug_trace.js:597:20 - photon peer 21 recv INIT
+[debug][6.42.16] debug_trace.js:597:20 - photon peer 21 send INIT_RESPONSE
+[debug][6.42.16] debug_trace.js:597:20 - photon peer 21 send EVENT APP_STATS
+[debug][6.42.16] debug_trace.js:597:20 - photon peer 21 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][6.42.16] debug_trace.js:597:20 - photon peer 21 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][6.42.16] debug_trace.js:597:20 - photon peer 21 recv OPERATION AUTHENTICATE
+[debug][6.42.16] debug_trace.js:597:20 - photon peer 21 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][6.42.16] debug_trace.js:597:20 - photon peer 21 disconnect disconnect
+[debug][6.42.16] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/leave
+[debug][6.42.16] debug_trace.js:368:16 - trace multi loadbalancing_leave: unencrypted status 200, 0 reads, 0 writes, 0 notes, 26 ms -> logs\debug\20261220-064216.763-266-loadbalancing_leave.json
+[debug][6.42.54] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_end.api
+[debug][6.42.56] debug_trace.js:368:16 - trace api quest_quest_end player 100000000: encrypted status 0, 637 reads, 8 writes, 3 notes, 1378 ms -> logs\debug\20261220-064254.408-267-quest_quest_end-100000000.json
+[debug][6.43.20] routes.js:959:20 - Req 192.168.1.30: /api/quest/world.api
+[debug][6.43.20] debug_trace.js:368:16 - trace api quest_world player 100000000: encrypted status 0, 617 reads, 0 writes, 0 notes, 620 ms -> logs\debug\20261220-064320.174-268-quest_world-100000000.json
+[debug][6.43.23] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][6.43.23] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 56 ms -> logs\debug\20261220-064323.375-269-coop_get_list-100000000.json
+[debug][6.43.47] routes.js:959:20 - Req 192.168.1.30: /api/useritem/set_equipment.api
+[debug][6.43.48] debug_trace.js:368:16 - trace api useritem_set_equipment player 100000000: encrypted status 0, 3 reads, 0 writes, 0 notes, 314 ms -> logs\debug\20261220-064347.494-270-useritem_set_equipment-100000000.json
+[debug][6.43.50] routes.js:959:20 - Req 192.168.1.30: /api/friend/supporters.api
+[debug][6.43.50] debug_trace.js:368:16 - trace api friend_supporters player 100000000: encrypted status 0, 12 reads, 0 writes, 0 notes, 132 ms -> logs\debug\20261220-064350.408-271-friend_supporters-100000000.json
+[debug][6.43.57] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/BGM776.sbin
+[debug][6.43.58] routes.js:959:20 - Req 192.168.1.30: /resource/Android/Default_GL_Patch/stl_chara_burst_00000379.g1t.dz
+[debug][6.43.58] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/WT_0670.g1t.dz
+[debug][6.43.58] routes.js:959:20 - Req 192.168.1.30: /resource/Android/0000/WM_0670.g1m.dz
+[debug][6.43.58] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_start.api
+[debug][6.43.59] debug_trace.js:368:16 - trace api quest_quest_start player 100000000: encrypted status 0, 8 reads, 2 writes, 1 note, 644 ms -> logs\debug\20261220-064358.218-272-quest_quest_start-100000000.json
+[debug][6.44.25] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_end.api
+[debug][6.44.27] debug_trace.js:368:16 - trace api quest_quest_end player 100000000: encrypted status 0, 638 reads, 9 writes, 3 notes, 1073 ms -> logs\debug\20261220-064425.753-273-quest_quest_end-100000000.json
+[debug][6.44.47] routes.js:959:20 - Req 192.168.1.30: /api/quest/world.api
+[debug][6.44.48] debug_trace.js:368:16 - trace api quest_world player 100000000: encrypted status 0, 617 reads, 0 writes, 0 notes, 521 ms -> logs\debug\20261220-064447.675-274-quest_world-100000000.json
+[debug][6.44.50] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][6.44.50] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 171 ms -> logs\debug\20261220-064450.573-275-coop_get_list-100000000.json
+[debug][6.44.57] routes.js:959:20 - Req 192.168.1.30: /api/friend/supporters.api
+[debug][6.44.57] debug_trace.js:368:16 - trace api friend_supporters player 100000000: encrypted status 0, 12 reads, 0 writes, 0 notes, 137 ms -> logs\debug\20261220-064457.355-276-friend_supporters-100000000.json
+[debug][6.45.00] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_start.api
+[debug][6.45.01] debug_trace.js:368:16 - trace api quest_quest_start player 100000000: encrypted status 0, 8 reads, 2 writes, 1 note, 681 ms -> logs\debug\20261220-064500.412-277-quest_quest_start-100000000.json
+[debug][6.46.36] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_end.api
+[debug][6.46.37] debug_trace.js:368:16 - trace api quest_quest_end player 100000000: encrypted status 0, 638 reads, 9 writes, 3 notes, 1192 ms -> logs\debug\20261220-064636.011-278-quest_quest_end-100000000.json
+[debug][6.46.49] routes.js:959:20 - Req 192.168.1.30: /beta/report
+[debug][6.46.49] routes.js:959:20 - Req 192.168.1.30: /beta/report/context
+[debug][6.46.49] routes.js:959:20 - Req 192.168.1.30: /favicon.ico
+[debug][6.46.50] routes.js:959:20 - Req 192.168.1.30: /beta/report/player
+[debug][6.46.50] routes.js:959:20 - Req 192.168.1.30: /beta/report/status
+[debug][6.47.33] routes.js:959:20 - Req 192.168.1.30: /api/quest/world.api
+[debug][6.47.34] debug_trace.js:368:16 - trace api quest_world player 100000000: encrypted status 0, 617 reads, 0 writes, 0 notes, 638 ms -> logs\debug\20261220-064733.862-279-quest_world-100000000.json
+[debug][6.47.36] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_list.api
+[debug][6.47.36] debug_trace.js:368:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 49 ms -> logs\debug\20261220-064736.598-280-coop_get_list-100000000.json
+[debug][6.47.36] routes.js:959:20 - Req 192.168.1.30: /api/quest/field.api
+[debug][6.47.37] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_quest_condition.api
+[debug][6.47.37] debug_trace.js:368:16 - trace api quest_field player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 626 ms -> logs\debug\20261220-064736.964-281-quest_field-100000000.json
+[debug][6.47.38] debug_trace.js:368:16 - trace api quest_get_quest_condition player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 523 ms -> logs\debug\20261220-064737.855-282-quest_get_quest_condition-100000000.json
+[debug][6.47.47] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/inquiry
+[debug][6.47.47] debug_trace.js:368:16 - trace multi loadbalancing_inquiry: unencrypted status 200, 0 reads, 0 writes, 0 notes, 25 ms -> logs\debug\20261220-064747.650-283-loadbalancing_inquiry.json
+[debug][6.47.47] routes.js:959:20 - Req 192.168.1.30: /api/quest/get_photon_authkey.api
+[debug][6.47.47] routes.js:959:20 - Req 192.168.1.30: /api/useritem/get_saying.api
+[debug][6.47.47] debug_trace.js:368:16 - trace api quest_get_photon_authkey player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 72 ms -> logs\debug\20261220-064747.738-284-quest_get_photon_authkey-100000000.json
+[debug][6.47.47] debug_trace.js:597:20 - photon peer 22 connect connect
+[debug][6.47.47] debug_trace.js:597:20 - photon peer 22 recv INIT
+[debug][6.47.47] debug_trace.js:597:20 - photon peer 22 send INIT_RESPONSE
+[debug][6.47.47] debug_trace.js:597:20 - photon peer 22 send EVENT APP_STATS
+[debug][6.47.47] debug_trace.js:597:20 - photon peer 22 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][6.47.47] debug_trace.js:597:20 - photon peer 22 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][6.47.47] debug_trace.js:597:20 - photon peer 22 recv OPERATION AUTHENTICATE
+[debug][6.47.47] debug_trace.js:597:20 - photon peer 22 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][6.47.48] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/enter
+[debug][6.47.48] debug_trace.js:368:16 - trace multi loadbalancing_enter: unencrypted status 200, 0 reads, 0 writes, 0 notes, 27 ms -> logs\debug\20261220-064748.043-286-loadbalancing_enter.json
+[debug][6.47.48] debug_trace.js:368:16 - trace api useritem_get_saying player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 382 ms -> logs\debug\20261220-064747.817-285-useritem_get_saying-100000000.json
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 22 recv OPERATION CREATE_ROOM
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 22 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 22 disconnect disconnect
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 23 connect connect
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 23 recv INIT
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 23 send INIT_RESPONSE
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 23 send EVENT APP_STATS
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 23 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 23 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 23 recv OPERATION AUTHENTICATE
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 23 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 23 recv OPERATION CREATE_ROOM
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 23 send OPERATION_RESPONSE CREATE_ROOM return 0
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 23 send EVENT JOIN
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 23 recv OPERATION SET_PROPERTIES
+[debug][6.47.48] debug_trace.js:597:20 - photon peer 23 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][6.47.48] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/status
+[debug][6.47.48] debug_trace.js:368:16 - trace multi loadbalancing_status: unencrypted status 200, 0 reads, 0 writes, 0 notes, 22 ms -> logs\debug\20261220-064748.703-287-loadbalancing_status.json
+[debug][6.47.48] routes.js:959:20 - Req 192.168.1.30: /api/friend/friends.api
+[debug][6.47.49] debug_trace.js:368:16 - trace api friend_friends player 100000000: encrypted status 0, 5 reads, 0 writes, 0 notes, 77 ms -> logs\debug\20261220-064748.957-288-friend_friends-100000000.json
+[debug][6.47.50] debug_trace.js:597:20 - photon peer 23 recv OPERATION SET_PROPERTIES
+[debug][6.47.50] debug_trace.js:597:20 - photon peer 23 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][6.47.53] debug_trace.js:597:20 - photon peer 23 recv OPERATION SET_PROPERTIES
+[debug][6.47.53] debug_trace.js:597:20 - photon peer 23 send OPERATION_RESPONSE SET_PROPERTIES return 0
+[debug][6.47.53] routes.js:959:20 - Req 192.168.1.30: /api/user/set_party_info.api
+[debug][6.47.53] routes.js:959:20 - Req 192.168.1.30: /api/coop/create_coop_key.api
+[debug][6.47.53] debug_trace.js:368:16 - trace api user_set_party_info player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 322 ms -> logs\debug\20261220-064753.192-289-user_set_party_info-100000000.json
+[info] coop/create_coop_key: uid 1000000 locked a party for quest 67313 (uck 6).
+[debug][6.47.53] debug_trace.js:368:16 - trace api coop_create_coop_key player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 57 ms -> logs\debug\20261220-064753.850-290-coop_create_coop_key-100000000.json
+[debug][6.47.53] routes.js:959:20 - Req 192.168.1.30: /matching/api/v100/battlestart
+[debug][6.47.53] debug_trace.js:368:16 - trace multi matching_battlestart: unencrypted status 200, 0 reads, 0 writes, 0 notes, 26 ms -> logs\debug\20261220-064753.961-291-matching_battlestart.json
+[debug][6.47.54] routes.js:959:20 - Req 192.168.1.30: /api/coop/get_party.api
+[debug][6.47.54] debug_trace.js:368:16 - trace api coop_get_party player 100000000: encrypted status 0, 13 reads, 0 writes, 0 notes, 184 ms -> logs\debug\20261220-064754.078-292-coop_get_party-100000000.json
+[debug][6.47.55] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_start.api
+[debug][6.47.55] debug_trace.js:597:20 - photon peer 23 recv OPERATION LEAVE
+[debug][6.47.55] debug_trace.js:597:20 - photon peer 23 send OPERATION_RESPONSE LEAVE return 0
+[debug][6.47.55] debug_trace.js:597:20 - photon peer 23 disconnect disconnect
+[debug][6.47.55] debug_trace.js:368:16 - trace api quest_quest_start player 100000000: encrypted status 0, 9 reads, 2 writes, 1 note, 540 ms -> logs\debug\20261220-064755.179-293-quest_quest_start-100000000.json
+[debug][6.47.57] debug_trace.js:597:20 - photon peer 24 connect connect
+[debug][6.47.58] debug_trace.js:597:20 - photon peer 24 recv INIT
+[debug][6.47.58] debug_trace.js:597:20 - photon peer 24 send INIT_RESPONSE
+[debug][6.47.58] debug_trace.js:597:20 - photon peer 24 send EVENT APP_STATS
+[debug][6.47.58] debug_trace.js:597:20 - photon peer 24 recv INTERNAL_OPERATION INIT_ENCRYPTION
+[debug][6.47.58] debug_trace.js:597:20 - photon peer 24 send INTERNAL_OPERATION_RESPONSE INIT_ENCRYPTION return 0
+[debug][6.47.59] debug_trace.js:597:20 - photon peer 24 recv OPERATION AUTHENTICATE
+[debug][6.47.59] debug_trace.js:597:20 - photon peer 24 send OPERATION_RESPONSE AUTHENTICATE return 0
+[debug][6.47.59] debug_trace.js:597:20 - photon peer 24 disconnect disconnect
+[debug][6.47.59] routes.js:959:20 - Req 192.168.1.30: /loadbalancing/api/v100/leave
+[debug][6.47.59] debug_trace.js:368:16 - trace multi loadbalancing_leave: unencrypted status 200, 0 reads, 0 writes, 0 notes, 23 ms -> logs\debug\20261220-064759.286-294-loadbalancing_leave.json
+[debug][6.49.08] routes.js:959:20 - Req 192.168.1.30: /api/quest/quest_end.api
+[debug][6.49.09] debug_trace.js:368:16 - trace api quest_quest_end player 100000000: encrypted status 0, 637 reads, 8 writes, 4 notes, 1108 ms -> logs\debug\20261220-064908.137-295-quest_quest_end-100000000.json
+[debug][6.49.13] routes.js:959:20 - Req 192.168.1.30: /beta/report/send
