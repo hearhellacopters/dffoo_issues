@@ -1,0 +1,1207 @@
+{
+  "v": 1,
+  "sent_at": 1797799682804,
+  "title": "Brothers Spiritus Missions 11+ Bugged",
+  "description": "Supposed to give 3 tickets, still getting spiritus keys and affinity spirit.",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "wrong_reward",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 1839,
+    "name": "World of Illusions Spiritus: The Brothers"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1797799587846,
+    "kind": "api",
+    "endpoint": "mission_get_mission_reward",
+    "player_id": "100000006",
+    "status": 0,
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "mission_id": 1100013,
+      "day_id": 0
+    },
+    "ms": 244
+  },
+  "player": {
+    "player_id": "100000006",
+    "nickname": "Meow",
+    "rank": 539,
+    "party": [
+      {
+        "id": 181,
+        "name": "Astos"
+      },
+      {
+        "id": 167,
+        "name": "Enna Kros"
+      },
+      {
+        "id": 185,
+        "name": "Selh'teus"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 4"
+  },
+  "browser": {
+    "name": "Chrome",
+    "version": "159.0.0.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "3s8AQB5V",
+    "tester": "xhardlynormal",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+      "cores": 8,
+      "memory_gb": 8,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.8"
+    },
+    "server_version": "0.0.8",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.11"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 49,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 4",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 2",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [3.43.37] Account with player_id 100000002 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.43.37] Read of user_data on player_id #100000002 which has no account.",
+      "[warn] [3.43.37] Account with player_id 100000003 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.43.37] Read of user_data on player_id #100000003 which has no account.",
+      "[warn] [3.43.37] Account with player_id 100000007 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.43.37] Read of user_data on player_id #100000007 which has no account.",
+      "[warn] [3.47.01] Account with player_id 100000002 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.47.01] Read of user_data on player_id #100000002 which has no account.",
+      "[warn] [3.47.01] Account with player_id 100000003 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.47.01] Read of user_data on player_id #100000003 which has no account.",
+      "[warn] [3.47.01] Account with player_id 100000007 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.47.01] Read of user_data on player_id #100000007 which has no account."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797798905014,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000006",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41,
+      "routine": true
+    },
+    {
+      "t": 1797798905146,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 167
+    },
+    {
+      "t": 1797798905347,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1797798905447,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1797798910521,
+      "kind": "api",
+      "endpoint": "login_login_bonus_check",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 184
+    },
+    {
+      "t": 1797798910708,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 158
+    },
+    {
+      "t": 1797798913681,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 168
+    },
+    {
+      "t": 1797798916774,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 284
+    },
+    {
+      "t": 1797798922074,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 3789
+    },
+    {
+      "t": 1797798923089,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2821
+    },
+    {
+      "t": 1797798931591,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1839,
+        "difficulty_mode": 1
+      },
+      "ms": 292,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797798931914,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1839,
+        "difficulty_mode": 1
+      },
+      "ms": 252,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797798934241,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 324
+    },
+    {
+      "t": 1797798941060,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1797798960861,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 4,
+        "current_six_party_num": 0
+      },
+      "ms": 321
+    },
+    {
+      "t": 1797798969637,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70771,
+        "difficulty_mode": 1,
+        "party_num": 4
+      },
+      "ms": 1393,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797798996991,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70771,
+        "difficulty_mode": 1,
+        "party_num": 4
+      },
+      "ms": 502,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799035019,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 4,
+        "current_six_party_num": 0
+      },
+      "ms": 264
+    },
+    {
+      "t": 1797799039082,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 478
+    },
+    {
+      "t": 1797799039091,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1080
+    },
+    {
+      "t": 1797799043170,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 284
+    },
+    {
+      "t": 1797799050477,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1797799050630,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000006",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45,
+      "routine": true
+    },
+    {
+      "t": 1797799050764,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 202
+    },
+    {
+      "t": 1797799050989,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1797799051096,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1797799065342,
+      "kind": "api",
+      "endpoint": "login_login_bonus_check",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 142
+    },
+    {
+      "t": 1797799065517,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 180
+    },
+    {
+      "t": 1797799067530,
+      "kind": "api",
+      "endpoint": "presentbox_receive",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 216
+    },
+    {
+      "t": 1797799068608,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 199
+    },
+    {
+      "t": 1797799083909,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 311
+    },
+    {
+      "t": 1797799084147,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 126
+    },
+    {
+      "t": 1797799086434,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 334
+    },
+    {
+      "t": 1797799090574,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 285
+    },
+    {
+      "t": 1797799091815,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "mission_id": 1100012,
+        "day_id": 0
+      },
+      "ms": 259
+    },
+    {
+      "t": 1797799110059,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1797799111718,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 311
+    },
+    {
+      "t": 1797799113872,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 315
+    },
+    {
+      "t": 1797799127739,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 188
+    },
+    {
+      "t": 1797799132003,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70771,
+        "party_num": 4,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 344,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799196504,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 740
+    },
+    {
+      "t": 1797799206991,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 187
+    },
+    {
+      "t": 1797799216852,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70771,
+        "party_num": 4,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 418,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799302406,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 618
+    },
+    {
+      "t": 1797799312916,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 237
+    },
+    {
+      "t": 1797799321586,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70771,
+        "party_num": 4,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 264,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799406456,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 563
+    },
+    {
+      "t": 1797799417325,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 251
+    },
+    {
+      "t": 1797799430006,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70771,
+        "party_num": 4,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 266,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799494876,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 614
+    },
+    {
+      "t": 1797799505345,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 265
+    },
+    {
+      "t": 1797799520357,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 351
+    },
+    {
+      "t": 1797799520549,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 226
+    },
+    {
+      "t": 1797799520878,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1839,
+        "difficulty_mode": 1
+      },
+      "ms": 310,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799521175,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1839,
+        "difficulty_mode": 1
+      },
+      "ms": 259,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799523370,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 345
+    },
+    {
+      "t": 1797799525262,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 311
+    },
+    {
+      "t": 1797799532538,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "mission_id": 1100009,
+        "day_id": 0
+      },
+      "ms": 298
+    },
+    {
+      "t": 1797799544198,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70827,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 215,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799545480,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 493
+    },
+    {
+      "t": 1797799548718,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70828,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 223,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799549441,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 494
+    },
+    {
+      "t": 1797799552811,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70829,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 220,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799553543,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 477
+    },
+    {
+      "t": 1797799557097,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70839,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 233,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799557778,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 471
+    },
+    {
+      "t": 1797799561046,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70838,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 241,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799561988,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 500
+    },
+    {
+      "t": 1797799565478,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70835,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 233,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799566179,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 479
+    },
+    {
+      "t": 1797799569827,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70836,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 247,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799570548,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 442
+    },
+    {
+      "t": 1797799573867,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70837,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 225,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799574585,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 491
+    },
+    {
+      "t": 1797799577913,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70841,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 271,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799578681,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 748
+    },
+    {
+      "t": 1797799582191,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 70840,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 258,
+      "field": {
+        "id": 1839,
+        "name": "World of Illusions Spiritus: The Brothers"
+      }
+    },
+    {
+      "t": 1797799583146,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 466
+    },
+    {
+      "t": 1797799586612,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 345
+    },
+    {
+      "t": 1797799587846,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000006",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "mission_id": 1100013,
+        "day_id": 0
+      },
+      "ms": 244
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.20-2.59.08PM-debug.log",
+    "bytes": 41265,
+    "cut": false
+  },
+  "reported_by": "xhardlynormal",
+  "install_id": "3s8AQB5V",
+  "report_id": "20261220-204803-ac45ea"
+}
