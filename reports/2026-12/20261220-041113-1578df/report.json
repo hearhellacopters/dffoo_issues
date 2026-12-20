@@ -1,0 +1,1196 @@
+{
+  "v": 1,
+  "sent_at": 1797739870678,
+  "title": "Hallowed Depths co-op",
+  "description": "Both battles have the boss in wrong formation.",
+  "expected": "",
+  "steps": "",
+  "area": "other",
+  "problem": "other",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 2102,
+    "name": "Hallowed Depths [Co-op]"
+  },
+  "quest_id": 53971,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 429,
+    "party": [
+      {
+        "id": 39,
+        "name": "Sephiroth"
+      },
+      {
+        "id": 59,
+        "name": "Aerith Gainsborough"
+      },
+      {
+        "id": 148,
+        "name": "Ardyn Izunia"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 5"
+  },
+  "browser": {
+    "name": "Firefox",
+    "version": "162.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.8"
+    },
+    "server_version": "0.0.8",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.11"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": true,
+    "log_level": "debug",
+    "uptime_minutes": 489,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 5",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 4",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1797736831898,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 808
+    },
+    {
+      "t": 1797736841689,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 830
+    },
+    {
+      "t": 1797736849822,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1797736851596,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 110
+      },
+      "ms": 943
+    },
+    {
+      "t": 1797736863757,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 110,
+        "ins_weapon_id": 100011968,
+        "ins_guard_id": 100012073,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 838
+    },
+    {
+      "t": 1797736877818,
+      "kind": "api",
+      "endpoint": "useritem_set_ex_skill",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 110,
+        "ex_skill_id": 389
+      },
+      "ms": 1007
+    },
+    {
+      "t": 1797736913857,
+      "kind": "api",
+      "endpoint": "useritem_set_ex_skill",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 110,
+        "ex_skill_id": 70
+      },
+      "ms": 594
+    },
+    {
+      "t": 1797736922456,
+      "kind": "api",
+      "endpoint": "useritem_set_ex_skill",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 110,
+        "ex_skill_id": 290
+      },
+      "ms": 591
+    },
+    {
+      "t": 1797736930854,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53967,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0,
+        "difficulty_level": 200
+      },
+      "ms": 857,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797737175205,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2045
+    },
+    {
+      "t": 1797737185740,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 758
+    },
+    {
+      "t": 1797737259613,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 699
+    },
+    {
+      "t": 1797737262789,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 63
+    },
+    {
+      "t": 1797737263166,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1000,
+        "difficulty_mode": 1
+      },
+      "ms": 860,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797737263793,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1000,
+        "difficulty_mode": 1
+      },
+      "ms": 1080,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797737397771,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 678
+    },
+    {
+      "t": 1797737465963,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 607
+    },
+    {
+      "t": 1797737474699,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 650
+    },
+    {
+      "t": 1797737483276,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53966,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0,
+        "difficulty_level": 200
+      },
+      "ms": 891,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797737874117,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2692
+    },
+    {
+      "t": 1797737884684,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 695
+    },
+    {
+      "t": 1797737917838,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 901
+    },
+    {
+      "t": 1797737921585,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 69
+    },
+    {
+      "t": 1797737921917,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1000,
+        "difficulty_mode": 1
+      },
+      "ms": 1043,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797737922737,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1000,
+        "difficulty_mode": 1
+      },
+      "ms": 1046,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797737986083,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1134
+    },
+    {
+      "t": 1797737986114,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2450
+    },
+    {
+      "t": 1797738102077,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 632
+    },
+    {
+      "t": 1797738147455,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 641
+    },
+    {
+      "t": 1797738179278,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 630
+    },
+    {
+      "t": 1797738186590,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53965,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0,
+        "difficulty_level": 200
+      },
+      "ms": 850,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797738644556,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2885
+    },
+    {
+      "t": 1797738655114,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 946
+    },
+    {
+      "t": 1797738672056,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 907
+    },
+    {
+      "t": 1797738675982,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 87
+    },
+    {
+      "t": 1797738676358,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1000,
+        "difficulty_mode": 1
+      },
+      "ms": 909,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797738677079,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1000,
+        "difficulty_mode": 1
+      },
+      "ms": 969,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797738737229,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 966
+    },
+    {
+      "t": 1797738850784,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 777
+    },
+    {
+      "t": 1797738854669,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53964,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0,
+        "difficulty_level": 180
+      },
+      "ms": 1019,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797738937578,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1883
+    },
+    {
+      "t": 1797738948179,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 652
+    },
+    {
+      "t": 1797738964919,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 553
+    },
+    {
+      "t": 1797738968043,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1797738968407,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1000,
+        "difficulty_mode": 1
+      },
+      "ms": 882,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797738969062,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1000,
+        "difficulty_mode": 1
+      },
+      "ms": 977,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797739052424,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 610
+    },
+    {
+      "t": 1797739070897,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 679
+    },
+    {
+      "t": 1797739090221,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53963,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0,
+        "difficulty_level": 150
+      },
+      "ms": 817,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797739129737,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1505
+    },
+    {
+      "t": 1797739140269,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 554
+    },
+    {
+      "t": 1797739155898,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 549
+    },
+    {
+      "t": 1797739158639,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1797739158989,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1000,
+        "difficulty_mode": 1
+      },
+      "ms": 799,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797739159556,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1000,
+        "difficulty_mode": 1
+      },
+      "ms": 964,
+      "field": {
+        "id": 1000,
+        "name": "Crevasse Hallowed Depths"
+      }
+    },
+    {
+      "t": 1797739595913,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1523
+    },
+    {
+      "t": 1797739597453,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1797739601887,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2102,
+        "difficulty_mode": 1
+      },
+      "ms": 810,
+      "field": {
+        "id": 2102,
+        "name": "Hallowed Depths [Co-op]"
+      }
+    },
+    {
+      "t": 1797739602522,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2102,
+        "difficulty_mode": 1
+      },
+      "ms": 948,
+      "field": {
+        "id": 2102,
+        "name": "Hallowed Depths [Co-op]"
+      }
+    },
+    {
+      "t": 1797739627774,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 635
+    },
+    {
+      "t": 1797739632814,
+      "kind": "api",
+      "endpoint": "quest_get_photon_authkey",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1797739632863,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 796
+    },
+    {
+      "t": 1797739634311,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 152
+    },
+    {
+      "t": 1797739648483,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 748
+    },
+    {
+      "t": 1797739649014,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53970
+      },
+      "ms": 274,
+      "field": {
+        "id": 2102,
+        "name": "Hallowed Depths [Co-op]"
+      }
+    },
+    {
+      "t": 1797739649470,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 218
+    },
+    {
+      "t": 1797739650678,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53970,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 773,
+      "field": {
+        "id": 2102,
+        "name": "Hallowed Depths [Co-op]"
+      }
+    },
+    {
+      "t": 1797739717196,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1526
+    },
+    {
+      "t": 1797739727708,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 580
+    },
+    {
+      "t": 1797739743907,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 656
+    },
+    {
+      "t": 1797739747263,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 58
+    },
+    {
+      "t": 1797739761400,
+      "kind": "api",
+      "endpoint": "quest_get_photon_authkey",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1797739761451,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 613
+    },
+    {
+      "t": 1797739762633,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 69
+    },
+    {
+      "t": 1797739768465,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 555
+    },
+    {
+      "t": 1797739768848,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53971
+      },
+      "ms": 219,
+      "field": {
+        "id": 2102,
+        "name": "Hallowed Depths [Co-op]"
+      }
+    },
+    {
+      "t": 1797739769229,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 203
+    },
+    {
+      "t": 1797739770272,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53971,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 787,
+      "field": {
+        "id": 2102,
+        "name": "Hallowed Depths [Co-op]"
+      }
+    },
+    {
+      "t": 1797739848216,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1392
+    },
+    {
+      "t": 1797739858733,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 564
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.20-5.30.09AM-debug.log",
+    "bytes": 628903,
+    "cut": false
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20261220-041113-1578df"
+}
