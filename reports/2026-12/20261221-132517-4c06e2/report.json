@@ -1,0 +1,1276 @@
+{
+  "v": 1,
+  "sent_at": 1797859517506,
+  "title": "Missing Quest Music",
+  "description": "When the quest (Dimension's End: Entropy, Tier 20) starts, there is no music. But you are able to trigger your own by activating Burst, or using Burst Ability instead.",
+  "expected": "The Dimension's End: Entropy ( a.k.a Blackened Will - Last Phase ) music to begin playing in this quest just like any other.",
+  "steps": "Entering the quest.",
+  "area": "events",
+  "problem": "missing",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 620,
+    "name": "Dimensions' End: Entropy"
+  },
+  "quest_id": 37006,
+  "characters": [
+    {
+      "id": 15,
+      "name": "Zidane Tribal"
+    }
+  ],
+  "moment": {
+    "t": 1797859381664,
+    "kind": "api",
+    "endpoint": "quest_quest_start",
+    "player_id": "100000000",
+    "status": 0,
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "quest_id": 37006,
+      "party_num": 0,
+      "support_user_id": 0,
+      "difficulty_mode": 1,
+      "use_skip_ticket_id": 0,
+      "instance_id": 0
+    },
+    "ms": 94,
+    "field": {
+      "id": 620,
+      "name": "Dimensions' End: Entropy"
+    }
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Aequilbria",
+    "rank": 1612,
+    "party": [
+      {
+        "id": 15,
+        "name": "Zidane Tribal"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 5"
+  },
+  "browser": {
+    "name": "Brave",
+    "version": "159.0.0.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "4PyBcL2j",
+    "tester": "aequilbria",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "AMD Ryzen 3 5400U with Radeon Graphics",
+      "cores": 8,
+      "memory_gb": 7,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.0.8"
+    },
+    "server_version": "0.0.8",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.11"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "error",
+    "uptime_minutes": 3368,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 5",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1797858755849,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18,
+      "routine": true
+    },
+    {
+      "t": 1797858760409,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 71
+    },
+    {
+      "t": 1797858765427,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18,
+      "routine": true
+    },
+    {
+      "t": 1797858766962,
+      "kind": "api",
+      "endpoint": "useritem_set_lock",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "item_type": 2,
+        "ins_id": 100024863
+      },
+      "ms": 27
+    },
+    {
+      "t": 1797858769932,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1797858770036,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 68
+    },
+    {
+      "t": 1797858775362,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 37
+    },
+    {
+      "t": 1797858787138,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1678,
+        "eqsi_id": 1700176,
+        "count": 1
+      },
+      "ms": 63
+    },
+    {
+      "t": 1797858804319,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1797858804384,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 68
+    },
+    {
+      "t": 1797858809583,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 63
+    },
+    {
+      "t": 1797858816747,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 68,
+        "ins_weapon_id": 100024822,
+        "ins_guard_id": 100024863,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2806,
+        "decoration_skin_id": -1
+      },
+      "ms": 37
+    },
+    {
+      "t": 1797858823181,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "ins_weapon_id": 100024821,
+        "ins_guard_id": 100024864,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2156,
+        "decoration_skin_id": -1
+      },
+      "ms": 34
+    },
+    {
+      "t": 1797858826152,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "ins_weapon_id": 100024821,
+        "ins_guard_id": 100024864,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2156,
+        "decoration_skin_id": -1
+      },
+      "ms": 30
+    },
+    {
+      "t": 1797858830043,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 68,
+        "ins_weapon_id": 100024822,
+        "ins_guard_id": 100024863,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2806,
+        "decoration_skin_id": -1
+      },
+      "ms": 38
+    },
+    {
+      "t": 1797858840795,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 68,
+        "ins_weapon_id": 100024822,
+        "ins_guard_id": 100024863,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2806,
+        "decoration_skin_id": -1
+      },
+      "ms": 37
+    },
+    {
+      "t": 1797858854742,
+      "kind": "api",
+      "endpoint": "useritem_set_ex_skill",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 68,
+        "ex_skill_id": 33
+      },
+      "ms": 32
+    },
+    {
+      "t": 1797858859094,
+      "kind": "api",
+      "endpoint": "useritem_set_ex_skill",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 68,
+        "ex_skill_id": 132
+      },
+      "ms": 34
+    },
+    {
+      "t": 1797858867214,
+      "kind": "api",
+      "endpoint": "useritem_set_ex_skill",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "ex_skill_id": 132
+      },
+      "ms": 35
+    },
+    {
+      "t": 1797858873505,
+      "kind": "api",
+      "endpoint": "useritem_set_ex_skill",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "ex_skill_id": 55
+      },
+      "ms": 32
+    },
+    {
+      "t": 1797858877993,
+      "kind": "api",
+      "endpoint": "useritem_set_ex_skill",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "ex_skill_id": 101
+      },
+      "ms": 34
+    },
+    {
+      "t": 1797858884219,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 213
+    },
+    {
+      "t": 1797858888019,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 61
+    },
+    {
+      "t": 1797858888885,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 286
+    },
+    {
+      "t": 1797858889391,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1797858892408,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 231
+    },
+    {
+      "t": 1797858892906,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1797858896153,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1797,
+        "difficulty_mode": 1
+      },
+      "ms": 110,
+      "field": {
+        "id": 1797,
+        "name": "Token Challenge Final Chapter - Part 1 - Reincarnation"
+      }
+    },
+    {
+      "t": 1797858896362,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1797,
+        "difficulty_mode": 1
+      },
+      "ms": 64,
+      "field": {
+        "id": 1797,
+        "name": "Token Challenge Final Chapter - Part 1 - Reincarnation"
+      }
+    },
+    {
+      "t": 1797858903266,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82902,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 224,
+      "field": {
+        "id": 1797,
+        "name": "Token Challenge Final Chapter - Part 1 - Reincarnation"
+      }
+    },
+    {
+      "t": 1797858904283,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 59
+    },
+    {
+      "t": 1797858910744,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82902,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 207,
+      "field": {
+        "id": 1797,
+        "name": "Token Challenge Final Chapter - Part 1 - Reincarnation"
+      }
+    },
+    {
+      "t": 1797858918027,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82902,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 182,
+      "field": {
+        "id": 1797,
+        "name": "Token Challenge Final Chapter - Part 1 - Reincarnation"
+      }
+    },
+    {
+      "t": 1797858924362,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82902,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 169,
+      "field": {
+        "id": 1797,
+        "name": "Token Challenge Final Chapter - Part 1 - Reincarnation"
+      }
+    },
+    {
+      "t": 1797858931011,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82902,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 185,
+      "field": {
+        "id": 1797,
+        "name": "Token Challenge Final Chapter - Part 1 - Reincarnation"
+      }
+    },
+    {
+      "t": 1797858937664,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82902,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 210,
+      "field": {
+        "id": 1797,
+        "name": "Token Challenge Final Chapter - Part 1 - Reincarnation"
+      }
+    },
+    {
+      "t": 1797858945347,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82902,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 199,
+      "field": {
+        "id": 1797,
+        "name": "Token Challenge Final Chapter - Part 1 - Reincarnation"
+      }
+    },
+    {
+      "t": 1797858951799,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82902,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 176,
+      "field": {
+        "id": 1797,
+        "name": "Token Challenge Final Chapter - Part 1 - Reincarnation"
+      }
+    },
+    {
+      "t": 1797858962345,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82902,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 175,
+      "field": {
+        "id": 1797,
+        "name": "Token Challenge Final Chapter - Part 1 - Reincarnation"
+      }
+    },
+    {
+      "t": 1797858969206,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82902,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 182,
+      "field": {
+        "id": 1797,
+        "name": "Token Challenge Final Chapter - Part 1 - Reincarnation"
+      }
+    },
+    {
+      "t": 1797858974329,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 43
+    },
+    {
+      "t": 1797858975368,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1797858975459,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 90
+    },
+    {
+      "t": 1797858982418,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221088,
+        "count": 99
+      },
+      "ms": 76
+    },
+    {
+      "t": 1797858985181,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221088,
+        "count": 99
+      },
+      "ms": 60
+    },
+    {
+      "t": 1797858988458,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221088,
+        "count": 41
+      },
+      "ms": 72
+    },
+    {
+      "t": 1797858995550,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221087,
+        "count": 51
+      },
+      "ms": 64
+    },
+    {
+      "t": 1797859001053,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221106,
+        "count": 99
+      },
+      "ms": 107
+    },
+    {
+      "t": 1797859003715,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221104,
+        "count": 99
+      },
+      "ms": 59
+    },
+    {
+      "t": 1797859005866,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221104,
+        "count": 99
+      },
+      "ms": 55
+    },
+    {
+      "t": 1797859008220,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221104,
+        "count": 70
+      },
+      "ms": 70
+    },
+    {
+      "t": 1797859024298,
+      "kind": "api",
+      "endpoint": "user_link_strengthen",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121
+      },
+      "ms": 128
+    },
+    {
+      "t": 1797859030012,
+      "kind": "api",
+      "endpoint": "user_link_strengthen",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 68
+      },
+      "ms": 127
+    },
+    {
+      "t": 1797859036760,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 211
+    },
+    {
+      "t": 1797859039922,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 62
+    },
+    {
+      "t": 1797859041956,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 222
+    },
+    {
+      "t": 1797859043037,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1797859046314,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 620,
+        "difficulty_mode": 1
+      },
+      "ms": 110,
+      "field": {
+        "id": 620,
+        "name": "Dimensions' End: Entropy"
+      }
+    },
+    {
+      "t": 1797859046625,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 620,
+        "difficulty_mode": 1
+      },
+      "ms": 62,
+      "field": {
+        "id": 620,
+        "name": "Dimensions' End: Entropy"
+      }
+    },
+    {
+      "t": 1797859073656,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 35
+    },
+    {
+      "t": 1797859074772,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 37005,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 107,
+      "field": {
+        "id": 620,
+        "name": "Dimensions' End: Entropy"
+      }
+    },
+    {
+      "t": 1797859090093,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 30
+    },
+    {
+      "t": 1797859101311,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 68,
+        "ins_weapon_id": 100024822,
+        "ins_guard_id": 100024863,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2806,
+        "decoration_skin_id": -1
+      },
+      "ms": 35
+    },
+    {
+      "t": 1797859109291,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "ins_weapon_id": 100024821,
+        "ins_guard_id": 100024864,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2156,
+        "decoration_skin_id": -1
+      },
+      "ms": 32
+    },
+    {
+      "t": 1797859111800,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 37005,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 111,
+      "field": {
+        "id": 620,
+        "name": "Dimensions' End: Entropy"
+      }
+    },
+    {
+      "t": 1797859222458,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 389
+    },
+    {
+      "t": 1797859230104,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1797859249179,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 177
+    },
+    {
+      "t": 1797859264327,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 44
+    },
+    {
+      "t": 1797859268220,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 36999,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 127,
+      "field": {
+        "id": 620,
+        "name": "Dimensions' End: Entropy"
+      }
+    },
+    {
+      "t": 1797859347791,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 503
+    },
+    {
+      "t": 1797859358339,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1797859370729,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 620,
+        "difficulty_mode": 1
+      },
+      "ms": 111,
+      "field": {
+        "id": 620,
+        "name": "Dimensions' End: Entropy"
+      }
+    },
+    {
+      "t": 1797859371031,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 620,
+        "difficulty_mode": 1
+      },
+      "ms": 62,
+      "field": {
+        "id": 620,
+        "name": "Dimensions' End: Entropy"
+      }
+    },
+    {
+      "t": 1797859371859,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 214
+    },
+    {
+      "t": 1797859380556,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 30
+    },
+    {
+      "t": 1797859381664,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 37006,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 94,
+      "field": {
+        "id": 620,
+        "name": "Dimensions' End: Entropy"
+      }
+    },
+    {
+      "t": 1797859478865,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 304
+    },
+    {
+      "t": 1797859490327,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1797859515723,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 189
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.19-7.43.23AM-error.log",
+    "bytes": 6289,
+    "cut": false
+  },
+  "reported_by": "aequilbria",
+  "install_id": "4PyBcL2j",
+  "report_id": "20261221-132517-4c06e2"
+}
