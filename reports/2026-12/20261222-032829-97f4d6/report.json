@@ -1,0 +1,1148 @@
+{
+  "v": 1,
+  "sent_at": 1797910108613,
+  "title": "Test client report",
+  "description": "Test client report",
+  "expected": "",
+  "steps": "",
+  "area": "other",
+  "problem": "other",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 597,
+    "name": "Abyss: Reactor 2"
+  },
+  "quest_id": 0,
+  "characters": [
+    {
+      "id": 154,
+      "name": "Reno"
+    },
+    {
+      "id": 39,
+      "name": "Sephiroth"
+    },
+    {
+      "id": 86,
+      "name": "Cait Sith"
+    }
+  ],
+  "moment": null,
+  "player": {
+    "player_id": "100000003",
+    "nickname": "ramza",
+    "rank": 701,
+    "party": [
+      {
+        "id": 154,
+        "name": "Reno"
+      },
+      {
+        "id": 39,
+        "name": "Sephiroth"
+      },
+      {
+        "id": 86,
+        "name": "Cait Sith"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 6"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "aXLruTNr",
+    "tester": "ramza9745",
+    "system": {
+      "platform": "linux",
+      "os": "#155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026",
+      "os_release": "6.8.0-155-generic",
+      "arch": "x64",
+      "cpu": "Intel(R) Celeron(R) CPU J3455 @ 1.50GHz",
+      "cores": 4,
+      "memory_gb": 4,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.1.0"
+    },
+    "server_version": "0.1.0",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.12"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": true,
+    "log_level": "debug",
+    "uptime_minutes": 33,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 6",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [3.26.55] Account with player_id 100000000 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.26.55] Read of user_data on player_id #100000000 which has no account.",
+      "[warn] [3.26.55] Account with player_id 100000001 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.26.55] Read of user_data on player_id #100000001 which has no account.",
+      "[warn] [3.26.55] Account with player_id 100000005 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.26.55] Read of user_data on player_id #100000005 which has no account.",
+      "[warn] [3.26.55] Account with player_id 100000006 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.26.55] Read of user_data on player_id #100000006 which has no account."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797908542436,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 165
+    },
+    {
+      "t": 1797908542660,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 142
+    },
+    {
+      "t": 1797908542862,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 106
+    },
+    {
+      "t": 1797908543098,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 129
+    },
+    {
+      "t": 1797908543280,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 125
+    },
+    {
+      "t": 1797908543465,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 500,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1797908544161,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1086
+    },
+    {
+      "t": 1797908545419,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1050
+    },
+    {
+      "t": 1797908547101,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 194
+    },
+    {
+      "t": 1797908548141,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 156
+    },
+    {
+      "t": 1797908549951,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 125
+    },
+    {
+      "t": 1797908550148,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 110,
+      "routine": true
+    },
+    {
+      "t": 1797908550334,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 148
+    },
+    {
+      "t": 1797908550597,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 131
+    },
+    {
+      "t": 1797908550670,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 156
+    },
+    {
+      "t": 1797908607382,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 999
+    },
+    {
+      "t": 1797908610762,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 136
+    },
+    {
+      "t": 1797908620696,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 3033
+    },
+    {
+      "t": 1797908624040,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 159
+    },
+    {
+      "t": 1797908627544,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1745,
+        "difficulty_mode": 1
+      },
+      "ms": 498,
+      "field": {
+        "id": 1745,
+        "name": "Six-Warrior Quests"
+      }
+    },
+    {
+      "t": 1797908628195,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1745,
+        "difficulty_mode": 1
+      },
+      "ms": 248,
+      "field": {
+        "id": 1745,
+        "name": "Six-Warrior Quests"
+      }
+    },
+    {
+      "t": 1797908628846,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 847
+    },
+    {
+      "t": 1797908703391,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 294
+    },
+    {
+      "t": 1797908705975,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 69345,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 578,
+      "field": {
+        "id": 1745,
+        "name": "Six-Warrior Quests"
+      }
+    },
+    {
+      "t": 1797909102585,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 223
+    },
+    {
+      "t": 1797909106744,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1745,
+        "difficulty_mode": 1
+      },
+      "ms": 482,
+      "field": {
+        "id": 1745,
+        "name": "Six-Warrior Quests"
+      }
+    },
+    {
+      "t": 1797909107384,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1745,
+        "difficulty_mode": 1
+      },
+      "ms": 147,
+      "field": {
+        "id": 1745,
+        "name": "Six-Warrior Quests"
+      }
+    },
+    {
+      "t": 1797909107881,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 495
+    },
+    {
+      "t": 1797909345700,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1108
+    },
+    {
+      "t": 1797909349275,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 177
+    },
+    {
+      "t": 1797909349627,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1252
+    },
+    {
+      "t": 1797909351121,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 142
+    },
+    {
+      "t": 1797909356747,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1168
+    },
+    {
+      "t": 1797909358174,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 151
+    },
+    {
+      "t": 1797909363605,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 562,
+        "difficulty_mode": 1
+      },
+      "ms": 505,
+      "field": {
+        "id": 562,
+        "name": "Abyss β Stratum 1"
+      }
+    },
+    {
+      "t": 1797909364254,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 562,
+        "difficulty_mode": 1
+      },
+      "ms": 193,
+      "field": {
+        "id": 562,
+        "name": "Abyss β Stratum 1"
+      }
+    },
+    {
+      "t": 1797909366560,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 169
+    },
+    {
+      "t": 1797909368958,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30658,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 441,
+      "field": {
+        "id": 562,
+        "name": "Abyss β Stratum 1"
+      }
+    },
+    {
+      "t": 1797909373946,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1512
+    },
+    {
+      "t": 1797909376002,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1156
+    },
+    {
+      "t": 1797909382548,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 153
+    },
+    {
+      "t": 1797909398946,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 210
+    },
+    {
+      "t": 1797909399262,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 996
+    },
+    {
+      "t": 1797909400390,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 100
+    },
+    {
+      "t": 1797909415116,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 595,
+        "difficulty_mode": 1
+      },
+      "ms": 551,
+      "field": {
+        "id": 595,
+        "name": "Abyss: A New Episode HARD"
+      }
+    },
+    {
+      "t": 1797909415210,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 603
+    },
+    {
+      "t": 1797909415884,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 595,
+        "difficulty_mode": 1
+      },
+      "ms": 239,
+      "field": {
+        "id": 595,
+        "name": "Abyss: A New Episode HARD"
+      }
+    },
+    {
+      "t": 1797909455017,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 192
+    },
+    {
+      "t": 1797909458332,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 218
+    },
+    {
+      "t": 1797909460403,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 32445,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 487,
+      "field": {
+        "id": 595,
+        "name": "Abyss: A New Episode HARD"
+      }
+    },
+    {
+      "t": 1797909530523,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1502
+    },
+    {
+      "t": 1797909750530,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1080
+    },
+    {
+      "t": 1797909750661,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1069
+    },
+    {
+      "t": 1797909751835,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 595,
+        "difficulty_mode": 1
+      },
+      "ms": 478,
+      "field": {
+        "id": 595,
+        "name": "Abyss: A New Episode HARD"
+      }
+    },
+    {
+      "t": 1797909752464,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 595,
+        "difficulty_mode": 1
+      },
+      "ms": 225,
+      "field": {
+        "id": 595,
+        "name": "Abyss: A New Episode HARD"
+      }
+    },
+    {
+      "t": 1797909770908,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 32444,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 555,
+      "field": {
+        "id": 595,
+        "name": "Abyss: A New Episode HARD"
+      }
+    },
+    {
+      "t": 1797909839172,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1395
+    },
+    {
+      "t": 1797909918266,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1054
+    },
+    {
+      "t": 1797909918359,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1112
+    },
+    {
+      "t": 1797909932518,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 32432,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 442,
+      "field": {
+        "id": 595,
+        "name": "Abyss: A New Episode HARD"
+      }
+    },
+    {
+      "t": 1797909933109,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1543
+    },
+    {
+      "t": 1797909935538,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1241
+    },
+    {
+      "t": 1797909935832,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1053
+    },
+    {
+      "t": 1797909937093,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 152
+    },
+    {
+      "t": 1797909937415,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 597,
+        "difficulty_mode": 1
+      },
+      "ms": 497,
+      "field": {
+        "id": 597,
+        "name": "Abyss: Reactor 2"
+      }
+    },
+    {
+      "t": 1797909938090,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 597,
+        "difficulty_mode": 1
+      },
+      "ms": 213,
+      "field": {
+        "id": 597,
+        "name": "Abyss: Reactor 2"
+      }
+    },
+    {
+      "t": 1797909938484,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 32604,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 437,
+      "field": {
+        "id": 597,
+        "name": "Abyss: Reactor 2"
+      }
+    },
+    {
+      "t": 1797909939059,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1398
+    },
+    {
+      "t": 1797909957477,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 226
+    },
+    {
+      "t": 1797909962684,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 32614,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 361,
+      "field": {
+        "id": 597,
+        "name": "Abyss: Reactor 2"
+      }
+    },
+    {
+      "t": 1797909985358,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1410
+    },
+    {
+      "t": 1797909998963,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1204
+    },
+    {
+      "t": 1797909999064,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1203
+    },
+    {
+      "t": 1797910010357,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 128
+    },
+    {
+      "t": 1797910010655,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 112,
+      "routine": true
+    },
+    {
+      "t": 1797910010851,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 151
+    },
+    {
+      "t": 1797910011288,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 165
+    },
+    {
+      "t": 1797910012728,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 145
+    },
+    {
+      "t": 1797910015031,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 127
+    },
+    {
+      "t": 1797910015547,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 159
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.22-2.55.52AM-debug.log",
+    "bytes": 36253,
+    "cut": false
+  },
+  "reported_by": "ramza9745",
+  "install_id": "aXLruTNr",
+  "report_id": "20261222-032829-97f4d6"
+}
