@@ -1,0 +1,512 @@
+[info] Beta test build, registered to floweysmom. Problems are reported in game: Notices, "Beta Test: Report a Problem".
+[info] Server updated from v0.0.8 to v0.1.0: 259 file(s) replaced, 5 removed.
+[info] This data was last built by server v0.0.8, now running v0.1.0: rebuilding the file lists and master data from the configs. This happens once.
+[info] Initializing Android file list...
+[info] Finished Initializing Android file list!
+[info] Initializing configs index list...
+[info] Finished creating configs master index.
+[info] Initializing CDN...
+[info] Finished initializing CDN!
+[debug][4.02.49] instance.js:189:16 - Client clock shift: 28 years back.
+[info] quest_recommend: the auto cache is from other field files, rebuilding.
+[info] quest_recommend: 230 LUFENIA entries built from the field files in 3325 ms.
+[info] quest_recommend: entries kept in configs\auto\JP\quest_recommend.jpk for the next start.
+[info] Caches warmed: 308 fields, 230 recommend entries, 4676 ms.
+[info] JP Server v0.1.0 on win32 x64 is running on http://10.0.0.46:8000/
+[info] Beta build: logging at the debug level (LOG_LEVEL in .env is not used during the beta); logs/debug keeps its newest 1024 MB.
+[info] Admin Panel active on http://127.0.0.1:8081/adminPanel (this machine only)
+[debug][4.05.30] routes.js:958:20 - Req 10.0.0.10: /api/util/get_init_params.api
+[debug][4.05.31] client_codes.js:134:20 - JP Android client: JP 1.82.0 Android client, update 5.
+[debug][4.05.31] routes.js:958:20 - Req 10.0.0.10: /api/session/create_native_token.api
+[debug][4.05.31] routes.js:958:20 - Req 10.0.0.10: /native/session
+[debug][4.05.31] routes.js:958:20 - Req 10.0.0.10: /api/session/start.api
+[info] Session started for player_id 100000000.
+[debug][4.05.31] routes.js:958:20 - Req 10.0.0.10: /api/master/get_master.api
+[debug][4.05.32] debug_trace.js:359:16 - trace api master_get_master player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 136 ms -> logs\debug\20261221-160531.997-1-master_get_master-100000000.json
+[debug][4.05.32] routes.js:958:20 - Req 10.0.0.10: /api/master/get_master.api
+[debug][4.05.32] debug_trace.js:359:16 - trace api master_get_master player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 77 ms -> logs\debug\20261221-160532.221-2-master_get_master-100000000.json
+[debug][4.05.32] routes.js:958:20 - Req 10.0.0.10: /api/master/check_update_cdn.api
+[debug][4.05.32] debug_trace.js:359:16 - trace api master_check_update_cdn player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 91 ms -> logs\debug\20261221-160532.461-3-master_check_update_cdn-100000000.json
+[debug][4.05.41] routes.js:958:20 - Req 10.0.0.10: /api/util/user_data.api
+[debug][4.05.42] debug_trace.js:359:16 - trace api util_user_data player 100000000: encrypted status 0, 14 reads, 1 write, 0 notes, 694 ms -> logs\debug\20261221-160541.991-4-util_user_data-100000000.json
+[debug][4.05.42] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_equipment.api
+[debug][4.05.42] debug_trace.js:359:16 - trace api useritem_get_equipment player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 163 ms -> logs\debug\20261221-160542.791-5-useritem_get_equipment-100000000.json
+[debug][4.05.43] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_consume_item.api
+[debug][4.05.43] debug_trace.js:359:16 - trace api useritem_get_consume_item player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 110 ms -> logs\debug\20261221-160543.118-6-useritem_get_consume_item-100000000.json
+[debug][4.05.43] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_summon_beast.api
+[debug][4.05.43] debug_trace.js:359:16 - trace api useritem_get_summon_beast player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 63 ms -> logs\debug\20261221-160543.351-7-useritem_get_summon_beast-100000000.json
+[debug][4.05.43] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_passive_ability.api
+[debug][4.05.43] debug_trace.js:359:16 - trace api useritem_get_passive_ability player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 104 ms -> logs\debug\20261221-160543.521-8-useritem_get_passive_ability-100000000.json
+[debug][4.05.43] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_character.api
+[debug][4.05.43] debug_trace.js:359:16 - trace api useritem_get_character player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 76 ms -> logs\debug\20261221-160543.815-9-useritem_get_character-100000000.json
+[debug][4.05.44] routes.js:958:20 - Req 10.0.0.10: /api/user/get_party_info.api
+[debug][4.05.44] debug_trace.js:359:16 - trace api user_get_party_info player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 74 ms -> logs\debug\20261221-160544.668-10-user_get_party_info-100000000.json
+[debug][4.05.44] routes.js:958:20 - Req 10.0.0.10: /api/util/load_client_data.api
+[debug][4.05.44] debug_trace.js:359:16 - trace api util_load_client_data player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 89 ms -> logs\debug\20261221-160544.858-11-util_load_client_data-100000000.json
+[debug][4.05.45] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_stamp.api
+[debug][4.05.45] debug_trace.js:359:16 - trace api useritem_get_stamp player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 60 ms -> logs\debug\20261221-160545.059-12-useritem_get_stamp-100000000.json
+[debug][4.05.45] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_saying.api
+[debug][4.05.45] debug_trace.js:359:16 - trace api useritem_get_saying player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 107 ms -> logs\debug\20261221-160545.422-13-useritem_get_saying-100000000.json
+[debug][4.05.45] routes.js:958:20 - Req 10.0.0.10: /api/quest/field.api
+[debug][4.05.46] debug_trace.js:359:16 - trace api quest_field player 100000000: encrypted status 0, 5 reads, 0 writes, 0 notes, 551 ms -> logs\debug\20261221-160545.649-14-quest_field-100000000.json
+[debug][4.05.46] routes.js:958:20 - Req 10.0.0.10: /api/quest/world.api
+[debug][4.05.48] debug_trace.js:359:16 - trace api quest_world player 100000000: encrypted status 0, 614 reads, 0 writes, 0 notes, 2176 ms -> logs\debug\20261221-160546.396-15-quest_world-100000000.json
+[debug][4.05.48] routes.js:958:20 - Req 10.0.0.10: /api/mission/get_mission.api
+[debug][4.05.50] debug_trace.js:359:16 - trace api mission_get_mission player 100000000: encrypted status 0, 330 reads, 0 writes, 0 notes, 1328 ms -> logs\debug\20261221-160548.828-16-mission_get_mission-100000000.json
+[debug][4.05.51] routes.js:958:20 - Req 10.0.0.10: /api/login/login_check.api
+[info] Beta: player 100000000 was given the starter package (21 present(s)).
+[debug][4.05.51] debug_trace.js:359:16 - trace api login_login_check player 100000000: encrypted status 0, 13 reads, 2 writes, 0 notes, 641 ms -> logs\debug\20261221-160551.264-17-login_login_check-100000000.json
+[debug][4.05.52] routes.js:958:20 - Req 10.0.0.10: /api/user/get_summonboard_condition.api
+[debug][4.05.53] debug_trace.js:359:16 - trace api user_get_summonboard_condition player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 66 ms -> logs\debug\20261221-160552.993-18-user_get_summonboard_condition-100000000.json
+[debug][4.05.55] routes.js:958:20 - Req 10.0.0.10: /api/quest/get_quest_schedule.api
+[debug][4.05.55] debug_trace.js:359:16 - trace api quest_get_quest_schedule player 100000000: encrypted status 0, 0 reads, 0 writes, 0 notes, 64 ms -> logs\debug\20261221-160555.424-19-quest_get_quest_schedule-100000000.json
+[debug][4.05.55] routes.js:958:20 - Req 10.0.0.10: /api/presentbox/get_list.api
+[debug][4.05.55] debug_trace.js:359:16 - trace api presentbox_get_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 79 ms -> logs\debug\20261221-160555.602-20-presentbox_get_list-100000000.json
+[debug][4.05.55] routes.js:958:20 - Req 10.0.0.10: /api/coop/get_list.api
+[debug][4.05.55] routes.js:958:20 - Req 10.0.0.10: /api/info/get_information_list.api
+[debug][4.05.55] debug_trace.js:359:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 91 ms -> logs\debug\20261221-160555.801-21-coop_get_list-100000000.json
+[debug][4.05.55] debug_trace.js:359:16 - trace api info_get_information_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 73 ms -> logs\debug\20261221-160555.903-22-info_get_information_list-100000000.json
+[debug][4.06.00] routes.js:958:20 - Req 10.0.0.10: /api/login/login_bonus_check.api
+[debug][4.06.00] debug_trace.js:359:16 - trace api login_login_bonus_check player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 77 ms -> logs\debug\20261221-160600.065-23-login_login_bonus_check-100000000.json
+[debug][4.06.00] routes.js:958:20 - Req 10.0.0.10: /api/presentbox/get_list.api
+[debug][4.06.00] debug_trace.js:359:16 - trace api presentbox_get_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 53 ms -> logs\debug\20261221-160600.322-24-presentbox_get_list-100000000.json
+[debug][4.06.01] routes.js:958:20 - Req 10.0.0.10: /api/presentbox/receive.api
+[debug][4.06.02] debug_trace.js:359:16 - trace api presentbox_receive player 100000000: encrypted status 0, 4 reads, 4 writes, 21 notes, 137 ms -> logs\debug\20261221-160601.875-25-presentbox_receive-100000000.json
+[debug][4.06.03] routes.js:958:20 - Req 10.0.0.10: /api/presentbox/get_list.api
+[debug][4.06.03] debug_trace.js:359:16 - trace api presentbox_get_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 60 ms -> logs\debug\20261221-160603.248-26-presentbox_get_list-100000000.json
+[debug][4.06.06] routes.js:958:20 - Req 10.0.0.10: /api/gacha/get_list.api
+[debug][4.06.06] debug_trace.js:359:16 - trace api gacha_get_list player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 109 ms -> logs\debug\20261221-160606.769-27-gacha_get_list-100000000.json
+[debug][4.06.18] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.06.18] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 14 reads, 4 writes, 12 notes, 358 ms -> logs\debug\20261221-160618.259-28-gacha_draw-100000000.json
+[debug][4.06.24] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.06.24] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 202 ms -> logs\debug\20261221-160624.405-29-gacha_draw-100000000.json
+[debug][4.06.24] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5035.g1t.dz
+[debug][4.06.24] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2122.g1t.dz
+[debug][4.06.30] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.06.30] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 233 ms -> logs\debug\20261221-160630.264-30-gacha_draw-100000000.json
+[debug][4.06.36] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.06.36] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 253 ms -> logs\debug\20261221-160636.267-31-gacha_draw-100000000.json
+[debug][4.06.36] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5257.g1t.dz
+[debug][4.06.41] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/Message9165.bin.dz
+[debug][4.06.41] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MessageImage0202.g1t
+[debug][4.06.41] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MessageImage0203.g1t
+[debug][4.06.41] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MessageImage0204.g1t
+[debug][4.06.41] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MessageImage0269.g1t
+[debug][4.06.41] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MessageImage0270.g1t
+[debug][4.06.45] routes.js:958:20 - Req 10.0.0.10: /api/util/save_client_data.api
+[debug][4.06.45] debug_trace.js:359:16 - trace api util_save_client_data player 100000000: encrypted status 0, 1 read, 1 write, 0 notes, 85 ms -> logs\debug\20261221-160645.509-32-util_save_client_data-100000000.json
+[debug][4.06.46] routes.js:958:20 - Req 10.0.0.10: /api/gacha/get_list.api
+[debug][4.06.46] debug_trace.js:359:16 - trace api gacha_get_list player 100000000: encrypted status 0, 3 reads, 0 writes, 0 notes, 94 ms -> logs\debug\20261221-160646.896-33-gacha_get_list-100000000.json
+[debug][4.07.19] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.07.19] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 12 reads, 6 writes, 12 notes, 379 ms -> logs\debug\20261221-160719.133-34-gacha_draw-100000000.json
+[debug][4.07.19] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_0415.g1t.dz
+[debug][4.07.19] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2247.g1t.dz
+[debug][4.07.30] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.07.30] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 12 notes, 219 ms -> logs\debug\20261221-160730.459-35-gacha_draw-100000000.json
+[debug][4.07.30] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2235.g1t.dz
+[debug][4.07.42] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.07.42] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 13 notes, 419 ms -> logs\debug\20261221-160742.037-36-gacha_draw-100000000.json
+[debug][4.07.42] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_0788.g1t.dz
+[debug][4.08.03] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.08.04] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 12 notes, 286 ms -> logs\debug\20261221-160803.885-37-gacha_draw-100000000.json
+[debug][4.08.04] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2299.g1t.dz
+[debug][4.08.14] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.08.15] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 12 notes, 244 ms -> logs\debug\20261221-160814.778-38-gacha_draw-100000000.json
+[debug][4.08.15] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2258.g1t.dz
+[debug][4.08.15] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_3135.g1t.dz
+[debug][4.08.23] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.08.23] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 12 notes, 263 ms -> logs\debug\20261221-160823.620-39-gacha_draw-100000000.json
+[debug][4.08.24] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2320.g1t.dz
+[debug][4.08.24] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2348.g1t.dz
+[debug][4.08.24] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_3195.g1t.dz
+[debug][4.08.35] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.08.35] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 363 ms -> logs\debug\20261221-160835.323-40-gacha_draw-100000000.json
+[debug][4.08.35] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_0789.g1t.dz
+[debug][4.08.41] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.08.41] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 198 ms -> logs\debug\20261221-160841.424-41-gacha_draw-100000000.json
+[debug][4.08.41] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2249.g1t.dz
+[debug][4.08.47] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.08.47] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 12 notes, 201 ms -> logs\debug\20261221-160847.407-42-gacha_draw-100000000.json
+[debug][4.08.47] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5032.g1t.dz
+[debug][4.08.47] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5020.g1t.dz
+[debug][4.08.56] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.08.56] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 12 notes, 266 ms -> logs\debug\20261221-160856.296-43-gacha_draw-100000000.json
+[debug][4.09.05] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.09.05] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 204 ms -> logs\debug\20261221-160905.112-44-gacha_draw-100000000.json
+[debug][4.09.05] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5208.g1t.dz
+[debug][4.09.05] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5019.g1t.dz
+[debug][4.09.11] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.09.11] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 12 notes, 223 ms -> logs\debug\20261221-160911.165-45-gacha_draw-100000000.json
+[debug][4.09.11] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5015.g1t.dz
+[debug][4.09.19] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.09.20] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 12 notes, 219 ms -> logs\debug\20261221-160919.930-46-gacha_draw-100000000.json
+[debug][4.09.20] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2237.g1t.dz
+[debug][4.09.28] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.09.28] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 213 ms -> logs\debug\20261221-160928.624-47-gacha_draw-100000000.json
+[debug][4.09.29] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_3156.g1t.dz
+[debug][4.09.34] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.09.35] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 194 ms -> logs\debug\20261221-160934.812-48-gacha_draw-100000000.json
+[debug][4.09.40] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.09.40] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 158 ms -> logs\debug\20261221-160940.339-49-gacha_draw-100000000.json
+[debug][4.09.40] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2300.g1t.dz
+[debug][4.09.45] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.09.46] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 180 ms -> logs\debug\20261221-160945.963-50-gacha_draw-100000000.json
+[debug][4.09.46] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_3150.g1t.dz
+[debug][4.09.51] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.09.52] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 13 notes, 258 ms -> logs\debug\20261221-160951.983-51-gacha_draw-100000000.json
+[debug][4.09.52] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2141.g1t.dz
+[debug][4.10.07] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.10.08] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 246 ms -> logs\debug\20261221-161007.934-52-gacha_draw-100000000.json
+[debug][4.10.13] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.10.13] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 157 ms -> logs\debug\20261221-161013.759-53-gacha_draw-100000000.json
+[debug][4.10.19] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.10.19] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 144 ms -> logs\debug\20261221-161019.441-54-gacha_draw-100000000.json
+[debug][4.10.19] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_0790.g1t.dz
+[debug][4.10.19] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2347.g1t.dz
+[debug][4.10.25] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.10.25] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 206 ms -> logs\debug\20261221-161025.337-55-gacha_draw-100000000.json
+[debug][4.10.25] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_3157.g1t.dz
+[debug][4.10.31] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.10.31] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 222 ms -> logs\debug\20261221-161031.417-56-gacha_draw-100000000.json
+[debug][4.10.37] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.10.37] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 182 ms -> logs\debug\20261221-161037.291-57-gacha_draw-100000000.json
+[debug][4.10.37] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5132.g1t.dz
+[debug][4.10.43] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.10.43] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 245 ms -> logs\debug\20261221-161043.026-58-gacha_draw-100000000.json
+[debug][4.10.43] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2321.g1t.dz
+[debug][4.10.43] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2319.g1t.dz
+[debug][4.10.43] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2256.g1t.dz
+[debug][4.10.49] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.10.49] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 12 notes, 286 ms -> logs\debug\20261221-161049.669-59-gacha_draw-100000000.json
+[debug][4.10.58] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.10.58] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 227 ms -> logs\debug\20261221-161058.391-60-gacha_draw-100000000.json
+[debug][4.11.04] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.11.04] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 198 ms -> logs\debug\20261221-161104.211-61-gacha_draw-100000000.json
+[debug][4.11.04] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_3228.g1t.dz
+[debug][4.11.10] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.11.10] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 206 ms -> logs\debug\20261221-161110.361-62-gacha_draw-100000000.json
+[debug][4.11.16] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.11.16] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 209 ms -> logs\debug\20261221-161116.552-63-gacha_draw-100000000.json
+[debug][4.11.17] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_3172.g1t.dz
+[debug][4.11.22] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.11.22] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 233 ms -> logs\debug\20261221-161122.607-64-gacha_draw-100000000.json
+[debug][4.11.23] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5328.g1t.dz
+[debug][4.11.30] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.11.30] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 231 ms -> logs\debug\20261221-161130.603-65-gacha_draw-100000000.json
+[debug][4.11.36] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.11.36] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 181 ms -> logs\debug\20261221-161136.390-66-gacha_draw-100000000.json
+[debug][4.11.43] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.11.43] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 230 ms -> logs\debug\20261221-161143.176-67-gacha_draw-100000000.json
+[debug][4.11.43] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5033.g1t.dz
+[debug][4.11.49] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.11.49] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 237 ms -> logs\debug\20261221-161149.239-68-gacha_draw-100000000.json
+[debug][4.11.55] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.11.55] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 222 ms -> logs\debug\20261221-161155.542-69-gacha_draw-100000000.json
+[debug][4.11.56] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_3124.g1t.dz
+[debug][4.12.02] routes.js:958:20 - Req 10.0.0.10: /api/gacha/get_list.api
+[debug][4.12.02] debug_trace.js:359:16 - trace api gacha_get_list player 100000000: encrypted status 0, 3 reads, 0 writes, 0 notes, 85 ms -> logs\debug\20261221-161202.842-70-gacha_get_list-100000000.json
+[debug][4.12.05] routes.js:958:20 - Req 10.0.0.10: /api/shop/get_equipment_shop_list.api
+[debug][4.12.05] debug_trace.js:359:16 - trace api shop_get_equipment_shop_list player 100000000: encrypted status 0, 3 reads, 0 writes, 0 notes, 71 ms -> logs\debug\20261221-161205.583-71-shop_get_equipment_shop_list-100000000.json
+[debug][4.12.05] routes.js:958:20 - Req 10.0.0.10: /api/shop/get_equipment_shop_products.api
+[debug][4.12.06] debug_trace.js:359:16 - trace api shop_get_equipment_shop_products player 100000000: encrypted status 0, 3 reads, 0 writes, 0 notes, 117 ms -> logs\debug\20261221-161205.952-72-shop_get_equipment_shop_products-100000000.json
+[debug][4.12.14] routes.js:958:20 - Req 10.0.0.10: /api/shop/purchase_equipment_shop_product.api
+[debug][4.12.17] debug_trace.js:359:16 - trace api shop_purchase_equipment_shop_product player 100000000: encrypted status 0, 267 reads, 3 writes, 1 note, 2586 ms -> logs\debug\20261221-161214.977-73-shop_purchase_equipment_shop_product-100000000.json
+[debug][4.12.23] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.12.23] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 241 ms -> logs\debug\20261221-161223.563-74-gacha_draw-100000000.json
+[debug][4.12.24] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5265.g1t.dz
+[debug][4.12.29] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.12.29] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 200 ms -> logs\debug\20261221-161229.489-75-gacha_draw-100000000.json
+[debug][4.12.30] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5062.g1t.dz
+[debug][4.12.35] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.12.36] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 244 ms -> logs\debug\20261221-161235.804-76-gacha_draw-100000000.json
+[debug][4.12.41] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.12.41] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 229 ms -> logs\debug\20261221-161241.715-77-gacha_draw-100000000.json
+[debug][4.12.42] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5017.g1t.dz
+[debug][4.12.49] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.12.49] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 229 ms -> logs\debug\20261221-161249.344-78-gacha_draw-100000000.json
+[debug][4.12.55] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.12.55] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 334 ms -> logs\debug\20261221-161255.073-79-gacha_draw-100000000.json
+[debug][4.12.55] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_3147.g1t.dz
+[debug][4.13.01] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.13.01] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 332 ms -> logs\debug\20261221-161301.122-80-gacha_draw-100000000.json
+[debug][4.13.01] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5030.g1t.dz
+[debug][4.13.07] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.13.07] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 12 notes, 242 ms -> logs\debug\20261221-161307.704-81-gacha_draw-100000000.json
+[debug][4.13.08] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2200.g1t.dz
+[debug][4.13.16] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.13.16] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 239 ms -> logs\debug\20261221-161316.413-82-gacha_draw-100000000.json
+[debug][4.13.16] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5135.g1t.dz
+[debug][4.13.17] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2199.g1t.dz
+[debug][4.13.22] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.13.22] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 238 ms -> logs\debug\20261221-161322.685-83-gacha_draw-100000000.json
+[debug][4.13.23] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2257.g1t.dz
+[debug][4.13.28] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.13.28] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 159 ms -> logs\debug\20261221-161328.623-84-gacha_draw-100000000.json
+[debug][4.13.28] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2298.g1t.dz
+[debug][4.13.35] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.13.35] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 231 ms -> logs\debug\20261221-161335.141-85-gacha_draw-100000000.json
+[debug][4.13.41] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.13.41] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 231 ms -> logs\debug\20261221-161341.626-86-gacha_draw-100000000.json
+[debug][4.13.42] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5084.g1t.dz
+[debug][4.13.42] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_3191.g1t.dz
+[debug][4.13.47] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.13.48] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 167 ms -> logs\debug\20261221-161347.989-87-gacha_draw-100000000.json
+[debug][4.13.53] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.13.53] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 244 ms -> logs\debug\20261221-161353.654-88-gacha_draw-100000000.json
+[debug][4.14.00] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.14.00] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 214 ms -> logs\debug\20261221-161400.410-89-gacha_draw-100000000.json
+[debug][4.14.08] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.14.08] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 202 ms -> logs\debug\20261221-161408.268-90-gacha_draw-100000000.json
+[debug][4.14.13] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.14.14] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 232 ms -> logs\debug\20261221-161413.876-91-gacha_draw-100000000.json
+[debug][4.14.19] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.14.19] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 232 ms -> logs\debug\20261221-161419.496-92-gacha_draw-100000000.json
+[debug][4.14.25] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.14.25] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 217 ms -> logs\debug\20261221-161425.375-93-gacha_draw-100000000.json
+[debug][4.14.31] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.14.31] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 234 ms -> logs\debug\20261221-161431.303-94-gacha_draw-100000000.json
+[debug][4.14.31] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_2143.g1t.dz
+[debug][4.14.36] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.14.37] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 4 writes, 12 notes, 238 ms -> logs\debug\20261221-161436.787-95-gacha_draw-100000000.json
+[debug][4.14.43] routes.js:958:20 - Req 10.0.0.10: /api/gacha/get_list.api
+[debug][4.14.43] debug_trace.js:359:16 - trace api gacha_get_list player 100000000: encrypted status 0, 3 reads, 0 writes, 0 notes, 95 ms -> logs\debug\20261221-161443.323-96-gacha_get_list-100000000.json
+[debug][4.15.05] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.15.06] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 12 notes, 271 ms -> logs\debug\20261221-161505.932-97-gacha_draw-100000000.json
+[debug][4.15.06] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5152.g1t.dz
+[debug][4.15.06] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_0695.g1t.dz
+[debug][4.15.06] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_0697.g1t.dz
+[debug][4.15.17] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.15.17] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 12 notes, 236 ms -> logs\debug\20261221-161517.285-98-gacha_draw-100000000.json
+[debug][4.15.17] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_0692.g1t.dz
+[debug][4.15.17] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_0713.g1t.dz
+[debug][4.15.28] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.15.28] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 11 reads, 6 writes, 12 notes, 222 ms -> logs\debug\20261221-161528.177-99-gacha_draw-100000000.json
+[debug][4.15.36] routes.js:958:20 - Req 10.0.0.10: /api/gacha/draw.api
+[debug][4.15.37] debug_trace.js:359:16 - trace api gacha_draw player 100000000: encrypted status 0, 12 reads, 5 writes, 12 notes, 245 ms -> logs\debug\20261221-161536.901-100-gacha_draw-100000000.json
+[debug][4.15.37] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5376.g1t.dz
+[debug][4.16.01] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.16.01] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 11 reads, 4 writes, 0 notes, 336 ms -> logs\debug\20261221-161601.360-101-useritem_equipment_composite-100000000.json
+[debug][4.16.12] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.16.12] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 3 writes, 1 note, 204 ms -> logs\debug\20261221-161612.095-102-useritem_equipment_composite-100000000.json
+[debug][4.16.22] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.16.22] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 206 ms -> logs\debug\20261221-161622.765-103-useritem_equipment_composite-100000000.json
+[debug][4.16.23] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/stl_weapon_equipment_5258.g1t.dz
+[debug][4.16.27] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/Message9187.bin.dz
+[debug][4.16.27] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MessageImage0273.g1t
+[debug][4.16.27] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MessageImage0274.g1t
+[debug][4.16.28] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MessageImage0275.g1t
+[debug][4.16.28] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MessageImage0276.g1t
+[debug][4.16.31] routes.js:958:20 - Req 10.0.0.10: /api/util/save_client_data.api
+[debug][4.16.31] debug_trace.js:359:16 - trace api util_save_client_data player 100000000: encrypted status 0, 1 read, 1 write, 0 notes, 92 ms -> logs\debug\20261221-161631.696-104-util_save_client_data-100000000.json
+[debug][4.16.53] routes.js:958:20 - Req 10.0.0.10: /api/quest/get_event_list.api
+[debug][4.16.53] routes.js:958:20 - Req 10.0.0.10: /api/mission/get_mission.api
+[debug][4.16.54] debug_trace.js:359:16 - trace api quest_get_event_list player 100000000: encrypted status 0, 979 reads, 4 writes, 0 notes, 1354 ms -> logs\debug\20261221-161653.074-105-quest_get_event_list-100000000.json
+[debug][4.16.55] debug_trace.js:359:16 - trace api mission_get_mission player 100000000: encrypted status 0, 325 reads, 0 writes, 0 notes, 675 ms -> logs\debug\20261221-161654.481-106-mission_get_mission-100000000.json
+[debug][4.18.07] routes.js:958:20 - Req 10.0.0.10: /api/mission/get_mission_rewards.api
+[debug][4.18.07] debug_trace.js:359:16 - trace api mission_get_mission_rewards player 100000000: encrypted status 0, 2 reads, 2 writes, 2 notes, 170 ms -> logs\debug\20261221-161807.308-107-mission_get_mission_rewards-100000000.json
+[debug][4.18.13] routes.js:958:20 - Req 10.0.0.10: /api/mission/get_mission_reward.api
+[debug][4.18.13] debug_trace.js:359:16 - trace api mission_get_mission_reward player 100000000: encrypted status 0, 2 reads, 2 writes, 1 note, 133 ms -> logs\debug\20261221-161813.535-108-mission_get_mission_reward-100000000.json
+[debug][4.18.13] routes.js:958:20 - Req 10.0.0.10: /api/mission/get_mission_reward.api
+[debug][4.18.14] debug_trace.js:359:16 - trace api mission_get_mission_reward player 100000000: encrypted status 0, 2 reads, 2 writes, 1 note, 145 ms -> logs\debug\20261221-161813.905-109-mission_get_mission_reward-100000000.json
+[debug][4.18.17] routes.js:958:20 - Req 10.0.0.10: /api/mission/get_mission_reward.api
+[debug][4.18.17] debug_trace.js:359:16 - trace api mission_get_mission_reward player 100000000: encrypted status 0, 2 reads, 2 writes, 1 note, 110 ms -> logs\debug\20261221-161817.714-110-mission_get_mission_reward-100000000.json
+[debug][4.18.18] routes.js:958:20 - Req 10.0.0.10: /api/mission/get_mission_reward.api
+[debug][4.18.18] debug_trace.js:359:16 - trace api mission_get_mission_reward player 100000000: encrypted status 0, 2 reads, 2 writes, 1 note, 112 ms -> logs\debug\20261221-161818.351-111-mission_get_mission_reward-100000000.json
+[debug][4.18.42] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.18.43] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 6 reads, 4 writes, 0 notes, 203 ms -> logs\debug\20261221-161842.996-112-useritem_equipment_composite-100000000.json
+[debug][4.18.56] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.18.57] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 174 ms -> logs\debug\20261221-161856.838-113-useritem_equipment_composite-100000000.json
+[debug][4.19.13] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.19.13] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 162 ms -> logs\debug\20261221-161913.272-114-useritem_equipment_composite-100000000.json
+[debug][4.19.25] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.19.25] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 153 ms -> logs\debug\20261221-161925.373-115-useritem_equipment_composite-100000000.json
+[debug][4.19.38] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[warn] [4.19.38] useritem/equipment_composite: weapon 0 is not in the inventory.
+[warn] [4.19.38] Player #100000000 refused with a message: The piece to enhance is not on this account. Nothing was enhanced.
+[debug][4.19.38] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 2101, 2 reads, 0 writes, 0 notes, 85 ms -> logs\debug\20261221-161938.495-116-useritem_equipment_composite-100000000.json
+[debug][4.19.45] routes.js:958:20 - Req 10.0.0.10: /api/util/get_init_params.api
+[debug][4.19.45] client_codes.js:134:20 - JP Android client: JP 1.82.0 Android client, update 5.
+[debug][4.19.45] routes.js:958:20 - Req 10.0.0.10: /api/session/create_native_token.api
+[debug][4.19.45] routes.js:958:20 - Req 10.0.0.10: /native/session
+[debug][4.19.45] routes.js:958:20 - Req 10.0.0.10: /api/session/start.api
+[info] Session started for player_id 100000000.
+[debug][4.19.45] routes.js:958:20 - Req 10.0.0.10: /api/master/get_master.api
+[debug][4.19.45] debug_trace.js:359:16 - trace api master_get_master player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 55 ms -> logs\debug\20261221-161945.837-117-master_get_master-100000000.json
+[debug][4.19.46] routes.js:958:20 - Req 10.0.0.10: /api/master/get_master.api
+[debug][4.19.46] debug_trace.js:359:16 - trace api master_get_master player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 62 ms -> logs\debug\20261221-161946.072-118-master_get_master-100000000.json
+[debug][4.19.46] routes.js:958:20 - Req 10.0.0.10: /api/master/check_update_cdn.api
+[debug][4.19.46] debug_trace.js:359:16 - trace api master_check_update_cdn player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 57 ms -> logs\debug\20261221-161946.316-119-master_check_update_cdn-100000000.json
+[debug][4.19.55] routes.js:958:20 - Req 10.0.0.10: /api/util/user_data.api
+[debug][4.19.56] debug_trace.js:359:16 - trace api util_user_data player 100000000: encrypted status 0, 12 reads, 1 write, 0 notes, 238 ms -> logs\debug\20261221-161955.826-120-util_user_data-100000000.json
+[debug][4.19.56] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_equipment.api
+[debug][4.19.56] debug_trace.js:359:16 - trace api useritem_get_equipment player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 84 ms -> logs\debug\20261221-161956.186-121-useritem_get_equipment-100000000.json
+[debug][4.19.56] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_consume_item.api
+[debug][4.19.56] debug_trace.js:359:16 - trace api useritem_get_consume_item player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 67 ms -> logs\debug\20261221-161956.414-122-useritem_get_consume_item-100000000.json
+[debug][4.19.56] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_summon_beast.api
+[debug][4.19.56] debug_trace.js:359:16 - trace api useritem_get_summon_beast player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 70 ms -> logs\debug\20261221-161956.584-123-useritem_get_summon_beast-100000000.json
+[debug][4.19.56] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_passive_ability.api
+[debug][4.19.56] debug_trace.js:359:16 - trace api useritem_get_passive_ability player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 83 ms -> logs\debug\20261221-161956.787-124-useritem_get_passive_ability-100000000.json
+[debug][4.19.57] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_character.api
+[debug][4.19.57] debug_trace.js:359:16 - trace api useritem_get_character player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 143 ms -> logs\debug\20261221-161957.048-125-useritem_get_character-100000000.json
+[debug][4.19.58] routes.js:958:20 - Req 10.0.0.10: /api/user/get_party_info.api
+[debug][4.19.58] debug_trace.js:359:16 - trace api user_get_party_info player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 51 ms -> logs\debug\20261221-161958.110-126-user_get_party_info-100000000.json
+[debug][4.19.58] routes.js:958:20 - Req 10.0.0.10: /api/util/load_client_data.api
+[debug][4.19.58] debug_trace.js:359:16 - trace api util_load_client_data player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 79 ms -> logs\debug\20261221-161958.279-127-util_load_client_data-100000000.json
+[debug][4.19.58] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_stamp.api
+[debug][4.19.58] debug_trace.js:359:16 - trace api useritem_get_stamp player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 107 ms -> logs\debug\20261221-161958.478-128-useritem_get_stamp-100000000.json
+[debug][4.19.58] routes.js:958:20 - Req 10.0.0.10: /api/useritem/get_saying.api
+[debug][4.19.58] debug_trace.js:359:16 - trace api useritem_get_saying player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 81 ms -> logs\debug\20261221-161958.684-129-useritem_get_saying-100000000.json
+[debug][4.19.58] routes.js:958:20 - Req 10.0.0.10: /api/quest/field.api
+[debug][4.19.59] debug_trace.js:359:16 - trace api quest_field player 100000000: encrypted status 0, 4 reads, 0 writes, 0 notes, 504 ms -> logs\debug\20261221-161958.883-130-quest_field-100000000.json
+[debug][4.19.59] routes.js:958:20 - Req 10.0.0.10: /api/quest/world.api
+[debug][4.20.00] debug_trace.js:359:16 - trace api quest_world player 100000000: encrypted status 0, 611 reads, 0 writes, 0 notes, 1042 ms -> logs\debug\20261221-161959.586-131-quest_world-100000000.json
+[debug][4.20.00] routes.js:958:20 - Req 10.0.0.10: /api/mission/get_mission.api
+[debug][4.20.01] debug_trace.js:359:16 - trace api mission_get_mission player 100000000: encrypted status 0, 325 reads, 0 writes, 0 notes, 932 ms -> logs\debug\20261221-162000.787-132-mission_get_mission-100000000.json
+[debug][4.20.02] routes.js:958:20 - Req 10.0.0.10: /api/login/login_check.api
+[debug][4.20.02] debug_trace.js:359:16 - trace api login_login_check player 100000000: encrypted status 0, 4 reads, 1 write, 0 notes, 175 ms -> logs\debug\20261221-162002.573-133-login_login_check-100000000.json
+[debug][4.20.05] routes.js:958:20 - Req 10.0.0.10: /api/quest/get_quest_schedule.api
+[debug][4.20.05] debug_trace.js:359:16 - trace api quest_get_quest_schedule player 100000000: encrypted status 0, 0 reads, 0 writes, 0 notes, 78 ms -> logs\debug\20261221-162005.859-134-quest_get_quest_schedule-100000000.json
+[debug][4.20.06] routes.js:958:20 - Req 10.0.0.10: /api/presentbox/get_list.api
+[debug][4.20.06] debug_trace.js:359:16 - trace api presentbox_get_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 77 ms -> logs\debug\20261221-162006.054-135-presentbox_get_list-100000000.json
+[debug][4.20.06] routes.js:958:20 - Req 10.0.0.10: /api/coop/get_list.api
+[debug][4.20.06] routes.js:958:20 - Req 10.0.0.10: /api/info/get_information_list.api
+[debug][4.20.06] debug_trace.js:359:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 138 ms -> logs\debug\20261221-162006.253-136-coop_get_list-100000000.json
+[debug][4.20.06] debug_trace.js:359:16 - trace api info_get_information_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 87 ms -> logs\debug\20261221-162006.403-137-info_get_information_list-100000000.json
+[debug][4.20.32] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.20.32] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 162 ms -> logs\debug\20261221-162032.004-138-useritem_equipment_composite-100000000.json
+[debug][4.21.11] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.21.12] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 156 ms -> logs\debug\20261221-162111.971-139-useritem_equipment_composite-100000000.json
+[debug][4.21.24] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_0759.bin.dz
+[debug][4.21.24] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_1008.bin.dz
+[debug][4.21.24] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_0759.g1m.dz
+[debug][4.21.25] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_0759.g1t.dz
+[debug][4.21.25] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_0759.bin.dz
+[debug][4.21.25] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/WM_1540.g1m.dz
+[debug][4.21.25] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/WT_1540.g1t.dz
+[debug][4.21.25] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/WM_1539.g1m.dz
+[debug][4.21.25] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/WT_1539.g1t.dz
+[debug][4.21.25] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_0762.g1m.dz
+[debug][4.21.25] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_0762.g1t.dz
+[debug][4.21.25] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_0762.bin.dz
+[debug][4.21.25] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_0762.bin.dz
+[debug][4.21.26] routes.js:958:20 - Req 10.0.0.10: /api/quest/get_quest_schedule.api
+[debug][4.21.26] debug_trace.js:359:16 - trace api quest_get_quest_schedule player 100000000: encrypted status 0, 0 reads, 0 writes, 0 notes, 59 ms -> logs\debug\20261221-162126.077-140-quest_get_quest_schedule-100000000.json
+[debug][4.21.26] routes.js:958:20 - Req 10.0.0.10: /api/presentbox/get_list.api
+[debug][4.21.26] debug_trace.js:359:16 - trace api presentbox_get_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 60 ms -> logs\debug\20261221-162126.229-141-presentbox_get_list-100000000.json
+[debug][4.21.26] routes.js:958:20 - Req 10.0.0.10: /api/coop/get_list.api
+[debug][4.21.26] debug_trace.js:359:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 84 ms -> logs\debug\20261221-162126.396-142-coop_get_list-100000000.json
+[debug][4.21.26] routes.js:958:20 - Req 10.0.0.10: /api/info/get_information_list.api
+[debug][4.21.26] debug_trace.js:359:16 - trace api info_get_information_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 46 ms -> logs\debug\20261221-162126.496-143-info_get_information_list-100000000.json
+[debug][4.21.52] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_0282.bin.dz
+[debug][4.21.53] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EV282_b.sbin
+[debug][4.22.03] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_0513.bin.dz
+[debug][4.22.03] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/WM_0729.g1m.dz
+[debug][4.22.03] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/WT_0729.g1t.dz
+[debug][4.22.03] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EV513_b.sbin
+[debug][4.22.27] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.22.27] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 167 ms -> logs\debug\20261221-162227.201-144-useritem_equipment_composite-100000000.json
+[debug][4.22.39] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.22.40] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 172 ms -> logs\debug\20261221-162239.869-145-useritem_equipment_composite-100000000.json
+[debug][4.22.50] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.22.50] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 182 ms -> logs\debug\20261221-162250.174-146-useritem_equipment_composite-100000000.json
+[debug][4.23.00] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.23.00] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 159 ms -> logs\debug\20261221-162300.301-147-useritem_equipment_composite-100000000.json
+[debug][4.23.16] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.23.16] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 177 ms -> logs\debug\20261221-162316.255-148-useritem_equipment_composite-100000000.json
+[debug][4.23.36] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.23.36] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 176 ms -> logs\debug\20261221-162336.625-149-useritem_equipment_composite-100000000.json
+[debug][4.23.47] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.23.47] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 181 ms -> logs\debug\20261221-162347.314-150-useritem_equipment_composite-100000000.json
+[debug][4.24.02] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.24.03] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 171 ms -> logs\debug\20261221-162402.877-151-useritem_equipment_composite-100000000.json
+[debug][4.24.20] routes.js:958:20 - Req 10.0.0.10: /api/useritem/equipment_composite.api
+[debug][4.24.20] debug_trace.js:359:16 - trace api useritem_equipment_composite player 100000000: encrypted status 0, 5 reads, 4 writes, 0 notes, 188 ms -> logs\debug\20261221-162420.276-152-useritem_equipment_composite-100000000.json
+[debug][4.24.37] routes.js:958:20 - Req 10.0.0.10: /api/quest/get_quest_schedule.api
+[debug][4.24.37] debug_trace.js:359:16 - trace api quest_get_quest_schedule player 100000000: encrypted status 0, 0 reads, 0 writes, 0 notes, 66 ms -> logs\debug\20261221-162437.793-153-quest_get_quest_schedule-100000000.json
+[debug][4.24.37] routes.js:958:20 - Req 10.0.0.10: /api/presentbox/get_list.api
+[debug][4.24.38] debug_trace.js:359:16 - trace api presentbox_get_list player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 44 ms -> logs\debug\20261221-162437.953-154-presentbox_get_list-100000000.json
+[debug][4.24.38] routes.js:958:20 - Req 10.0.0.10: /api/coop/get_list.api
+[debug][4.24.38] routes.js:958:20 - Req 10.0.0.10: /api/info/get_information_list.api
+[debug][4.24.38] debug_trace.js:359:16 - trace api coop_get_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 105 ms -> logs\debug\20261221-162438.120-155-coop_get_list-100000000.json
+[debug][4.24.38] debug_trace.js:359:16 - trace api info_get_information_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 47 ms -> logs\debug\20261221-162438.245-156-info_get_information_list-100000000.json
+[debug][4.24.48] routes.js:958:20 - Req 10.0.0.10: /api/info/get_information_list.api
+[debug][4.24.48] debug_trace.js:359:16 - trace api info_get_information_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 61 ms -> logs\debug\20261221-162448.125-157-info_get_information_list-100000000.json
+[debug][4.24.53] routes.js:958:20 - Req 10.0.0.10: /api/info/get_information_list.api
+[debug][4.24.53] debug_trace.js:359:16 - trace api info_get_information_list player 100000000: encrypted status 0, 2 reads, 0 writes, 0 notes, 49 ms -> logs\debug\20261221-162453.602-158-info_get_information_list-100000000.json
+[debug][4.24.54] routes.js:958:20 - Req 10.0.0.10: /api/info/get_information_detail.api
+[debug][4.24.54] debug_trace.js:359:16 - trace api info_get_information_detail player 100000000: encrypted status 0, 1 read, 0 writes, 0 notes, 43 ms -> logs\debug\20261221-162454.312-159-info_get_information_detail-100000000.json
+[debug][4.24.54] routes.js:958:20 - Req 10.0.0.10: /api/info/information_detail.html
+[debug][4.24.55] routes.js:958:20 - Req 10.0.0.10: /beta/report/context
+[debug][4.24.55] routes.js:958:20 - Req 10.0.0.10: /favicon.ico
+[debug][4.24.55] routes.js:958:20 - Req 10.0.0.10: /beta/report/player
+[debug][4.24.55] routes.js:958:20 - Req 10.0.0.10: /beta/report/status
+[debug][4.24.55] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_1000.bin.dz
+[debug][4.24.56] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_1000.g1m.dz
+[debug][4.24.56] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_1000.g1t.dz
+[debug][4.24.56] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_1000.bin.dz
+[debug][4.24.56] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EV1000_b.sbin
+[debug][4.25.15] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_0406.bin.dz
+[debug][4.25.15] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_0406.g1m.dz
+[debug][4.25.15] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_0406.g1t.dz
+[debug][4.25.15] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_0406.bin.dz
+[debug][4.25.16] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/WM_0421.g1m.dz
+[debug][4.25.16] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/WT_0421.g1t.dz
+[debug][4.25.16] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EV406_b.sbin
+[debug][4.25.54] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EV759_b.sbin
+[debug][4.26.04] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_0668.bin.dz
+[debug][4.26.04] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_0668.g1m.dz
+[debug][4.26.04] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_0668.g1t.dz
+[debug][4.26.04] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_0668.bin.dz
+[debug][4.26.04] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EV668_b.sbin
+[debug][4.26.14] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_0686.bin.dz
+[debug][4.26.14] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_0686.g1m.dz
+[debug][4.26.14] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_0686.g1t.dz
+[debug][4.26.15] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_0686.bin.dz
+[debug][4.26.15] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EV686_b.sbin
+[debug][4.26.44] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_0731.bin.dz
+[debug][4.26.44] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_0731.g1m.dz
+[debug][4.26.44] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_0731.g1t.dz
+[debug][4.26.44] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_0731.bin.dz
+[debug][4.26.44] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EV731_b.sbin
+[debug][4.26.54] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_0888.bin.dz
+[debug][4.26.54] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_0888.g1m.dz
+[debug][4.26.54] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_0888.g1t.dz
+[debug][4.26.54] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_0888.bin.dz
+[debug][4.26.55] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EV888_b.sbin
+[debug][4.27.43] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_1015.bin.dz
+[debug][4.27.43] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_1015.g1m.dz
+[debug][4.27.43] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_1015.g1t.dz
+[debug][4.27.43] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_1015.bin.dz
+[debug][4.27.43] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_1009.g1m.dz
+[debug][4.27.43] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_1009.g1t.dz
+[debug][4.27.43] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_1009.bin.dz
+[debug][4.27.44] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_1009.bin.dz
+[debug][4.27.44] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/WM_1568.g1m.dz
+[debug][4.27.44] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/WT_1568.g1t.dz
+[debug][4.27.44] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EV1009_b.sbin
+[debug][4.29.31] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_1016.bin.dz
+[debug][4.29.32] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_1016.g1m.dz
+[debug][4.29.32] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_1016.g1t.dz
+[debug][4.29.32] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_1016.bin.dz
+[debug][4.29.32] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_0955.g1m.dz
+[debug][4.29.32] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_0955.g1t.dz
+[debug][4.29.32] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_0955.bin.dz
+[debug][4.29.32] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_0955.bin.dz
+[debug][4.29.32] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EV955_b.sbin
+[debug][4.30.22] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_0869.bin.dz
+[debug][4.30.22] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_0869.g1m.dz
+[debug][4.30.22] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_0869.g1t.dz
+[debug][4.30.22] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_0869.bin.dz
+[debug][4.30.22] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_0351.g1m.dz
+[debug][4.30.22] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_0351.bin.dz
+[debug][4.30.22] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_0351.g1t.dz
+[debug][4.30.22] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_0351.bin.dz
+[debug][4.30.22] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/WM_0515.g1m.dz
+[debug][4.30.22] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/WT_0515.g1t.dz
+[debug][4.30.23] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EV351_b.sbin
+[debug][4.31.01] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EffAttachData_0736.bin.dz
+[debug][4.31.01] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CM_0736.g1m.dz
+[debug][4.31.01] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/CT_0736.g1t.dz
+[debug][4.31.01] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/MOT_0736.bin.dz
+[debug][4.31.01] routes.js:958:20 - Req 10.0.0.10: /resource/Android/0000/EV736_b.sbin
+[debug][4.31.37] routes.js:958:20 - Req 10.0.0.10: /beta/report/send
