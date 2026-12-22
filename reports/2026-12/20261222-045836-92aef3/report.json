@@ -1,0 +1,1162 @@
+{
+  "v": 1,
+  "sent_at": 1797915515172,
+  "title": "Formation?",
+  "description": "I can't find proof and the clipping in minimal in some spots but I'm pretty sure this is a wrong formation.",
+  "expected": "",
+  "steps": "",
+  "area": "other",
+  "problem": "other",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 500,
+    "name": "Glittering City of Gold"
+  },
+  "quest_id": 64375,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 563,
+    "party": [
+      {
+        "id": 83,
+        "name": "Noctis Lucis Caelum"
+      },
+      {
+        "id": 131,
+        "name": "Ignis Scientia"
+      },
+      {
+        "id": 8,
+        "name": "Hope Estheim"
+      }
+    ],
+    "open_quest": {
+      "quest_id": 64375,
+      "field_id": 500,
+      "difficulty_mode": 1
+    }
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 6"
+  },
+  "browser": {
+    "name": "Firefox",
+    "version": "162.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.1.0"
+    },
+    "server_version": "0.1.0",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.12"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 93,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 6",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 5",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "JP 1.82.0 Android client, update 5",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1797913046561,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 120
+    },
+    {
+      "t": 1797913064826,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 796
+    },
+    {
+      "t": 1797913065040,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 655
+    },
+    {
+      "t": 1797913065871,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 498,
+        "difficulty_mode": 1
+      },
+      "ms": 478,
+      "field": {
+        "id": 498,
+        "name": "Illusory Lighthouse"
+      }
+    },
+    {
+      "t": 1797913066457,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 498,
+        "difficulty_mode": 1
+      },
+      "ms": 266,
+      "field": {
+        "id": 498,
+        "name": "Illusory Lighthouse"
+      }
+    },
+    {
+      "t": 1797913076607,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 893
+    },
+    {
+      "t": 1797913076642,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2988
+    },
+    {
+      "t": 1797913239710,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 115
+    },
+    {
+      "t": 1797913241991,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 169
+    },
+    {
+      "t": 1797913249464,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63074,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 392,
+      "field": {
+        "id": 498,
+        "name": "Illusory Lighthouse"
+      }
+    },
+    {
+      "t": 1797913789275,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1539
+    },
+    {
+      "t": 1797913799900,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 64
+    },
+    {
+      "t": 1797913836884,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 764
+    },
+    {
+      "t": 1797913837373,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 397
+    },
+    {
+      "t": 1797913837901,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 498,
+        "difficulty_mode": 1
+      },
+      "ms": 379,
+      "field": {
+        "id": 498,
+        "name": "Illusory Lighthouse"
+      }
+    },
+    {
+      "t": 1797913838405,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 498,
+        "difficulty_mode": 1
+      },
+      "ms": 260,
+      "field": {
+        "id": 498,
+        "name": "Illusory Lighthouse"
+      }
+    },
+    {
+      "t": 1797913838756,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63199,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 392,
+      "field": {
+        "id": 498,
+        "name": "Illusory Lighthouse"
+      }
+    },
+    {
+      "t": 1797913839190,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 919
+    },
+    {
+      "t": 1797913844885,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 133
+    },
+    {
+      "t": 1797913850591,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 901
+    },
+    {
+      "t": 1797913850619,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1683
+    },
+    {
+      "t": 1797913855559,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 401
+    },
+    {
+      "t": 1797913861441,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 568
+    },
+    {
+      "t": 1797913864273,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 63
+    },
+    {
+      "t": 1797913864623,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 603
+    },
+    {
+      "t": 1797913865411,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1797913872859,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 500,
+        "difficulty_mode": 1
+      },
+      "ms": 385,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797913873309,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 500,
+        "difficulty_mode": 1
+      },
+      "ms": 234,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797913880554,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1797913961647,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 72
+    },
+    {
+      "t": 1797913967057,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 135
+    },
+    {
+      "t": 1797913970439,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64371,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 422,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797914098573,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1262
+    },
+    {
+      "t": 1797914109091,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 73
+    },
+    {
+      "t": 1797914123962,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 687
+    },
+    {
+      "t": 1797914124065,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 641
+    },
+    {
+      "t": 1797914178201,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1797914178294,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35,
+      "routine": true
+    },
+    {
+      "t": 1797914178376,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 226
+    },
+    {
+      "t": 1797914178966,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1797914179018,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1797914182559,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 500,
+        "difficulty_mode": 1
+      },
+      "ms": 333,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797914182953,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 500,
+        "difficulty_mode": 1
+      },
+      "ms": 248,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797914194555,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1797914212489,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 69
+    },
+    {
+      "t": 1797914215631,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 201
+    },
+    {
+      "t": 1797914219241,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64372,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 323,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797914464876,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 2
+      },
+      "ms": 61
+    },
+    {
+      "t": 1797914467690,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 624
+    },
+    {
+      "t": 1797914467794,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 594
+    },
+    {
+      "t": 1797914476772,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 142
+    },
+    {
+      "t": 1797914481061,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64372,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 348,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797914639163,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1010
+    },
+    {
+      "t": 1797914649721,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 122
+    },
+    {
+      "t": 1797914710006,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 759
+    },
+    {
+      "t": 1797914710088,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 744
+    },
+    {
+      "t": 1797914710885,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 500,
+        "difficulty_mode": 1
+      },
+      "ms": 405,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797914711431,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 500,
+        "difficulty_mode": 1
+      },
+      "ms": 273,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797914760032,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 99
+    },
+    {
+      "t": 1797914762020,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 274
+    },
+    {
+      "t": 1797914766296,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64373,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 441,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797914955990,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1003
+    },
+    {
+      "t": 1797914966519,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1797915038108,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 601
+    },
+    {
+      "t": 1797915038465,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 292
+    },
+    {
+      "t": 1797915038940,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 500,
+        "difficulty_mode": 1
+      },
+      "ms": 315,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797915039397,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 500,
+        "difficulty_mode": 1
+      },
+      "ms": 236,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797915053621,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64359,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 344,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797915054552,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 966
+    },
+    {
+      "t": 1797915094960,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 91
+    },
+    {
+      "t": 1797915097022,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 205
+    },
+    {
+      "t": 1797915103267,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64374,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 404,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797915248822,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1098
+    },
+    {
+      "t": 1797915259348,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 62
+    },
+    {
+      "t": 1797915287485,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 854
+    },
+    {
+      "t": 1797915287616,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 787
+    },
+    {
+      "t": 1797915294851,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64360,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 414,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    },
+    {
+      "t": 1797915295558,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1061
+    },
+    {
+      "t": 1797915309174,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 189
+    },
+    {
+      "t": 1797915312900,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64375,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 409,
+      "field": {
+        "id": 500,
+        "name": "Glittering City of Gold"
+      }
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.22-12.25.21PM-debug.log",
+    "bytes": 79807,
+    "cut": false
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20261222-045836-92aef3"
+}
