@@ -1,0 +1,1124 @@
+{
+  "v": 1,
+  "sent_at": 1797964330175,
+  "title": "Not getting rewards for finishing Ch1 in hard mode",
+  "description": "As title suggests, the rewards are not unlocking for clearing ch1 in hard mode. Player rewards for chapter rewards.",
+  "expected": "",
+  "steps": "",
+  "area": "quest_map",
+  "problem": "other",
+  "frequency": "once",
+  "error_code": 0,
+  "field": {
+    "id": 1,
+    "name": "Act 1 Ch. 1: Primus Island"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1797964119016,
+    "kind": "api",
+    "endpoint": "quest_get_field_reward",
+    "player_id": "100000000",
+    "status": 0,
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "field_group_id": 1
+    },
+    "ms": 101
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "SolaceIX",
+    "rank": 21,
+    "party": [
+      {
+        "id": 4,
+        "name": "Snow Villiers"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 6"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "eNEJXEIZ",
+    "tester": "solaceix",
+    "system": {
+      "platform": "linux",
+      "os": "#1 SMP PREEMPT_DYNAMIC Wed, 25 Nov 2026 03:14:17 +0000",
+      "os_release": "7.2.15-valve1-nofrl-1-neptune-72-g904927b2f2ed",
+      "arch": "x64",
+      "cpu": "AMD Custom APU 0932",
+      "cores": 8,
+      "memory_gb": 14,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.1.0"
+    },
+    "server_version": "0.1.0",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.12"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 337,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 6",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1797963713027,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 84
+    },
+    {
+      "t": 1797963715311,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1609,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 117,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797963735716,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 392
+    },
+    {
+      "t": 1797963740230,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1797963752276,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 294
+    },
+    {
+      "t": 1797963752396,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 210
+    },
+    {
+      "t": 1797963752675,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2,
+        "difficulty_mode": 2
+      },
+      "ms": 162,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797963752956,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2,
+        "difficulty_mode": 2
+      },
+      "ms": 49,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797963762099,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1655,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 113,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797963766055,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 399
+    },
+    {
+      "t": 1797963766656,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 201
+    },
+    {
+      "t": 1797963768221,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1797963774022,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 72
+    },
+    {
+      "t": 1797963776621,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1680,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 109,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797963790924,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 335
+    },
+    {
+      "t": 1797963795438,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1797963806555,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 210
+    },
+    {
+      "t": 1797963806622,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 187
+    },
+    {
+      "t": 1797963811495,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1656,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 101,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797963815270,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 397
+    },
+    {
+      "t": 1797963815917,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 194
+    },
+    {
+      "t": 1797963821223,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1797963821291,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1766,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 102,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797963822123,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 299
+    },
+    {
+      "t": 1797963829113,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 64
+    },
+    {
+      "t": 1797963830901,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1610,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 91,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797963845125,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 332
+    },
+    {
+      "t": 1797963849639,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1797963862503,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 196
+    },
+    {
+      "t": 1797963862565,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 187
+    },
+    {
+      "t": 1797963868534,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 69
+    },
+    {
+      "t": 1797963870331,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1611,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 101,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797963884450,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 341
+    },
+    {
+      "t": 1797963888963,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1797963901024,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 273
+    },
+    {
+      "t": 1797963901128,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 204
+    },
+    {
+      "t": 1797963926957,
+      "kind": "api",
+      "endpoint": "useritem_use_exp_item",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 11
+      },
+      "ms": 119
+    },
+    {
+      "t": 1797963940476,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1797963951715,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1710,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 90,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797963957139,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 378
+    },
+    {
+      "t": 1797963957815,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 239
+    },
+    {
+      "t": 1797963957884,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 207
+    },
+    {
+      "t": 1797963976517,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 65
+    },
+    {
+      "t": 1797963980065,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1735,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 116,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797963994109,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 413
+    },
+    {
+      "t": 1797963998619,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1797964009917,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 230
+    },
+    {
+      "t": 1797964010051,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 136
+    },
+    {
+      "t": 1797964026302,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1705,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 104,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797964030498,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 330
+    },
+    {
+      "t": 1797964031092,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 206
+    },
+    {
+      "t": 1797964031166,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 167
+    },
+    {
+      "t": 1797964039867,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 68
+    },
+    {
+      "t": 1797964048054,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1730,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 85,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797964068821,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 412
+    },
+    {
+      "t": 1797964073336,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1797964084116,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 240
+    },
+    {
+      "t": 1797964084194,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 196
+    },
+    {
+      "t": 1797964085027,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2,
+        "difficulty_mode": 2
+      },
+      "ms": 167,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797964085334,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2,
+        "difficulty_mode": 2
+      },
+      "ms": 51,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797964089667,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1706,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 101,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797964093552,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 315
+    },
+    {
+      "t": 1797964094190,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 286
+    },
+    {
+      "t": 1797964100220,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1797964103611,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1711,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 87,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1797964107504,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 380
+    },
+    {
+      "t": 1797964108158,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 197
+    },
+    {
+      "t": 1797964117083,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1797964119016,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 1
+      },
+      "ms": 101
+    },
+    {
+      "t": 1797964142582,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 2
+      },
+      "ms": 128,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1797964142710,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1797964142830,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 2
+      },
+      "ms": 47,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1797964181575,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1797964185063,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1797964185147,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32,
+      "routine": true
+    },
+    {
+      "t": 1797964185268,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 37
+    },
+    {
+      "t": 1797964185431,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1797964190749,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1797964192918,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 31
+    },
+    {
+      "t": 1797964197236,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.22-6.55.10AM-debug.log",
+    "bytes": 628444,
+    "cut": false
+  },
+  "reported_by": "solaceix",
+  "install_id": "eNEJXEIZ",
+  "report_id": "20261222-183211-706bcf"
+}
