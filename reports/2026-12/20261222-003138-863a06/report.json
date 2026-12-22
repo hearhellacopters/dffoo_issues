@@ -1,0 +1,1025 @@
+{
+  "v": 1,
+  "sent_at": 1797899497227,
+  "title": "Reset during weapon enhance",
+  "description": "When upgrading 4* weapon, enhance caused game to crash",
+  "expected": "Successful enhancement",
+  "steps": "Failed to replicate",
+  "area": "enhance",
+  "problem": "error_dialog",
+  "frequency": "once",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1797898795826,
+    "kind": "api",
+    "endpoint": "util_user_data",
+    "player_id": "100000000",
+    "status": 0,
+    "device_type": 2,
+    "ver": 1082000,
+    "ms": 242
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Flowey",
+    "rank": 130,
+    "party": [
+      {
+        "id": 22,
+        "name": "キング"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1082000,
+    "build": "JP 1.82.0 Android client, update 5"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.58",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "ppTxL07W",
+    "tester": "floweysmom",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "12th Gen Intel(R) Core(TM) i7-1250U",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.1.0"
+    },
+    "server_version": "0.1.0",
+    "game_version": "JP",
+    "mver": 82002000,
+    "patches": [
+      {
+        "name": "Default_JP_Patch",
+        "patch_version": "0.0.10"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 30,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "JP 1.82.0 Android client, update 5",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [4.19.38] useritem/equipment_composite: weapon 0 is not in the inventory.",
+      "[warn] [4.19.38] Player #100000000 refused with a message: The piece to enhance is not on this account. Nothing was enhanced."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797898381122,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 340
+    },
+    {
+      "t": 1797898387704,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 249
+    },
+    {
+      "t": 1797898396413,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 242
+    },
+    {
+      "t": 1797898402685,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 245
+    },
+    {
+      "t": 1797898408623,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 162
+    },
+    {
+      "t": 1797898415141,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 237
+    },
+    {
+      "t": 1797898421626,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 235
+    },
+    {
+      "t": 1797898427989,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 173
+    },
+    {
+      "t": 1797898433654,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 250
+    },
+    {
+      "t": 1797898440410,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 218
+    },
+    {
+      "t": 1797898448268,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 206
+    },
+    {
+      "t": 1797898453876,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 239
+    },
+    {
+      "t": 1797898459496,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 236
+    },
+    {
+      "t": 1797898465375,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 221
+    },
+    {
+      "t": 1797898471303,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 238
+    },
+    {
+      "t": 1797898476787,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3440,
+        "payment_type": 99
+      },
+      "ms": 245
+    },
+    {
+      "t": 1797898483323,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 105
+    },
+    {
+      "t": 1797898505932,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3464,
+        "payment_type": 99
+      },
+      "ms": 280
+    },
+    {
+      "t": 1797898517285,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3464,
+        "payment_type": 99
+      },
+      "ms": 239
+    },
+    {
+      "t": 1797898528177,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3464,
+        "payment_type": 99
+      },
+      "ms": 229
+    },
+    {
+      "t": 1797898536900,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3464,
+        "payment_type": 99
+      },
+      "ms": 253
+    },
+    {
+      "t": 1797898561360,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 342
+    },
+    {
+      "t": 1797898572095,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 210
+    },
+    {
+      "t": 1797898582765,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 213
+    },
+    {
+      "t": 1797898591696,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 99
+    },
+    {
+      "t": 1797898613074,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 1407
+    },
+    {
+      "t": 1797898613116,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 2096
+    },
+    {
+      "t": 1797898687308,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 174
+    },
+    {
+      "t": 1797898693535,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "mission_id": 1199,
+        "day_id": 0
+      },
+      "ms": 145
+    },
+    {
+      "t": 1797898693905,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "mission_id": 1224,
+        "day_id": 0
+      },
+      "ms": 149
+    },
+    {
+      "t": 1797898697714,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "mission_id": 1267,
+        "day_id": 0
+      },
+      "ms": 116
+    },
+    {
+      "t": 1797898698351,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "mission_id": 1323,
+        "day_id": 0
+      },
+      "ms": 124
+    },
+    {
+      "t": 1797898722996,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 210
+    },
+    {
+      "t": 1797898736838,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 180
+    },
+    {
+      "t": 1797898753272,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 168
+    },
+    {
+      "t": 1797898765372,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 160
+    },
+    {
+      "t": 1797898778495,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 2101,
+      "device_type": 2,
+      "ver": 1082000,
+      "error_mes": "The piece to enhance is not on this account.\nNothing was enhanced.",
+      "ms": 91
+    },
+    {
+      "t": 1797898785837,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 60
+    },
+    {
+      "t": 1797898786072,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 66
+    },
+    {
+      "t": 1797898786316,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 61
+    },
+    {
+      "t": 1797898795826,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 242
+    },
+    {
+      "t": 1797898796186,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 93
+    },
+    {
+      "t": 1797898796414,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 70
+    },
+    {
+      "t": 1797898796583,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 76
+    },
+    {
+      "t": 1797898796787,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 90
+    },
+    {
+      "t": 1797898797048,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 149
+    },
+    {
+      "t": 1797898798110,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 55
+    },
+    {
+      "t": 1797898798279,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 86
+    },
+    {
+      "t": 1797898798478,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 114
+    },
+    {
+      "t": 1797898798684,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 86
+    },
+    {
+      "t": 1797898798883,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 529,
+      "field": {
+        "id": 1,
+        "name": "1章 プリムス島"
+      }
+    },
+    {
+      "t": 1797898799586,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 1072
+    },
+    {
+      "t": 1797898800787,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 1037
+    },
+    {
+      "t": 1797898802573,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 183
+    },
+    {
+      "t": 1797898805859,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 84
+    },
+    {
+      "t": 1797898806054,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 83
+    },
+    {
+      "t": 1797898806253,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 150
+    },
+    {
+      "t": 1797898806397,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 99
+    },
+    {
+      "t": 1797898832004,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 168
+    },
+    {
+      "t": 1797898871970,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 164
+    },
+    {
+      "t": 1797898886077,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 78
+    },
+    {
+      "t": 1797898886229,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 65
+    },
+    {
+      "t": 1797898886396,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 89
+    },
+    {
+      "t": 1797898886496,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 49
+    },
+    {
+      "t": 1797898947200,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 175
+    },
+    {
+      "t": 1797898959869,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 177
+    },
+    {
+      "t": 1797898970174,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 190
+    },
+    {
+      "t": 1797898980301,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 165
+    },
+    {
+      "t": 1797898996255,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 181
+    },
+    {
+      "t": 1797899016624,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 182
+    },
+    {
+      "t": 1797899027314,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 186
+    },
+    {
+      "t": 1797899042877,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 179
+    },
+    {
+      "t": 1797899060276,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 196
+    },
+    {
+      "t": 1797899077793,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 72
+    },
+    {
+      "t": 1797899077952,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 49
+    },
+    {
+      "t": 1797899078120,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 125
+    },
+    {
+      "t": 1797899078229,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 66
+    },
+    {
+      "t": 1797899088125,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 66
+    },
+    {
+      "t": 1797899093602,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 52
+    },
+    {
+      "t": 1797899094312,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 46
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.21-4.01.42PM-debug.log",
+    "bytes": 64348,
+    "cut": false
+  },
+  "reported_by": "floweysmom",
+  "install_id": "ppTxL07W",
+  "report_id": "20261222-003138-863a06"
+}
