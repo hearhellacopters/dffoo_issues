@@ -1,0 +1,1203 @@
+{
+  "v": 1,
+  "sent_at": 1797935451020,
+  "title": "Missing Completion Status",
+  "description": "Upon you complete Act 3 Finale, Part 1 \"Thirst of Chaos\" including Lufenia and Shinryu fights, the game will not count the chapter as Completed. Only Cleared. Even if you begin Part 2.",
+  "expected": "",
+  "steps": "",
+  "area": "quest_map",
+  "problem": "missing",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 36,
+    "name": "Act 3 Finale"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1797935365902,
+    "kind": "api",
+    "endpoint": "quest_world",
+    "player_id": "100000000",
+    "status": 0,
+    "device_type": 2,
+    "ver": 1035001,
+    "ms": 226
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Aequilbria",
+    "rank": 1612,
+    "party": [
+      {
+        "id": 179,
+        "name": "Reks"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 5"
+  },
+  "browser": {
+    "name": "Brave",
+    "version": "159.0.0.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "4PyBcL2j",
+    "tester": "aequilbria",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "AMD Ryzen 3 5400U with Radeon Graphics",
+      "cores": 8,
+      "memory_gb": 7,
+      "node": "v24.22.1",
+      "packaged": true,
+      "server_version": "0.1.0"
+    },
+    "server_version": "0.1.0",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.11"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 422,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 5",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [10.58.19] information_detail: no page for info_id 93279, answered the placeholder. Expected <server>\\configs\\0000\\common\\notice\\93279.html"
+    ]
+  },
+  "trail": [
+    {
+      "t": 1797934158594,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 36,
+        "difficulty_mode": 2
+      },
+      "ms": 155,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934158902,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 36,
+        "difficulty_mode": 2
+      },
+      "ms": 82,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934165065,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 244
+    },
+    {
+      "t": 1797934165079,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 587
+    },
+    {
+      "t": 1797934169250,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 88
+    },
+    {
+      "t": 1797934173339,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72501,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 110,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934292344,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1003
+    },
+    {
+      "t": 1797934309127,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 236
+    },
+    {
+      "t": 1797934309190,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 203
+    },
+    {
+      "t": 1797934309637,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72636,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 120,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934309840,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 355
+    },
+    {
+      "t": 1797934315762,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1797934319264,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 36,
+        "difficulty_mode": 1
+      },
+      "ms": 141,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934319790,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 36,
+        "difficulty_mode": 1
+      },
+      "ms": 112,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934320082,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72636,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 110,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934320286,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 353
+    },
+    {
+      "t": 1797934320798,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72605,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 104,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934321003,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 310
+    },
+    {
+      "t": 1797934321388,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72604,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 105,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934321563,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 294
+    },
+    {
+      "t": 1797934338442,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 46
+    },
+    {
+      "t": 1797934340798,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 176
+    },
+    {
+      "t": 1797934343531,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72558,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 116,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934377377,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 352
+    },
+    {
+      "t": 1797934381895,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1797934392797,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 228
+    },
+    {
+      "t": 1797934393402,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1797934400263,
+      "kind": "api",
+      "endpoint": "quest_battle_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72956,
+        "difficulty_mode": 2
+      },
+      "ms": 106,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934437343,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 9,
+        "current_six_party_num": 0
+      },
+      "ms": 34
+    },
+    {
+      "t": 1797934438560,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 158
+    },
+    {
+      "t": 1797934441221,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72956,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 118,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934626071,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 432
+    },
+    {
+      "t": 1797934636616,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1797934649919,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 249
+    },
+    {
+      "t": 1797934649992,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 214
+    },
+    {
+      "t": 1797934650430,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 36,
+        "difficulty_mode": 2
+      },
+      "ms": 192,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934650839,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 36,
+        "difficulty_mode": 2
+      },
+      "ms": 95,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934656166,
+      "kind": "api",
+      "endpoint": "quest_battle_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72956,
+        "difficulty_mode": 2
+      },
+      "ms": 95,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934659135,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72576,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 107,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934659646,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 390
+    },
+    {
+      "t": 1797934684838,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 261
+    },
+    {
+      "t": 1797934684852,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 660
+    },
+    {
+      "t": 1797934690319,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 91
+    },
+    {
+      "t": 1797934698773,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 9,
+        "current_six_party_num": 0
+      },
+      "ms": 38
+    },
+    {
+      "t": 1797934727128,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 185
+    },
+    {
+      "t": 1797934731019,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72957,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 114,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797934775157,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 31
+    },
+    {
+      "t": 1797934777914,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 227
+    },
+    {
+      "t": 1797934778234,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1797934792045,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 9,
+        "current_six_party_num": 0
+      },
+      "ms": 40
+    },
+    {
+      "t": 1797934792761,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 69
+    },
+    {
+      "t": 1797934795175,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72957,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 111,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797935304860,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 742
+    },
+    {
+      "t": 1797935314167,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1797935324395,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 412
+    },
+    {
+      "t": 1797935324432,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 402
+    },
+    {
+      "t": 1797935325537,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 36,
+        "difficulty_mode": 2
+      },
+      "ms": 166,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797935325854,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 36,
+        "difficulty_mode": 2
+      },
+      "ms": 102,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797935326062,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72979,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 113,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797935326228,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 339
+    },
+    {
+      "t": 1797935330131,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 336
+    },
+    {
+      "t": 1797935330145,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 613
+    },
+    {
+      "t": 1797935332112,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 84
+    },
+    {
+      "t": 1797935340523,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 39
+    },
+    {
+      "t": 1797935342007,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 219
+    },
+    {
+      "t": 1797935345355,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1797935354090,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 36,
+        "difficulty_mode": 1
+      },
+      "ms": 194,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797935354705,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 36,
+        "difficulty_mode": 1
+      },
+      "ms": 81,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797935354910,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72604,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 108,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797935355217,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 338
+    },
+    {
+      "t": 1797935355729,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72605,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 103,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797935355918,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 289
+    },
+    {
+      "t": 1797935359282,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72606,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 114,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797935359464,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 299
+    },
+    {
+      "t": 1797935359911,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72607,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 105,
+      "field": {
+        "id": 36,
+        "name": "Act 3 Finale"
+      }
+    },
+    {
+      "t": 1797935360061,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 315
+    },
+    {
+      "t": 1797935361488,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1797935365902,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 226
+    },
+    {
+      "t": 1797935377558,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1797935448598,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.22-5.28.56AM-debug.log",
+    "bytes": 1048506,
+    "cut": true
+  },
+  "reported_by": "aequilbria",
+  "install_id": "4PyBcL2j",
+  "report_id": "20261222-103052-71fd62"
+}
