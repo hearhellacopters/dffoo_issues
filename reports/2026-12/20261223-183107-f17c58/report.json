@@ -1,0 +1,1165 @@
+{
+  "v": 1,
+  "sent_at": 1798050666297,
+  "title": "Trick or Treat Shop not Found",
+  "description": "When you buy stuff from Trick or Treat (1) Shops, and then do the Part 2 of event and try there, game says \"Shop not Found\".",
+  "expected": "",
+  "steps": "",
+  "area": "shop",
+  "problem": "missing",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 576,
+    "name": "Trick or Treat 2"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1798050600101,
+    "kind": "api",
+    "endpoint": "shop_purchase_equipment_shop_product",
+    "player_id": "100000000",
+    "status": 5001,
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "shop_type": 403,
+      "eqsi_id": 695986,
+      "count": 1
+    },
+    "ms": 51
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Aequilbria",
+    "rank": 1612,
+    "party": [
+      {
+        "id": 179,
+        "name": "Reks"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 7"
+  },
+  "browser": {
+    "name": "Brave",
+    "version": "159.0.0.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "4PyBcL2j",
+    "tester": "aequilbria",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "AMD Ryzen 3 5400U with Radeon Graphics",
+      "cores": 8,
+      "memory_gb": 7,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.1"
+    },
+    "server_version": "0.1.1",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.14"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 149,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 7",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 6",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 5",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [7.15.41] Account with player_id 100000001 has no basic info. Account wasn't created correctly.",
+      "[warn] [7.15.41] Read of user_data on player_id #100000001 which has no account.",
+      "[warn] [7.18.04] Account with player_id 100000001 has no basic info. Account wasn't created correctly.",
+      "[warn] [7.18.04] Read of user_data on player_id #100000001 which has no account.",
+      "[warn] [7.56.14] JSON API data did NOT pass validation.",
+      "[warn] [7.56.14] Requested URL: /api/shop/get_equipment_shop_products.api",
+      "[warn] [7.56.14] must have required property 'price'",
+      "[warn] [8.06.17] JSON API data did NOT pass validation.",
+      "[warn] [8.06.17] Requested URL: /api/shop/get_equipment_shop_products.api",
+      "[warn] [8.06.17] must have required property 'price'",
+      "[warn] [8.18.14] JSON API data did NOT pass validation.",
+      "[warn] [8.18.14] Requested URL: /api/shop/get_equipment_shop_products.api",
+      "[warn] [8.18.14] must have required property 'price'",
+      "[warn] [8.29.49] shop/purchase_equipment_shop_product: product 695982 is not listed.",
+      "[warn] [8.29.52] shop/purchase_equipment_shop_product: product 695982 is not listed.",
+      "[warn] [8.29.55] shop/purchase_equipment_shop_product: product 695984 is not listed.",
+      "[warn] [8.30.00] shop/purchase_equipment_shop_product: product 695986 is not listed.",
+      "[warn] [8.30.07] Account with player_id 100000001 has no basic info. Account wasn't created correctly.",
+      "[warn] [8.30.07] Read of user_data on player_id #100000001 which has no account."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798049891714,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 453,
+        "difficulty_mode": 1
+      },
+      "ms": 197,
+      "field": {
+        "id": 453,
+        "name": "Encountering the Dark Dragon: Pitch"
+      }
+    },
+    {
+      "t": 1798049891744,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 232
+    },
+    {
+      "t": 1798049892059,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 453,
+        "difficulty_mode": 1
+      },
+      "ms": 78,
+      "field": {
+        "id": 453,
+        "name": "Encountering the Dark Dragon: Pitch"
+      }
+    },
+    {
+      "t": 1798049893913,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798049894045,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 46
+    },
+    {
+      "t": 1798049901722,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 367
+    },
+    {
+      "t": 1798049902439,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798049907048,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 301
+    },
+    {
+      "t": 1798049907070,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 769
+    },
+    {
+      "t": 1798049910178,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 105
+    },
+    {
+      "t": 1798049936447,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 67
+    },
+    {
+      "t": 1798049936596,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42,
+      "routine": true
+    },
+    {
+      "t": 1798049936828,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 129
+    },
+    {
+      "t": 1798049937047,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798049937108,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798049937903,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798049938897,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798049958051,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798049958950,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 337
+    },
+    {
+      "t": 1798049959572,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798049964844,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 575,
+        "difficulty_mode": 1
+      },
+      "ms": 159,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798049965061,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 575,
+        "difficulty_mode": 1
+      },
+      "ms": 85,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798049973613,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 133
+    },
+    {
+      "t": 1798049975758,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31622,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 138,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798050000868,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 472
+    },
+    {
+      "t": 1798050011599,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1798050022967,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 355
+    },
+    {
+      "t": 1798050026330,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798050033622,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 98
+    },
+    {
+      "t": 1798050036073,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31623,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 161,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798050068126,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 407
+    },
+    {
+      "t": 1798050078661,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798050093273,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31623,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 161,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798050125990,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 406
+    },
+    {
+      "t": 1798050136446,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798050150866,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31623,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 170,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798050175446,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 456
+    },
+    {
+      "t": 1798050185698,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798050200223,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31623,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 137,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798050225925,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 475
+    },
+    {
+      "t": 1798050236171,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798050250815,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31623,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 174,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798050284704,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 453
+    },
+    {
+      "t": 1798050295251,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798050312665,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 301
+    },
+    {
+      "t": 1798050315732,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798050316244,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 575,
+        "difficulty_mode": 1
+      },
+      "ms": 149,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798050316550,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 575,
+        "difficulty_mode": 1
+      },
+      "ms": 90,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798050320850,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798050321015,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 51
+    },
+    {
+      "t": 1798050326722,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 192,
+        "eqsi_id": 986067,
+        "count": 1
+      },
+      "ms": 112
+    },
+    {
+      "t": 1798050330170,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 192,
+        "eqsi_id": 986068,
+        "count": 2
+      },
+      "ms": 143
+    },
+    {
+      "t": 1798050344617,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 192,
+        "eqsi_id": 986069,
+        "count": 6
+      },
+      "ms": 152
+    },
+    {
+      "t": 1798050373905,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 192,
+        "eqsi_id": 986070,
+        "count": 3
+      },
+      "ms": 105
+    },
+    {
+      "t": 1798050380451,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 192,
+        "eqsi_id": 986071,
+        "count": 3
+      },
+      "ms": 115
+    },
+    {
+      "t": 1798050394588,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 192,
+        "eqsi_id": 986072,
+        "count": 3
+      },
+      "ms": 81
+    },
+    {
+      "t": 1798050419290,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 535
+    },
+    {
+      "t": 1798050420052,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798050422316,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 576,
+        "difficulty_mode": 1
+      },
+      "ms": 144,
+      "field": {
+        "id": 576,
+        "name": "Trick or Treat 2"
+      }
+    },
+    {
+      "t": 1798050422514,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 576,
+        "difficulty_mode": 1
+      },
+      "ms": 88,
+      "field": {
+        "id": 576,
+        "name": "Trick or Treat 2"
+      }
+    },
+    {
+      "t": 1798050426429,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 123
+    },
+    {
+      "t": 1798050436984,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31624,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 170,
+      "field": {
+        "id": 576,
+        "name": "Trick or Treat 2"
+      }
+    },
+    {
+      "t": 1798050471640,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 465
+    },
+    {
+      "t": 1798050482442,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798050495357,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 280
+    },
+    {
+      "t": 1798050498323,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798050502264,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 102
+    },
+    {
+      "t": 1798050506608,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31625,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 141,
+      "field": {
+        "id": 576,
+        "name": "Trick or Treat 2"
+      }
+    },
+    {
+      "t": 1798050556989,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 400
+    },
+    {
+      "t": 1798050567265,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798050581567,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 344
+    },
+    {
+      "t": 1798050584641,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798050586361,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798050586452,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 73
+    },
+    {
+      "t": 1798050589633,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 5001,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 403,
+        "eqsi_id": 695982,
+        "count": 1
+      },
+      "ms": 53
+    },
+    {
+      "t": 1798050592420,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 5001,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 403,
+        "eqsi_id": 695982,
+        "count": 1
+      },
+      "ms": 54
+    },
+    {
+      "t": 1798050595698,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 5001,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 403,
+        "eqsi_id": 695984,
+        "count": 2
+      },
+      "ms": 86
+    },
+    {
+      "t": 1798050600101,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 5001,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 403,
+        "eqsi_id": 695986,
+        "count": 1
+      },
+      "ms": 51
+    },
+    {
+      "t": 1798050634187,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 361
+    },
+    {
+      "t": 1798050634960,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.23-6.02.24PM-debug.log",
+    "bytes": 1048521,
+    "cut": true
+  },
+  "reported_by": "aequilbria",
+  "install_id": "4PyBcL2j",
+  "report_id": "20261223-183107-f17c58"
+}
