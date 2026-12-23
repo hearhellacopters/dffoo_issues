@@ -1,0 +1,1076 @@
+{
+  "v": 1,
+  "sent_at": 1798067034363,
+  "title": "Lag when handing in panel missions",
+  "description": "When receiving rewards from panel missis, after chocomog runs in and the reward popup appears, the game freezes for maybe half a second, this happens every time.",
+  "expected": "",
+  "steps": "",
+  "area": "missions",
+  "problem": "visual",
+  "frequency": "",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000002",
+    "nickname": "Ihm",
+    "rank": 56,
+    "party": [
+      {
+        "id": 35,
+        "name": "Squall Leonhart"
+      },
+      {
+        "id": 74,
+        "name": "Quistis Trepe"
+      },
+      {
+        "id": 3,
+        "name": "Yuna"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 7"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "cIjnj5gr",
+    "tester": "ihm",
+    "system": {
+      "platform": "linux",
+      "os": "#56-Ubuntu SMP PREEMPT_DYNAMIC Mon Dec  7 15:38:14 UTC 2026",
+      "os_release": "7.0.0-56-generic",
+      "arch": "x64",
+      "cpu": "QEMU Virtual CPU version 2.5+",
+      "cores": 4,
+      "memory_gb": 3,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.1"
+    },
+    "server_version": "0.1.1",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.14"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": true
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 425,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 7",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 6",
+        "action": "allow"
+      },
+      {
+        "os": "iOS",
+        "label": "GL 1.35.1 iOS client, update 5",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [10.51.24] Connection from 192.168.1.116 failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout)."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798063939406,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1798064017238,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1605,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 48,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798064053939,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 357
+    },
+    {
+      "t": 1798064058483,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798064102145,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 141
+    },
+    {
+      "t": 1798064102233,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 80
+    },
+    {
+      "t": 1798064149442,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1798064190712,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1606,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 55,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798064208460,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 232
+    },
+    {
+      "t": 1798064212966,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798064263333,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 95
+    },
+    {
+      "t": 1798064263449,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798064263564,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2,
+        "difficulty_mode": 2
+      },
+      "ms": 69,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798064263800,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2,
+        "difficulty_mode": 2
+      },
+      "ms": 31,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798064270397,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1556,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 47,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798064279371,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 193
+    },
+    {
+      "t": 1798064279956,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 109
+    },
+    {
+      "t": 1798064280061,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798064301496,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798064303850,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1750,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 47,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798064321716,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 152
+    },
+    {
+      "t": 1798064326230,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798064387524,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 103
+    },
+    {
+      "t": 1798064387671,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798064410256,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798064412549,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1751,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 46,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798064430926,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 204
+    },
+    {
+      "t": 1798064435471,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798064491719,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 138
+    },
+    {
+      "t": 1798064491777,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 98
+    },
+    {
+      "t": 1798064496024,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1765,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 51,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798064496758,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 191
+    },
+    {
+      "t": 1798064502369,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798064502479,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000002",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13,
+      "routine": true
+    },
+    {
+      "t": 1798064502551,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 16
+    },
+    {
+      "t": 1798064502686,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798064506911,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798064512562,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798064515017,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 14
+    },
+    {
+      "t": 1798066204459,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798066268270,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1798066274615,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798066274716,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000002",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15,
+      "routine": true
+    },
+    {
+      "t": 1798066274809,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 17
+    },
+    {
+      "t": 1798066274881,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798066274932,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798066278306,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798066283898,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2936,
+        "payment_type": 99
+      },
+      "ms": 43
+    },
+    {
+      "t": 1798066325287,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2936,
+        "payment_type": 99
+      },
+      "ms": 44
+    },
+    {
+      "t": 1798066359801,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798066365980,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2940,
+        "payment_type": 8
+      },
+      "ms": 48
+    },
+    {
+      "t": 1798066399223,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2940,
+        "payment_type": 8
+      },
+      "ms": 43
+    },
+    {
+      "t": 1798066425827,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798066429115,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2936,
+        "payment_type": 99
+      },
+      "ms": 48
+    },
+    {
+      "t": 1798066461308,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2936,
+        "payment_type": 99
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798066501095,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2936,
+        "payment_type": 99
+      },
+      "ms": 44
+    },
+    {
+      "t": 1798066531520,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2936,
+        "payment_type": 99
+      },
+      "ms": 61
+    },
+    {
+      "t": 1798066569588,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798066573449,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798066573533,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000002",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15,
+      "routine": true
+    },
+    {
+      "t": 1798066573738,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 17
+    },
+    {
+      "t": 1798066573899,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798066573908,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798066600366,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 125
+      },
+      "ms": 49
+    },
+    {
+      "t": 1798066614406,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 163
+      },
+      "ms": 41
+    },
+    {
+      "t": 1798066662163,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 135
+    },
+    {
+      "t": 1798066662174,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 299
+    },
+    {
+      "t": 1798066665055,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "mission_id": 1057,
+        "day_id": 0
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798066667978,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1798066669475,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798066672531,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1798066680792,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798066689239,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798066689305,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000002",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13,
+      "routine": true
+    },
+    {
+      "t": 1798066689406,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 14
+    },
+    {
+      "t": 1798066689497,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798066689537,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798066690844,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798066692074,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 14
+    },
+    {
+      "t": 1798066728718,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 15
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.23-4.48.08PM-debug.log",
+    "bytes": 133542,
+    "cut": false
+  },
+  "reported_by": "ihm",
+  "install_id": "cIjnj5gr",
+  "report_id": "20261223-230354-098643"
+}
