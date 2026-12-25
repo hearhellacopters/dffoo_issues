@@ -1,0 +1,1055 @@
+{
+  "v": 1,
+  "sent_at": 1798226309075,
+  "title": "Rivalty Between Light and Dark Raids Unavailable",
+  "description": "When trying to choose the Rivalty Between Light and Dark - Raids , we get the \"no longer available\" pop-ups for all four. We can make them active but we cannot ever play them.",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "missing",
+  "frequency": "always",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000002",
+    "nickname": "Aequilbria",
+    "rank": 957,
+    "party": [
+      {
+        "id": 64,
+        "name": "Kain Highwind"
+      },
+      {
+        "id": 8,
+        "name": "Hope Estheim"
+      },
+      {
+        "id": 74,
+        "name": "Quistis Trepe"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Brave",
+    "version": "159.0.0.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "4PyBcL2j",
+    "tester": "aequilbria",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "AMD Ryzen 3 5400U with Radeon Graphics",
+      "cores": 8,
+      "memory_gb": 7,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.2"
+    },
+    "server_version": "0.1.2",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 2137,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 7",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 6",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 5",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798224699017,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 106
+    },
+    {
+      "t": 1798224723787,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 72
+    },
+    {
+      "t": 1798224724809,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 234
+    },
+    {
+      "t": 1798224732889,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 285
+    },
+    {
+      "t": 1798224732906,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 601
+    },
+    {
+      "t": 1798224736393,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 100
+    },
+    {
+      "t": 1798224768019,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 217
+    },
+    {
+      "t": 1798224769169,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 80959,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 163,
+      "field": {
+        "id": 1353,
+        "name": "Guardian Beasts of the Sky – Guard Scorpion Raid"
+      }
+    },
+    {
+      "t": 1798225369345,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 524
+    },
+    {
+      "t": 1798225379992,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1798225434679,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 297
+    },
+    {
+      "t": 1798225437536,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 119
+    },
+    {
+      "t": 1798225437894,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1353,
+        "difficulty_mode": 1
+      },
+      "ms": 151,
+      "field": {
+        "id": 1353,
+        "name": "Guardian Beasts of the Sky – Guard Scorpion Raid"
+      }
+    },
+    {
+      "t": 1798225438097,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1353,
+        "difficulty_mode": 1
+      },
+      "ms": 63,
+      "field": {
+        "id": 1353,
+        "name": "Guardian Beasts of the Sky – Guard Scorpion Raid"
+      }
+    },
+    {
+      "t": 1798225439882,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 354
+    },
+    {
+      "t": 1798225439930,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 583
+    },
+    {
+      "t": 1798225444081,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 102
+    },
+    {
+      "t": 1798225448707,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 286
+    },
+    {
+      "t": 1798225449120,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1798225452977,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 63
+    },
+    {
+      "t": 1798225454935,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1354,
+        "difficulty_mode": 1
+      },
+      "ms": 146,
+      "field": {
+        "id": 1354,
+        "name": "The Raging Bulls – Charge Bison Raid"
+      }
+    },
+    {
+      "t": 1798225455140,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1354,
+        "difficulty_mode": 1
+      },
+      "ms": 72,
+      "field": {
+        "id": 1354,
+        "name": "The Raging Bulls – Charge Bison Raid"
+      }
+    },
+    {
+      "t": 1798225462934,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 106
+    },
+    {
+      "t": 1798225465586,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81732,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 129,
+      "field": {
+        "id": 1354,
+        "name": "The Raging Bulls – Charge Bison Raid"
+      }
+    },
+    {
+      "t": 1798225504194,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 435
+    },
+    {
+      "t": 1798225514593,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798225533535,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 281
+    },
+    {
+      "t": 1798225536297,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 63
+    },
+    {
+      "t": 1798225545882,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 113
+    },
+    {
+      "t": 1798225547917,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81733,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 133,
+      "field": {
+        "id": 1354,
+        "name": "The Raging Bulls – Charge Bison Raid"
+      }
+    },
+    {
+      "t": 1798225603442,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 418
+    },
+    {
+      "t": 1798225613912,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798225636489,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 303
+    },
+    {
+      "t": 1798225639177,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 73
+    },
+    {
+      "t": 1798225643268,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 94
+    },
+    {
+      "t": 1798225645279,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81734,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 124,
+      "field": {
+        "id": 1354,
+        "name": "The Raging Bulls – Charge Bison Raid"
+      }
+    },
+    {
+      "t": 1798225707871,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 354
+    },
+    {
+      "t": 1798225718328,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798225743011,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 227
+    },
+    {
+      "t": 1798225745680,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1798225753144,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 90
+    },
+    {
+      "t": 1798225755486,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81735,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 139,
+      "field": {
+        "id": 1354,
+        "name": "The Raging Bulls – Charge Bison Raid"
+      }
+    },
+    {
+      "t": 1798225848930,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 420
+    },
+    {
+      "t": 1798225859489,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1798225883489,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 246
+    },
+    {
+      "t": 1798225886261,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 75
+    },
+    {
+      "t": 1798225886638,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1354,
+        "difficulty_mode": 1
+      },
+      "ms": 127,
+      "field": {
+        "id": 1354,
+        "name": "The Raging Bulls – Charge Bison Raid"
+      }
+    },
+    {
+      "t": 1798225886822,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1354,
+        "difficulty_mode": 1
+      },
+      "ms": 85,
+      "field": {
+        "id": 1354,
+        "name": "The Raging Bulls – Charge Bison Raid"
+      }
+    },
+    {
+      "t": 1798225902128,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 68
+    },
+    {
+      "t": 1798225937065,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 71
+    },
+    {
+      "t": 1798225941037,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 109
+    },
+    {
+      "t": 1798225946465,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81736,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 126,
+      "field": {
+        "id": 1354,
+        "name": "The Raging Bulls – Charge Bison Raid"
+      }
+    },
+    {
+      "t": 1798226039104,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 492
+    },
+    {
+      "t": 1798226049710,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1798226073406,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 309
+    },
+    {
+      "t": 1798226076300,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1798226091990,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 69
+    },
+    {
+      "t": 1798226102110,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 301
+    },
+    {
+      "t": 1798226102128,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 652
+    },
+    {
+      "t": 1798226107147,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 104
+    },
+    {
+      "t": 1798226108046,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 67
+    },
+    {
+      "t": 1798226118969,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1798226119087,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000002",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29,
+      "routine": true
+    },
+    {
+      "t": 1798226119217,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798226119397,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798226121067,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798226122383,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798226124022,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 65
+    },
+    {
+      "t": 1798226175436,
+      "kind": "api",
+      "endpoint": "useritem_equipment_generate",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "item_type": 1,
+        "item_id": 2812
+      },
+      "ms": 75
+    },
+    {
+      "t": 1798226185249,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 69
+    },
+    {
+      "t": 1798226191700,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 74,
+        "ins_weapon_id": 100031319,
+        "ins_guard_id": 100028427,
+        "ins_skin_id": 100029029,
+        "favorite_num": 0,
+        "weapon_skin_id": 2084,
+        "decoration_skin_id": -1
+      },
+      "ms": 78
+    },
+    {
+      "t": 1798226200997,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 75
+    },
+    {
+      "t": 1798226202645,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 261
+    },
+    {
+      "t": 1798226203130,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798226217005,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 61
+    },
+    {
+      "t": 1798226232979,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 69
+    },
+    {
+      "t": 1798226249148,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1798226264990,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 61
+    },
+    {
+      "t": 1798226281000,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 67
+    },
+    {
+      "t": 1798226297082,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 65
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.24-9.41.52AM-debug.log",
+    "bytes": 1048573,
+    "cut": true
+  },
+  "reported_by": "aequilbria",
+  "install_id": "4PyBcL2j",
+  "report_id": "20261225-191829-36de24"
+}
