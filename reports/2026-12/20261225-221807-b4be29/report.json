@@ -1,0 +1,1127 @@
+{
+  "v": 1,
+  "sent_at": 1798237086620,
+  "title": "Act 2 Finale, Part 2 \"Warriors of Light\" once again not complete",
+  "description": "I'm not sure but I've got the feeling that Act 2 Finale, Part 2 is bugged once again. It seems to think that all Player Missions must be completed for the \"Complete\" map; this is not intended behavior. In the live version of the game, you needed to clear only the map nodes on Normal and Hard Mode for a \"Complete\", not also to add the Player Missions on it.",
+  "expected": "",
+  "steps": "",
+  "area": "quest_map",
+  "problem": "missing",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 25,
+    "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000002",
+    "nickname": "Aequilbria",
+    "rank": 957,
+    "party": [
+      {
+        "id": 64,
+        "name": "Kain Highwind"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Brave",
+    "version": "159.0.0.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "4PyBcL2j",
+    "tester": "aequilbria",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "AMD Ryzen 3 5400U with Radeon Graphics",
+      "cores": 8,
+      "memory_gb": 7,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.2"
+    },
+    "server_version": "0.1.2",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 2316,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 7",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 6",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 5",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798235790052,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 69
+    },
+    {
+      "t": 1798235806988,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 9,
+        "current_six_party_num": 0
+      },
+      "ms": 63
+    },
+    {
+      "t": 1798235807907,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 96
+    },
+    {
+      "t": 1798235810058,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 47000,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 130,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798235837419,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 430
+    },
+    {
+      "t": 1798235842422,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798235855883,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 269
+    },
+    {
+      "t": 1798235856261,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1798235861270,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 46967,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 141,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236018540,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 419
+    },
+    {
+      "t": 1798236019376,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 280
+    },
+    {
+      "t": 1798236019722,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 118
+    },
+    {
+      "t": 1798236019853,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 25,
+        "difficulty_mode": 2
+      },
+      "ms": 178,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236020177,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 25,
+        "difficulty_mode": 2
+      },
+      "ms": 80,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236027962,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 101
+    },
+    {
+      "t": 1798236030438,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 47001,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 125,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236083771,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 429
+    },
+    {
+      "t": 1798236088602,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798236144497,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 304
+    },
+    {
+      "t": 1798236144851,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1798236149268,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 46968,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 127,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236308544,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 544
+    },
+    {
+      "t": 1798236309684,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 231
+    },
+    {
+      "t": 1798236309970,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 86
+    },
+    {
+      "t": 1798236310060,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 47458,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 168,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236310301,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 381
+    },
+    {
+      "t": 1798236362734,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 309
+    },
+    {
+      "t": 1798236365803,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 47002,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 144,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236504258,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 548
+    },
+    {
+      "t": 1798236514570,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 58
+    },
+    {
+      "t": 1798236527905,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 248
+    },
+    {
+      "t": 1798236528125,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 121
+    },
+    {
+      "t": 1798236528256,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 25,
+        "difficulty_mode": 2
+      },
+      "ms": 136,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236528520,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 25,
+        "difficulty_mode": 2
+      },
+      "ms": 85,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236534557,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 46969,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 142,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236647210,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 427
+    },
+    {
+      "t": 1798236648227,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 262
+    },
+    {
+      "t": 1798236648536,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 108
+    },
+    {
+      "t": 1798236649161,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1798236654375,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 51
+    },
+    {
+      "t": 1798236655190,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 227
+    },
+    {
+      "t": 1798236664822,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 74
+    },
+    {
+      "t": 1798236675473,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 63
+    },
+    {
+      "t": 1798236675671,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 91
+    },
+    {
+      "t": 1798236677822,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 47057,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 139,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236728827,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 428
+    },
+    {
+      "t": 1798236733425,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798236744597,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 272
+    },
+    {
+      "t": 1798236744942,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 104
+    },
+    {
+      "t": 1798236753092,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 97
+    },
+    {
+      "t": 1798236755441,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 47058,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 134,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236814630,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 396
+    },
+    {
+      "t": 1798236824886,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798236836346,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 261
+    },
+    {
+      "t": 1798236836480,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 196
+    },
+    {
+      "t": 1798236836852,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 25,
+        "difficulty_mode": 2
+      },
+      "ms": 127,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236837159,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 25,
+        "difficulty_mode": 2
+      },
+      "ms": 66,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236845351,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 46971,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 119,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236850781,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 370
+    },
+    {
+      "t": 1798236851502,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 230
+    },
+    {
+      "t": 1798236853696,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 63
+    },
+    {
+      "t": 1798236857635,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 47080,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 118,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236858366,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 341
+    },
+    {
+      "t": 1798236861586,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 233
+    },
+    {
+      "t": 1798236861602,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 525
+    },
+    {
+      "t": 1798236864684,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 89
+    },
+    {
+      "t": 1798236869257,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 220
+    },
+    {
+      "t": 1798236872039,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 57
+    },
+    {
+      "t": 1798236882325,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 25,
+        "difficulty_mode": 1
+      },
+      "ms": 111,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236882624,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 25,
+        "difficulty_mode": 1
+      },
+      "ms": 70,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236887779,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 58
+    },
+    {
+      "t": 1798236901241,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 25
+      },
+      "ms": 109
+    },
+    {
+      "t": 1798236903822,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1798236911591,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 245
+    },
+    {
+      "t": 1798236911606,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 509
+    },
+    {
+      "t": 1798236966594,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 95
+    },
+    {
+      "t": 1798236973630,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 46960,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 139,
+      "field": {
+        "id": 25,
+        "name": "Act 2 Finale、 Pt. 2: Warriors of Light"
+      }
+    },
+    {
+      "t": 1798236978062,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 320
+    },
+    {
+      "t": 1798236978780,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 221
+    },
+    {
+      "t": 1798236983771,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000002",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.24-9.41.52AM-debug.log",
+    "bytes": 1048542,
+    "cut": true
+  },
+  "reported_by": "aequilbria",
+  "install_id": "4PyBcL2j",
+  "report_id": "20261225-221807-b4be29"
+}
