@@ -1,0 +1,1095 @@
+{
+  "v": 1,
+  "sent_at": 1798214170572,
+  "title": "Mission Goals not set appropriately.",
+  "description": "The Mission to get 130,000 score in Reminiscence: Escalate EX is misconfigured as it's checking for 13,000 score. Same for the 185,000 score for Advent EX, but it's misconfigured to check for 850,000 score.",
+  "expected": "",
+  "steps": "",
+  "area": "missions",
+  "problem": "wrong_data",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 531,
+    "name": "Reminiscence: Escalate"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000001",
+    "nickname": "Yetti",
+    "rank": 140,
+    "party": [
+      {
+        "id": 150,
+        "name": "Queen"
+      },
+      {
+        "id": 4,
+        "name": "Snow Villiers"
+      },
+      {
+        "id": 78,
+        "name": "Machina Kunagiri"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Chrome",
+    "version": "159.0.0.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "zBEhAzdp",
+    "tester": "ficticiousyetti",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) Ultra 7 255HX",
+      "cores": 20,
+      "memory_gb": 15,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.2"
+    },
+    "server_version": "0.1.2",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.15"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 1956,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 7",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 6",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798212270520,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 172
+    },
+    {
+      "t": 1798212270752,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798212274174,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 533,
+        "difficulty_mode": 1
+      },
+      "ms": 89,
+      "field": {
+        "id": 533,
+        "name": "Reminiscence: Catharsis"
+      }
+    },
+    {
+      "t": 1798212274290,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 533,
+        "difficulty_mode": 1
+      },
+      "ms": 50,
+      "field": {
+        "id": 533,
+        "name": "Reminiscence: Catharsis"
+      }
+    },
+    {
+      "t": 1798212308676,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 9,
+        "current_six_party_num": 0
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798212309853,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1798212311989,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30346,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 80,
+      "field": {
+        "id": 533,
+        "name": "Reminiscence: Catharsis"
+      }
+    },
+    {
+      "t": 1798212352027,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 234
+    },
+    {
+      "t": 1798212356898,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798212367348,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 193
+    },
+    {
+      "t": 1798212368854,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798212374121,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798212376091,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30347,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 96,
+      "field": {
+        "id": 533,
+        "name": "Reminiscence: Catharsis"
+      }
+    },
+    {
+      "t": 1798212415890,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 237
+    },
+    {
+      "t": 1798212426415,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798212435869,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 168
+    },
+    {
+      "t": 1798212437460,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798212440804,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798212443071,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30348,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 101,
+      "field": {
+        "id": 533,
+        "name": "Reminiscence: Catharsis"
+      }
+    },
+    {
+      "t": 1798212490127,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 260
+    },
+    {
+      "t": 1798212500652,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798212752904,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 310
+    },
+    {
+      "t": 1798212754896,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798212755259,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 533,
+        "difficulty_mode": 1
+      },
+      "ms": 110,
+      "field": {
+        "id": 533,
+        "name": "Reminiscence: Catharsis"
+      }
+    },
+    {
+      "t": 1798212755408,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 533,
+        "difficulty_mode": 1
+      },
+      "ms": 65,
+      "field": {
+        "id": 533,
+        "name": "Reminiscence: Catharsis"
+      }
+    },
+    {
+      "t": 1798212760924,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 58
+    },
+    {
+      "t": 1798212763628,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30349,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 90,
+      "field": {
+        "id": 533,
+        "name": "Reminiscence: Catharsis"
+      }
+    },
+    {
+      "t": 1798212814289,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 264
+    },
+    {
+      "t": 1798212824818,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798212834472,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 261
+    },
+    {
+      "t": 1798212836076,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798212840624,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798212842801,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30350,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 125,
+      "field": {
+        "id": 533,
+        "name": "Reminiscence: Catharsis"
+      }
+    },
+    {
+      "t": 1798212908442,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 254
+    },
+    {
+      "t": 1798212918965,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798213272251,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 314
+    },
+    {
+      "t": 1798213274104,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798213274472,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 533,
+        "difficulty_mode": 1
+      },
+      "ms": 149,
+      "field": {
+        "id": 533,
+        "name": "Reminiscence: Catharsis"
+      }
+    },
+    {
+      "t": 1798213274637,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 533,
+        "difficulty_mode": 1
+      },
+      "ms": 88,
+      "field": {
+        "id": 533,
+        "name": "Reminiscence: Catharsis"
+      }
+    },
+    {
+      "t": 1798213280939,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1798213283968,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30351,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 117,
+      "field": {
+        "id": 533,
+        "name": "Reminiscence: Catharsis"
+      }
+    },
+    {
+      "t": 1798213404664,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 329
+    },
+    {
+      "t": 1798213415170,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798213498090,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 198
+    },
+    {
+      "t": 1798213499816,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798213501737,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 211
+    },
+    {
+      "t": 1798213502019,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798213506288,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 531,
+        "difficulty_mode": 1
+      },
+      "ms": 113,
+      "field": {
+        "id": 531,
+        "name": "Reminiscence: Escalate"
+      }
+    },
+    {
+      "t": 1798213506438,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 531,
+        "difficulty_mode": 1
+      },
+      "ms": 96,
+      "field": {
+        "id": 531,
+        "name": "Reminiscence: Escalate"
+      }
+    },
+    {
+      "t": 1798213520033,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 63
+    },
+    {
+      "t": 1798213533226,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 33
+    },
+    {
+      "t": 1798213534357,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30334,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 92,
+      "field": {
+        "id": 531,
+        "name": "Reminiscence: Escalate"
+      }
+    },
+    {
+      "t": 1798213589153,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 326
+    },
+    {
+      "t": 1798213599684,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798213691761,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 186
+    },
+    {
+      "t": 1798213693458,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798213698307,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798213701428,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 30335,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 99,
+      "field": {
+        "id": 531,
+        "name": "Reminiscence: Escalate"
+      }
+    },
+    {
+      "t": 1798213754839,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 235
+    },
+    {
+      "t": 1798213766039,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798213775946,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 195
+    },
+    {
+      "t": 1798213777549,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798213780968,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 182
+    },
+    {
+      "t": 1798213780984,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 364
+    },
+    {
+      "t": 1798213783173,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 77
+    },
+    {
+      "t": 1798213846591,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 163
+    },
+    {
+      "t": 1798213846805,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798213850900,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798213850983,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14,
+      "routine": true
+    },
+    {
+      "t": 1798213851049,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 17
+    },
+    {
+      "t": 1798213851118,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798213851167,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798213860419,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798213861465,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798214142296,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 235
+    },
+    {
+      "t": 1798214144103,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798214145451,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 181
+    },
+    {
+      "t": 1798214145700,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 65
+    },
+    {
+      "t": 1798214147891,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 182
+    },
+    {
+      "t": 1798214147899,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000001",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 380
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.24-10.26.07AM-debug.log",
+    "bytes": 1048470,
+    "cut": true
+  },
+  "reported_by": "ficticiousyetti",
+  "install_id": "zBEhAzdp",
+  "report_id": "20261225-155611-7bd23d"
+}
