@@ -1,0 +1,1201 @@
+{
+  "v": 1,
+  "sent_at": 1798197000123,
+  "title": "Unique weapon did not unlock character",
+  "description": "During a ticket draw on the ff7 banner, I drew a kadaj weapon and a vincent weapon for the first time. Kadaj's unlock screen popped, I received a rank up, then the game moved on. The next draw, I drew the same vincent weapon and unlocked vincent then. May have been a conflict with the rank up screen being prioritized over the unlocked character screen.",
+  "expected": "Vincent to be unlocked after the rank up screen popped.",
+  "steps": "",
+  "area": "draw",
+  "problem": "wrong_data",
+  "frequency": "once",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1798196690983,
+    "kind": "api",
+    "endpoint": "gacha_draw",
+    "player_id": "100000000",
+    "status": 0,
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "gacha_id": 2946,
+      "payment_type": 8
+    },
+    "ms": 52
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Warrior",
+    "rank": 122,
+    "party": [
+      {
+        "id": 78,
+        "name": "Machina Kunagiri"
+      },
+      {
+        "id": 163,
+        "name": "Cor Leonis"
+      },
+      {
+        "id": 180,
+        "name": "Iris Amicitia"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "sfHFNNLe",
+    "tester": "noobtree87",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "AMD Ryzen 7 5700X 8-Core Processor",
+      "cores": 16,
+      "memory_gb": 32,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.2"
+    },
+    "server_version": "0.1.2",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 71,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798196189957,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64932,
+        "party_num": 5,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 89,
+      "field": {
+        "id": 741,
+        "name": "World of Illusions Divine: Ifrit"
+      }
+    },
+    {
+      "t": 1798196239730,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 267
+    },
+    {
+      "t": 1798196265108,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64932,
+        "party_num": 5,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 91,
+      "field": {
+        "id": 741,
+        "name": "World of Illusions Divine: Ifrit"
+      }
+    },
+    {
+      "t": 1798196314073,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 287
+    },
+    {
+      "t": 1798196334144,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 226
+    },
+    {
+      "t": 1798196334256,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 141
+    },
+    {
+      "t": 1798196334491,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 741,
+        "difficulty_mode": 1
+      },
+      "ms": 98,
+      "field": {
+        "id": 741,
+        "name": "World of Illusions Divine: Ifrit"
+      }
+    },
+    {
+      "t": 1798196334679,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 741,
+        "difficulty_mode": 1
+      },
+      "ms": 44,
+      "field": {
+        "id": 741,
+        "name": "World of Illusions Divine: Ifrit"
+      }
+    },
+    {
+      "t": 1798196340500,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798196343217,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0,
+        "summon_id": 101,
+        "board_id": 101,
+        "board_num": 26
+      },
+      "ms": 71
+    },
+    {
+      "t": 1798196346168,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798196347476,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0,
+        "summon_id": 101,
+        "board_id": 101,
+        "board_num": 27
+      },
+      "ms": 77
+    },
+    {
+      "t": 1798196350290,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798196351975,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0,
+        "summon_id": 101,
+        "board_id": 101,
+        "board_num": 28
+      },
+      "ms": 61
+    },
+    {
+      "t": 1798196355423,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798196357022,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0,
+        "summon_id": 101,
+        "board_id": 101,
+        "board_num": 29
+      },
+      "ms": 74
+    },
+    {
+      "t": 1798196360006,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 17
+    },
+    {
+      "t": 1798196361441,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0,
+        "summon_id": 101,
+        "board_id": 101,
+        "board_num": 30
+      },
+      "ms": 68
+    },
+    {
+      "t": 1798196365930,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798196370717,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1030
+    },
+    {
+      "t": 1798196380788,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2972,
+        "payment_type": 99
+      },
+      "ms": 865
+    },
+    {
+      "t": 1798196387600,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2972,
+        "payment_type": 99
+      },
+      "ms": 73
+    },
+    {
+      "t": 1798196393583,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2972,
+        "payment_type": 99
+      },
+      "ms": 88
+    },
+    {
+      "t": 1798196399443,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2972,
+        "payment_type": 99
+      },
+      "ms": 66
+    },
+    {
+      "t": 1798196405422,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2972,
+        "payment_type": 99
+      },
+      "ms": 67
+    },
+    {
+      "t": 1798196411341,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2972,
+        "payment_type": 99
+      },
+      "ms": 83
+    },
+    {
+      "t": 1798196416549,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2972,
+        "payment_type": 99
+      },
+      "ms": 52
+    },
+    {
+      "t": 1798196422534,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2972,
+        "payment_type": 99
+      },
+      "ms": 71
+    },
+    {
+      "t": 1798196430490,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1798196433350,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1798196433671,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 49
+    },
+    {
+      "t": 1798196436881,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1675,
+        "eqsi_id": 504972,
+        "count": 1
+      },
+      "ms": 2349
+    },
+    {
+      "t": 1798196453287,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 91
+    },
+    {
+      "t": 1798196460735,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 67
+    },
+    {
+      "t": 1798196465134,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 83
+    },
+    {
+      "t": 1798196472464,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 85
+    },
+    {
+      "t": 1798196482665,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 58
+    },
+    {
+      "t": 1798196487504,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 84
+    },
+    {
+      "t": 1798196496170,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 66
+    },
+    {
+      "t": 1798196505640,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 62
+    },
+    {
+      "t": 1798196510413,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 79
+    },
+    {
+      "t": 1798196523337,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 107
+    },
+    {
+      "t": 1798196531894,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 75
+    },
+    {
+      "t": 1798196543197,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 68
+    },
+    {
+      "t": 1798196547990,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 76
+    },
+    {
+      "t": 1798196558463,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 69
+    },
+    {
+      "t": 1798196565102,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 67
+    },
+    {
+      "t": 1798196572844,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 83
+    },
+    {
+      "t": 1798196577515,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 77
+    },
+    {
+      "t": 1798196584268,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 86
+    },
+    {
+      "t": 1798196595556,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 76
+    },
+    {
+      "t": 1798196602544,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 68
+    },
+    {
+      "t": 1798196607475,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2970,
+        "payment_type": 8
+      },
+      "ms": 52
+    },
+    {
+      "t": 1798196613190,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1798196624321,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 525
+    },
+    {
+      "t": 1798196633844,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 85
+    },
+    {
+      "t": 1798196640374,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 85
+    },
+    {
+      "t": 1798196651786,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 56
+    },
+    {
+      "t": 1798196657180,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 61
+    },
+    {
+      "t": 1798196663715,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 59
+    },
+    {
+      "t": 1798196670481,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 59
+    },
+    {
+      "t": 1798196674872,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 89
+    },
+    {
+      "t": 1798196686351,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 55
+    },
+    {
+      "t": 1798196690983,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 52
+    },
+    {
+      "t": 1798196695534,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 52
+    },
+    {
+      "t": 1798196700034,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 66
+    },
+    {
+      "t": 1798196707458,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 57
+    },
+    {
+      "t": 1798196717406,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2946,
+        "payment_type": 8
+      },
+      "ms": 59
+    },
+    {
+      "t": 1798196724278,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798196726452,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 228
+    },
+    {
+      "t": 1798196726641,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 72
+    },
+    {
+      "t": 1798196726783,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 741,
+        "difficulty_mode": 1
+      },
+      "ms": 114,
+      "field": {
+        "id": 741,
+        "name": "World of Illusions Divine: Ifrit"
+      }
+    },
+    {
+      "t": 1798196726971,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 741,
+        "difficulty_mode": 1
+      },
+      "ms": 43,
+      "field": {
+        "id": 741,
+        "name": "World of Illusions Divine: Ifrit"
+      }
+    },
+    {
+      "t": 1798196733635,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798196733745,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20,
+      "routine": true
+    },
+    {
+      "t": 1798196733840,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798196734007,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798196735516,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798196736707,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798196742408,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.25-4.59.16AM-debug.log",
+    "bytes": 68415,
+    "cut": false
+  },
+  "reported_by": "noobtree87",
+  "install_id": "sfHFNNLe",
+  "report_id": "20261225-111006-8dc181"
+}
