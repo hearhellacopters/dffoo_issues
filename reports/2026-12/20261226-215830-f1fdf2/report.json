@@ -1,0 +1,1228 @@
+{
+  "v": 1,
+  "sent_at": 1798322308315,
+  "title": "Duplicate clear on new player",
+  "description": "Upon creating a new player, entire map was unlocked from previous character clearing map. That also meant quest triggers like enhancement were bugged and I had to revisit Home Screen multiple times for them to trigger",
+  "expected": "",
+  "steps": "",
+  "area": "quest_map",
+  "problem": "visual",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 1,
+    "name": "Act 1 Ch. 1: Primus Island"
+  },
+  "quest_id": 8,
+  "characters": [],
+  "moment": {
+    "t": 1798321639856,
+    "kind": "api",
+    "endpoint": "quest_world",
+    "player_id": "100000000",
+    "status": 0,
+    "trace": "20261227-084719.856-1062-quest_world-100000000.json",
+    "device_type": 1,
+    "ver": 1035001,
+    "ms": 289
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Knickel",
+    "rank": 10,
+    "party": [
+      {
+        "id": 1,
+        "name": "Cloud Strife"
+      },
+      {
+        "id": 11,
+        "name": "Y'shtola"
+      },
+      {
+        "id": 13,
+        "name": "Rem Tokimiya"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "iOS",
+    "ver": 1035001,
+    "build": "GL 1.35.1 iOS client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "",
+    "os": "iOS"
+  },
+  "server": {
+    "install_id": "NHJvdkrC",
+    "tester": "kniickel",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "AMD Ryzen 7 7700 8-Core Processor",
+      "cores": 16,
+      "memory_gb": 31,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.3"
+    },
+    "server_version": "0.1.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": false,
+      "iOS": true
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 766,
+    "builds": [
+      {
+        "os": "iOS",
+        "label": "GL 1.35.1 iOS client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [1.00.02] information_detail: no page for info_id 93279, answered the placeholder. Expected <server>\\configs\\0000\\common\\notice\\93279.html"
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798301008404,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030328.404-1003-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1608,
+        "party_num": 0,
+        "support_user_id": 900000014,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 71,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798301077977,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030437.977-1004-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 244
+    },
+    {
+      "t": 1798301091201,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030451.201-1005-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798301112088,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030512.088-1006-quest_world-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 147
+    },
+    {
+      "t": 1798301112242,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030512.242-1007-coop_get_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798301120049,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030520.049-1008-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798301124127,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030524.127-1009-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1557,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 64,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798301128270,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030528.270-1010-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 238
+    },
+    {
+      "t": 1798301128737,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030528.737-1011-quest_world-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 138
+    },
+    {
+      "t": 1798301128908,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030528.908-1012-coop_get_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798301141922,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030541.922-1013-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798301141958,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030541.958-1014-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 79
+    },
+    {
+      "t": 1798301146649,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030546.649-1015-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 29
+    },
+    {
+      "t": 1798301154228,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030554.228-1016-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798301154273,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030554.273-1017-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 75
+    },
+    {
+      "t": 1798301160334,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030600.334-1018-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798301171154,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030611.154-1019-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798301171196,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030611.196-1020-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 84
+    },
+    {
+      "t": 1798301181859,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030621.859-1021-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 33
+    },
+    {
+      "t": 1798301184300,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030624.300-1022-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798301189216,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030629.216-1023-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798301189254,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030629.254-1024-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 75
+    },
+    {
+      "t": 1798301198286,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030638.286-1025-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 45
+    },
+    {
+      "t": 1798301204541,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030644.541-1026-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798301204589,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030644.589-1027-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 75
+    },
+    {
+      "t": 1798301232401,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030712.401-1028-user_set_party_info-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798301236055,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030716.055-1029-friend_supporters-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798301238686,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030718.686-1030-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1753,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 68,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798301257189,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030737.189-1031-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 217
+    },
+    {
+      "t": 1798301261706,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030741.706-1032-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798301284019,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030804.019-1033-quest_world-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 138
+    },
+    {
+      "t": 1798301284230,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030804.230-1034-coop_get_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798301284279,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030804.279-1035-quest_field-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2,
+        "difficulty_mode": 1
+      },
+      "ms": 77,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798301284430,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030804.430-1036-quest_get_quest_condition-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2,
+        "difficulty_mode": 1
+      },
+      "ms": 39,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798301295708,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030815.708-1037-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1655,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 65,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798301312113,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030832.114-1038-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 203
+    },
+    {
+      "t": 1798301312499,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030832.499-1039-quest_world-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 134
+    },
+    {
+      "t": 1798301312708,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030832.708-1040-coop_get_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798301325176,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030845.176-1041-user_set_party_info-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798301326169,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030846.169-1042-friend_supporters-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798301328483,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030848.483-1043-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 1754,
+        "party_num": 0,
+        "support_user_id": 900000013,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 66,
+      "field": {
+        "id": 2,
+        "name": "Act 1 Ch. 2: Ruins of Deserta"
+      }
+    },
+    {
+      "t": 1798301350317,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030910.317-1044-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 248
+    },
+    {
+      "t": 1798301354818,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030914.818-1045-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798301369933,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-030929.933-1046-quest_world-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 139
+    },
+    {
+      "t": 1798321631810,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084711.810-1047-master_get_master-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798321632061,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084712.061-1048-master_get_master-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798321632145,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084712.145-1049-master_check_update_cdn-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798321638446,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084718.446-1050-util_user_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1798321638584,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084718.584-1051-useritem_get_equipment-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798321638655,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084718.656-1052-useritem_get_consume_item-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798321638719,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084718.719-1053-useritem_get_summon_beast-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798321638787,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084718.787-1054-useritem_get_passive_ability-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798321638884,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084718.884-1055-useritem_get_character-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798321639345,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084719.345-1056-user_get_party_info-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798321639405,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084719.405-1057-util_load_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798321639483,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084719.483-1058-useritem_get_stamp-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798321639555,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084719.555-1059-useritem_get_saying-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798321639625,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084719.625-1060-useritem_get_status_icon-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798321639689,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084719.689-1061-quest_field-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 73,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798321639856,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084719.856-1062-quest_world-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 289
+    },
+    {
+      "t": 1798321640291,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084720.291-1063-mission_get_mission-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 215
+    },
+    {
+      "t": 1798321641246,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084721.246-1064-login_login_check-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 51
+    },
+    {
+      "t": 1798321641904,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084721.904-1065-user_get_summonboard_condition-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798321642906,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084722.906-1066-quest_get_quest_schedule-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798321642968,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-084722.968-1067-payment_get_products-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 16,
+      "routine": true
+    },
+    {
+      "t": 1798321643018,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084723.018-1068-presentbox_get_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798321643085,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084723.085-1069-coop_get_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798321643139,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084723.139-1070-info_get_information_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798321685659,
+      "kind": "api",
+      "endpoint": "useritem_use_exp_item",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084805.659-1071-useritem_use_exp_item-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 1
+      },
+      "ms": 136
+    },
+    {
+      "t": 1798321712593,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084832.593-1072-gacha_get_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798321734870,
+      "kind": "api",
+      "endpoint": "gacha_get_contents",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-084854.870-1073-gacha_get_contents-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2972
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798321819408,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-085019.408-1074-quest_get_quest_schedule-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798321819468,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-085019.468-1075-payment_get_products-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 18,
+      "routine": true
+    },
+    {
+      "t": 1798321819539,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-085019.539-1076-presentbox_get_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 19
+    },
+    {
+      "t": 1798321819602,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-085019.602-1077-coop_get_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798321819654,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-085019.654-1078-info_get_information_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798321833510,
+      "kind": "api",
+      "endpoint": "mission_set_flg_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-085033.510-1079-mission_set_flg_mission-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "flg_id": 1
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798321834922,
+      "kind": "api",
+      "endpoint": "util_update_device_token",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-085034.922-1080-util_update_device_token-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798321841670,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-085041.670-1081-info_get_information_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798321842894,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-085042.894-1082-info_get_information_detail-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 18
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.26-8.12.39PM-debug.log",
+    "bytes": 788796,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 342925,
+    "raw_bytes": 7121148,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261227-030328.404-1003-quest_quest_start-100000000.json",
+      "20261227-030437.977-1004-quest_quest_end-100000000.json",
+      "20261227-030451.201-1005-util_save_client_data-100000000.json",
+      "20261227-030512.088-1006-quest_world-100000000.json",
+      "20261227-030512.242-1007-coop_get_list-100000000.json",
+      "20261227-030520.049-1008-util_save_client_data-100000000.json",
+      "20261227-030524.127-1009-quest_quest_start-100000000.json",
+      "20261227-030528.270-1010-quest_quest_end-100000000.json",
+      "20261227-030528.737-1011-quest_world-100000000.json",
+      "20261227-030528.908-1012-coop_get_list-100000000.json",
+      "20261227-030541.922-1013-shop_get_equipment_shop_list-100000000.json",
+      "20261227-030541.958-1014-shop_get_equipment_shop_products-100000000.json",
+      "20261227-030546.649-1015-shop_get_equipment_shop_products-100000000.json",
+      "20261227-030554.228-1016-shop_get_equipment_shop_list-100000000.json",
+      "20261227-030554.273-1017-shop_get_equipment_shop_products-100000000.json",
+      "20261227-030600.334-1018-shop_get_equipment_shop_products-100000000.json",
+      "20261227-030611.154-1019-shop_get_equipment_shop_list-100000000.json",
+      "20261227-030611.196-1020-shop_get_equipment_shop_products-100000000.json",
+      "20261227-030621.859-1021-shop_get_equipment_shop_products-100000000.json",
+      "20261227-030624.300-1022-util_save_client_data-100000000.json",
+      "20261227-030629.216-1023-shop_get_equipment_shop_list-100000000.json",
+      "20261227-030629.254-1024-shop_get_equipment_shop_products-100000000.json",
+      "20261227-030638.286-1025-shop_get_equipment_shop_products-100000000.json",
+      "20261227-030644.541-1026-shop_get_equipment_shop_list-100000000.json",
+      "20261227-030644.589-1027-shop_get_equipment_shop_products-100000000.json",
+      "20261227-030712.401-1028-user_set_party_info-100000000.json",
+      "20261227-030716.055-1029-friend_supporters-100000000.json",
+      "20261227-030718.686-1030-quest_quest_start-100000000.json",
+      "20261227-030737.189-1031-quest_quest_end-100000000.json",
+      "20261227-030741.706-1032-util_save_client_data-100000000.json",
+      "20261227-030804.019-1033-quest_world-100000000.json",
+      "20261227-030804.230-1034-coop_get_list-100000000.json",
+      "20261227-030804.279-1035-quest_field-100000000.json",
+      "20261227-030804.430-1036-quest_get_quest_condition-100000000.json",
+      "20261227-030815.708-1037-quest_quest_start-100000000.json",
+      "20261227-030832.114-1038-quest_quest_end-100000000.json",
+      "20261227-030832.499-1039-quest_world-100000000.json",
+      "20261227-030832.708-1040-coop_get_list-100000000.json",
+      "20261227-030845.176-1041-user_set_party_info-100000000.json",
+      "20261227-030846.169-1042-friend_supporters-100000000.json",
+      "20261227-030848.483-1043-quest_quest_start-100000000.json",
+      "20261227-030910.317-1044-quest_quest_end-100000000.json",
+      "20261227-030914.818-1045-util_save_client_data-100000000.json",
+      "20261227-030929.933-1046-quest_world-100000000.json",
+      "20261227-084711.810-1047-master_get_master-100000000.json",
+      "20261227-084712.061-1048-master_get_master-100000000.json",
+      "20261227-084712.145-1049-master_check_update_cdn-100000000.json",
+      "20261227-084718.446-1050-util_user_data-100000000.json",
+      "20261227-084718.584-1051-useritem_get_equipment-100000000.json",
+      "20261227-084718.656-1052-useritem_get_consume_item-100000000.json",
+      "20261227-084718.719-1053-useritem_get_summon_beast-100000000.json",
+      "20261227-084718.787-1054-useritem_get_passive_ability-100000000.json",
+      "20261227-084718.884-1055-useritem_get_character-100000000.json",
+      "20261227-084719.345-1056-user_get_party_info-100000000.json",
+      "20261227-084719.405-1057-util_load_client_data-100000000.json",
+      "20261227-084719.483-1058-useritem_get_stamp-100000000.json",
+      "20261227-084719.555-1059-useritem_get_saying-100000000.json",
+      "20261227-084719.625-1060-useritem_get_status_icon-100000000.json",
+      "20261227-084719.689-1061-quest_field-100000000.json",
+      "20261227-084719.856-1062-quest_world-100000000.json",
+      "20261227-084720.291-1063-mission_get_mission-100000000.json",
+      "20261227-084721.246-1064-login_login_check-100000000.json",
+      "20261227-084721.904-1065-user_get_summonboard_condition-100000000.json",
+      "20261227-084722.906-1066-quest_get_quest_schedule-100000000.json",
+      "20261227-084722.968-1067-payment_get_products-100000000.json",
+      "20261227-084723.018-1068-presentbox_get_list-100000000.json",
+      "20261227-084723.085-1069-coop_get_list-100000000.json",
+      "20261227-084723.139-1070-info_get_information_list-100000000.json",
+      "20261227-084805.659-1071-useritem_use_exp_item-100000000.json",
+      "20261227-084832.593-1072-gacha_get_list-100000000.json",
+      "20261227-084854.870-1073-gacha_get_contents-100000000.json",
+      "20261227-085019.408-1074-quest_get_quest_schedule-100000000.json",
+      "20261227-085019.468-1075-payment_get_products-100000000.json",
+      "20261227-085019.539-1076-presentbox_get_list-100000000.json",
+      "20261227-085019.602-1077-coop_get_list-100000000.json",
+      "20261227-085019.654-1078-info_get_information_list-100000000.json",
+      "20261227-085033.510-1079-mission_set_flg_mission-100000000.json",
+      "20261227-085034.922-1080-util_update_device_token-100000000.json",
+      "20261227-085041.670-1081-info_get_information_list-100000000.json",
+      "20261227-085042.894-1082-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "kniickel",
+  "install_id": "NHJvdkrC",
+  "report_id": "20261226-215830-f1fdf2"
+}
