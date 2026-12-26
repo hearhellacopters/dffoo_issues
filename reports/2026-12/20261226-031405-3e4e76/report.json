@@ -1,0 +1,1139 @@
+{
+  "v": 1,
+  "sent_at": 1798254842682,
+  "title": "Blue Guard token armor shop",
+  "description": "Go into the shop. Pick a character who does not have any armors yet. Buy the 5 token armor. Exit to home screen. Go back into shop. 20 token armor is available for purchase. If you press requirements it tells you that you need the passive to unlock the 20 token armor.",
+  "expected": "To have to go and upgrade the armor before unlock like with the purple token armor",
+  "steps": "",
+  "area": "shop",
+  "problem": "wrong_data",
+  "frequency": "always",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1798254222730,
+    "kind": "api",
+    "endpoint": "shop_get_equipment_shop_products",
+    "player_id": "100000000",
+    "status": 0,
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "shop_type": -1
+    },
+    "ms": 56
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Dezri",
+    "rank": 27,
+    "party": [
+      {
+        "id": 152,
+        "name": "Quina Quen"
+      },
+      {
+        "id": 9,
+        "name": "Tifa Lockhart"
+      },
+      {
+        "id": 178,
+        "name": "Rubicante"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "oFfxfZnB",
+    "tester": "dezri",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+      "cores": 12,
+      "memory_gb": 32,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.2"
+    },
+    "server_version": "0.1.2",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 2220,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798253108069,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 32
+    },
+    {
+      "t": 1798253122993,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 228,
+        "eqsi_id": 1100225,
+        "count": 1
+      },
+      "ms": 50
+    },
+    {
+      "t": 1798253133564,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 228,
+        "eqsi_id": 1100229,
+        "count": 1
+      },
+      "ms": 45
+    },
+    {
+      "t": 1798253143896,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 228,
+        "eqsi_id": 1100075,
+        "count": 1
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798253160310,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 228,
+        "eqsi_id": 1100096,
+        "count": 1
+      },
+      "ms": 48
+    },
+    {
+      "t": 1798253163364,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798253163448,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 51
+    },
+    {
+      "t": 1798253169541,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798253188493,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798253188555,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 65
+    },
+    {
+      "t": 1798253237857,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 39
+    },
+    {
+      "t": 1798253242591,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798253242672,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 183
+    },
+    {
+      "t": 1798253247040,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 110
+    },
+    {
+      "t": 1798253249520,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798253251585,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 116
+    },
+    {
+      "t": 1798253251814,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798253263387,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1740,
+        "difficulty_mode": 1
+      },
+      "ms": 75,
+      "field": {
+        "id": 1740,
+        "name": "Pursuit of Green Crystals"
+      }
+    },
+    {
+      "t": 1798253263517,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1740,
+        "difficulty_mode": 1
+      },
+      "ms": 27,
+      "field": {
+        "id": 1740,
+        "name": "Pursuit of Green Crystals"
+      }
+    },
+    {
+      "t": 1798253304288,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 178,
+        "ins_weapon_id": 100000910,
+        "ins_guard_id": 100000552,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 31
+    },
+    {
+      "t": 1798253313519,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 178,
+        "ins_weapon_id": 100000910,
+        "ins_guard_id": 100000703,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798253319667,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 178,
+        "ins_weapon_id": 100000910,
+        "ins_guard_id": 100000703,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798253331232,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 9,
+        "ins_weapon_id": 100000510,
+        "ins_guard_id": 100000715,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798253337662,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 9,
+        "ins_weapon_id": 100000510,
+        "ins_guard_id": 100000715,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 27
+    },
+    {
+      "t": 1798253357191,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 152,
+        "ins_weapon_id": 100000125,
+        "ins_guard_id": 100000727,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 32
+    },
+    {
+      "t": 1798253364806,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 152,
+        "ins_weapon_id": 100000125,
+        "ins_guard_id": 100000727,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 29
+    },
+    {
+      "t": 1798253371753,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798253376438,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 26188,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 66,
+      "field": {
+        "id": 1740,
+        "name": "Pursuit of Green Crystals"
+      }
+    },
+    {
+      "t": 1798253431446,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 217
+    },
+    {
+      "t": 1798253435962,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798253455986,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 121
+    },
+    {
+      "t": 1798253458224,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798253463458,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798253467048,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 26189,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 57,
+      "field": {
+        "id": 1740,
+        "name": "Pursuit of Green Crystals"
+      }
+    },
+    {
+      "t": 1798253511752,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 172
+    },
+    {
+      "t": 1798253516264,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798253527579,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 106
+    },
+    {
+      "t": 1798253529456,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798253535727,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798253539224,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 26190,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 54,
+      "field": {
+        "id": 1740,
+        "name": "Pursuit of Green Crystals"
+      }
+    },
+    {
+      "t": 1798253592754,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 154
+    },
+    {
+      "t": 1798253597272,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798253615989,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 117
+    },
+    {
+      "t": 1798253618213,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798253618918,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1740,
+        "difficulty_mode": 1
+      },
+      "ms": 63,
+      "field": {
+        "id": 1740,
+        "name": "Pursuit of Green Crystals"
+      }
+    },
+    {
+      "t": 1798253619037,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1740,
+        "difficulty_mode": 1
+      },
+      "ms": 29,
+      "field": {
+        "id": 1740,
+        "name": "Pursuit of Green Crystals"
+      }
+    },
+    {
+      "t": 1798253631303,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798253634779,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 26191,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 50,
+      "field": {
+        "id": 1740,
+        "name": "Pursuit of Green Crystals"
+      }
+    },
+    {
+      "t": 1798253690123,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 175
+    },
+    {
+      "t": 1798253694636,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798253772957,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 115
+    },
+    {
+      "t": 1798253774920,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798253780224,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798253783711,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 26192,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 46,
+      "field": {
+        "id": 1740,
+        "name": "Pursuit of Green Crystals"
+      }
+    },
+    {
+      "t": 1798253829193,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 165
+    },
+    {
+      "t": 1798253833707,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798253847443,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 152
+    },
+    {
+      "t": 1798253849310,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798253852623,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 114
+    },
+    {
+      "t": 1798253852634,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 244
+    },
+    {
+      "t": 1798253855244,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "mission_id": 1019,
+        "day_id": 0
+      },
+      "ms": 67
+    },
+    {
+      "t": 1798253860983,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798253861080,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 68
+    },
+    {
+      "t": 1798253868410,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 35
+    },
+    {
+      "t": 1798254077273,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2,
+        "eqsi_id": 84,
+        "count": 4
+      },
+      "ms": 50
+    },
+    {
+      "t": 1798254081102,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798254081154,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 60
+    },
+    {
+      "t": 1798254091123,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798254091247,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 63
+    },
+    {
+      "t": 1798254098012,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798254222665,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798254222730,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 56
+    },
+    {
+      "t": 1798254230310,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798254230389,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15,
+      "routine": true
+    },
+    {
+      "t": 1798254230475,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 19
+    },
+    {
+      "t": 1798254230557,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798254230603,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798254237656,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798254238837,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798254242182,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 18
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.24-8.25.28PM-debug.log",
+    "bytes": 1048528,
+    "cut": true
+  },
+  "reported_by": "dezri",
+  "install_id": "oFfxfZnB",
+  "report_id": "20261226-031405-3e4e76"
+}
