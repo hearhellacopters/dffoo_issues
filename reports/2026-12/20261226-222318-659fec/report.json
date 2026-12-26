@@ -1,0 +1,1296 @@
+{
+  "v": 1,
+  "sent_at": 1798323796916,
+  "title": "Creativescourcevoice failed",
+  "description": "When swapping apps from game when you return the sound will fail",
+  "expected": "",
+  "steps": "",
+  "area": "other",
+  "problem": "error_dialog",
+  "frequency": "sometimes",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000003",
+    "nickname": "ramza",
+    "rank": 803,
+    "party": [
+      {
+        "id": 125,
+        "name": "Ultimecia"
+      },
+      {
+        "id": 109,
+        "name": "Rinoa Heartilly"
+      },
+      {
+        "id": 26,
+        "name": "Terra Branford"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Chrome",
+    "version": "159.0.0.0",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "aXLruTNr",
+    "tester": "ramza9745",
+    "system": {
+      "platform": "linux",
+      "os": "#155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026",
+      "os_release": "6.8.0-155-generic",
+      "arch": "x64",
+      "cpu": "Intel(R) Celeron(R) CPU J3455 @ 1.50GHz",
+      "cores": 4,
+      "memory_gb": 4,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.3"
+    },
+    "server_version": "0.1.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": true,
+    "log_level": "debug",
+    "uptime_minutes": 914,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 7",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 6",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [10.12.57] Account with player_id 100000000 has no basic info. Account wasn't created correctly.",
+      "[warn] [10.12.57] Read of user_data on player_id #100000000 which has no account.",
+      "[warn] [10.12.57] Account with player_id 100000001 has no basic info. Account wasn't created correctly.",
+      "[warn] [10.12.57] Read of user_data on player_id #100000001 which has no account.",
+      "[warn] [10.12.57] Account with player_id 100000005 has no basic info. Account wasn't created correctly.",
+      "[warn] [10.12.57] Read of user_data on player_id #100000005 which has no account.",
+      "[warn] [10.12.57] Account with player_id 100000006 has no basic info. Account wasn't created correctly.",
+      "[warn] [10.12.57] Read of user_data on player_id #100000006 which has no account.",
+      "[warn] [10.14.19] Connection from <address> failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout).",
+      "[warn] [10.21.54] Account with player_id 100000000 has no basic info. Account wasn't created correctly.",
+      "[warn] [10.21.54] Read of user_data on player_id #100000000 which has no account.",
+      "[warn] [10.21.54] Account with player_id 100000001 has no basic info. Account wasn't created correctly.",
+      "[warn] [10.21.54] Read of user_data on player_id #100000001 which has no account.",
+      "[warn] [10.21.54] Account with player_id 100000005 has no basic info. Account wasn't created correctly.",
+      "[warn] [10.21.54] Read of user_data on player_id #100000005 which has no account.",
+      "[warn] [10.21.54] Account with player_id 100000006 has no basic info. Account wasn't created correctly.",
+      "[warn] [10.21.54] Read of user_data on player_id #100000006 which has no account.",
+      "[warn] [10.21.59] Account with player_id 100000000 has no basic info. Account wasn't created correctly.",
+      "[warn] [10.21.59] Read of user_data on player_id #100000000 which has no account.",
+      "[warn] [10.21.59] Account with player_id 100000001 has no basic info. Account wasn't created correctly.",
+      "[warn] [10.21.59] Read of user_data on player_id #100000001 which has no account.",
+      "[warn] [10.21.59] Account with player_id 100000005 has no basic info. Account wasn't created correctly.",
+      "[warn] [10.21.59] Read of user_data on player_id #100000005 which has no account.",
+      "[warn] [10.21.59] Account with player_id 100000006 has no basic info. Account wasn't created correctly.",
+      "[warn] [10.21.59] Read of user_data on player_id #100000006 which has no account."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798318135243,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-204855.244-408-quest_quest_start-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81861,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 388,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798319177452,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-210617.452-409-quest_quest_end-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1577
+    },
+    {
+      "t": 1798319188050,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-210628.050-410-util_save_client_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 168
+    },
+    {
+      "t": 1798319269324,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-210749.324-411-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 938
+    },
+    {
+      "t": 1798319273420,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-210753.420-412-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 165
+    },
+    {
+      "t": 1798319273746,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-210753.746-413-quest_field-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2047,
+        "difficulty_mode": 1
+      },
+      "ms": 542,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798319274638,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-210754.638-414-quest_get_quest_condition-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2047,
+        "difficulty_mode": 1
+      },
+      "ms": 228,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798319279291,
+      "kind": "api",
+      "endpoint": "quest_battle_info",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-210759.291-415-quest_battle_info-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81860,
+        "difficulty_mode": 1
+      },
+      "ms": 243,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798319459288,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-211059.288-416-user_set_party_info-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 1
+      },
+      "ms": 250
+    },
+    {
+      "t": 1798319523012,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-211203.012-417-friend_supporters-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 418
+    },
+    {
+      "t": 1798319528171,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-211208.172-418-quest_quest_start-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81860,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 371,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798319606566,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-211326.566-419-quest_quest_end-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1308
+    },
+    {
+      "t": 1798319617036,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-211337.036-420-util_save_client_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 109
+    },
+    {
+      "t": 1798319644895,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-211404.895-421-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 926
+    },
+    {
+      "t": 1798319648850,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-211408.850-422-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 162
+    },
+    {
+      "t": 1798319649220,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-211409.220-423-quest_field-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2047,
+        "difficulty_mode": 1
+      },
+      "ms": 479,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798319650020,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-211410.021-424-quest_get_quest_condition-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2047,
+        "difficulty_mode": 1
+      },
+      "ms": 214,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798320677027,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213117.027-425-master_get_master-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 138
+    },
+    {
+      "t": 1798320677321,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213117.321-426-master_get_master-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 134
+    },
+    {
+      "t": 1798320677651,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213117.651-427-master_check_update_cdn-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 167
+    },
+    {
+      "t": 1798320689240,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213129.241-428-util_user_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 505
+    },
+    {
+      "t": 1798320689925,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213129.925-429-useritem_get_equipment-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 178
+    },
+    {
+      "t": 1798320690702,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213130.702-430-useritem_get_consume_item-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 145
+    },
+    {
+      "t": 1798320691020,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213131.021-431-useritem_get_summon_beast-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 140
+    },
+    {
+      "t": 1798320691436,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213131.436-432-useritem_get_passive_ability-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 2428
+    },
+    {
+      "t": 1798320702186,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213142.187-433-useritem_get_character-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 258
+    },
+    {
+      "t": 1798320704360,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213144.361-434-user_get_party_info-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 138
+    },
+    {
+      "t": 1798320704675,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213144.676-435-util_load_client_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 86
+    },
+    {
+      "t": 1798320704946,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213144.946-436-useritem_get_stamp-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 123
+    },
+    {
+      "t": 1798320705301,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213145.301-437-useritem_get_saying-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 125
+    },
+    {
+      "t": 1798320705601,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213145.601-438-useritem_get_status_icon-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 130
+    },
+    {
+      "t": 1798320705910,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213145.911-439-quest_field-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 548,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798320707206,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213147.206-440-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 977
+    },
+    {
+      "t": 1798320709140,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213149.140-441-mission_get_mission-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1029
+    },
+    {
+      "t": 1798320714281,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213154.281-442-login_login_check-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 223
+    },
+    {
+      "t": 1798320715595,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213155.596-443-user_get_summonboard_condition-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 115
+    },
+    {
+      "t": 1798320717750,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213157.750-444-quest_get_quest_schedule-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 120
+    },
+    {
+      "t": 1798320718065,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "trace": "20261226-213158.065-445-payment_get_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 116,
+      "routine": true
+    },
+    {
+      "t": 1798320718386,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213158.386-446-presentbox_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 185
+    },
+    {
+      "t": 1798320719735,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213159.736-447-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 160
+    },
+    {
+      "t": 1798320719893,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-213159.895-448-info_get_information_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 92
+    },
+    {
+      "t": 1798321881277,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-215121.277-467-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 180
+    },
+    {
+      "t": 1798321881886,
+      "kind": "api",
+      "endpoint": "friend_following_users",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-215121.887-468-friend_following_users-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0
+      },
+      "ms": 195
+    },
+    {
+      "t": 1798321882078,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-215122.081-469-friend_friends-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 0
+      },
+      "ms": 123
+    },
+    {
+      "t": 1798321882080,
+      "kind": "api",
+      "endpoint": "friend_followers",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-215122.201-470-friend_followers-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0
+      },
+      "ms": 239
+    },
+    {
+      "t": 1798321887671,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-215127.671-471-util_user_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 403
+    },
+    {
+      "t": 1798321895816,
+      "kind": "api",
+      "endpoint": "util_set_support_chara",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-215135.816-472-util_set_support_chara-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 10,
+        "ins_weapon_id": 0,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 223
+    },
+    {
+      "t": 1798321899485,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-215139.486-473-util_user_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 476
+    },
+    {
+      "t": 1798321899716,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-215139.961-474-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 338
+    },
+    {
+      "t": 1798321986823,
+      "kind": "api",
+      "endpoint": "util_set_support_chara",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-215306.824-475-util_set_support_chara-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 40,
+        "ins_weapon_id": 100015014,
+        "ins_guard_id": 100005394,
+        "ins_skin_id": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 239
+    },
+    {
+      "t": 1798321990601,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-215310.601-476-util_user_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 488
+    },
+    {
+      "t": 1798321990835,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-215311.089-477-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 354
+    },
+    {
+      "t": 1798322593157,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220313.158-478-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1146
+    },
+    {
+      "t": 1798322597542,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220317.542-479-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 131
+    },
+    {
+      "t": 1798322599956,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220319.956-480-quest_get_event_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 809
+    },
+    {
+      "t": 1798322602038,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220322.038-481-shop_get_equipment_shop_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 132
+    },
+    {
+      "t": 1798322606236,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220326.237-482-quest_field-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2047,
+        "difficulty_mode": 1
+      },
+      "ms": 509,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798322607656,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220327.656-483-quest_get_quest_condition-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2047,
+        "difficulty_mode": 1
+      },
+      "ms": 298,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798322611841,
+      "kind": "api",
+      "endpoint": "quest_battle_info",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220331.841-484-quest_battle_info-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81863,
+        "difficulty_mode": 1
+      },
+      "ms": 426,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798322629322,
+      "kind": "api",
+      "endpoint": "quest_battle_info",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220349.322-485-quest_battle_info-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81863,
+        "difficulty_mode": 1
+      },
+      "ms": 271,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798322646876,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220406.876-486-user_set_party_info-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 1
+      },
+      "ms": 197
+    },
+    {
+      "t": 1798322648076,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220408.077-487-friend_supporters-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 448
+    },
+    {
+      "t": 1798322657876,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220417.876-488-quest_quest_start-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81863,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 455,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798322885182,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220805.182-489-quest_quest_end-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1632
+    },
+    {
+      "t": 1798322955256,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220915.256-490-mission_get_mission-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 847
+    },
+    {
+      "t": 1798322957353,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220917.353-491-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1115
+    },
+    {
+      "t": 1798322961662,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220921.663-492-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 143
+    },
+    {
+      "t": 1798322962023,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220922.023-493-quest_field-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2047,
+        "difficulty_mode": 1
+      },
+      "ms": 475,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798322963072,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220923.072-494-quest_get_quest_condition-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2047,
+        "difficulty_mode": 1
+      },
+      "ms": 253,
+      "field": {
+        "id": 2047,
+        "name": "Mission Quests – Autumn Campaign"
+      }
+    },
+    {
+      "t": 1798322989122,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220949.123-495-quest_get_quest_schedule-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 126
+    },
+    {
+      "t": 1798322989502,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "trace": "20261226-220949.502-496-payment_get_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 148,
+      "routine": true
+    },
+    {
+      "t": 1798322989802,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220949.802-497-presentbox_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 193
+    },
+    {
+      "t": 1798322990747,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220950.748-498-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 151
+    },
+    {
+      "t": 1798322990912,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220950.912-499-info_get_information_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 95
+    },
+    {
+      "t": 1798322999202,
+      "kind": "api",
+      "endpoint": "mission_set_flg_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-220959.202-500-mission_set_flg_mission-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "flg_id": 1
+      },
+      "ms": 149
+    },
+    {
+      "t": 1798323025279,
+      "kind": "api",
+      "endpoint": "util_update_device_token",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-221025.279-501-util_update_device_token-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 116
+    },
+    {
+      "t": 1798323174384,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-221254.385-502-info_get_information_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 163
+    },
+    {
+      "t": 1798323175965,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-221255.966-503-info_get_information_detail-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 140
+    },
+    {
+      "t": 1798323711986,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-222151.986-546-info_get_information_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 133
+    },
+    {
+      "t": 1798323713393,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261226-222153.393-547-info_get_information_detail-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 116
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg",
+    "screenshot-2.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.26-7.09.12AM-debug.log",
+    "bytes": 505743,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 451274,
+    "raw_bytes": 7182000,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261226-204855.244-408-quest_quest_start-100000003.json",
+      "20261226-210617.452-409-quest_quest_end-100000003.json",
+      "20261226-210628.050-410-util_save_client_data-100000003.json",
+      "20261226-210749.324-411-quest_world-100000003.json",
+      "20261226-210753.420-412-coop_get_list-100000003.json",
+      "20261226-210753.746-413-quest_field-100000003.json",
+      "20261226-210754.638-414-quest_get_quest_condition-100000003.json",
+      "20261226-210759.291-415-quest_battle_info-100000003.json",
+      "20261226-211059.288-416-user_set_party_info-100000003.json",
+      "20261226-211203.012-417-friend_supporters-100000003.json",
+      "20261226-211208.172-418-quest_quest_start-100000003.json",
+      "20261226-211326.566-419-quest_quest_end-100000003.json",
+      "20261226-211337.036-420-util_save_client_data-100000003.json",
+      "20261226-211404.895-421-quest_world-100000003.json",
+      "20261226-211408.850-422-coop_get_list-100000003.json",
+      "20261226-211409.220-423-quest_field-100000003.json",
+      "20261226-211410.021-424-quest_get_quest_condition-100000003.json",
+      "20261226-213117.027-425-master_get_master-100000003.json",
+      "20261226-213117.321-426-master_get_master-100000003.json",
+      "20261226-213117.651-427-master_check_update_cdn-100000003.json",
+      "20261226-213129.241-428-util_user_data-100000003.json",
+      "20261226-213129.925-429-useritem_get_equipment-100000003.json",
+      "20261226-213130.702-430-useritem_get_consume_item-100000003.json",
+      "20261226-213131.021-431-useritem_get_summon_beast-100000003.json",
+      "20261226-213131.436-432-useritem_get_passive_ability-100000003.json",
+      "20261226-213142.187-433-useritem_get_character-100000003.json",
+      "20261226-213144.361-434-user_get_party_info-100000003.json",
+      "20261226-213144.676-435-util_load_client_data-100000003.json",
+      "20261226-213144.946-436-useritem_get_stamp-100000003.json",
+      "20261226-213145.301-437-useritem_get_saying-100000003.json",
+      "20261226-213145.601-438-useritem_get_status_icon-100000003.json",
+      "20261226-213145.911-439-quest_field-100000003.json",
+      "20261226-213147.206-440-quest_world-100000003.json",
+      "20261226-213149.140-441-mission_get_mission-100000003.json",
+      "20261226-213154.281-442-login_login_check-100000003.json",
+      "20261226-213155.596-443-user_get_summonboard_condition-100000003.json",
+      "20261226-213157.750-444-quest_get_quest_schedule-100000003.json",
+      "20261226-213158.065-445-payment_get_products-100000003.json",
+      "20261226-213158.386-446-presentbox_get_list-100000003.json",
+      "20261226-213159.736-447-coop_get_list-100000003.json",
+      "20261226-213159.895-448-info_get_information_list-100000003.json",
+      "20261226-215121.277-467-coop_get_list-100000003.json",
+      "20261226-215121.887-468-friend_following_users-100000003.json",
+      "20261226-215122.081-469-friend_friends-100000003.json",
+      "20261226-215122.201-470-friend_followers-100000003.json",
+      "20261226-215127.671-471-util_user_data-100000003.json",
+      "20261226-215135.816-472-util_set_support_chara-100000003.json",
+      "20261226-215139.486-473-util_user_data-100000003.json",
+      "20261226-215139.961-474-coop_get_list-100000003.json",
+      "20261226-215306.824-475-util_set_support_chara-100000003.json",
+      "20261226-215310.601-476-util_user_data-100000003.json",
+      "20261226-215311.089-477-coop_get_list-100000003.json",
+      "20261226-220313.158-478-quest_world-100000003.json",
+      "20261226-220317.542-479-coop_get_list-100000003.json",
+      "20261226-220319.956-480-quest_get_event_list-100000003.json",
+      "20261226-220322.038-481-shop_get_equipment_shop_list-100000003.json",
+      "20261226-220326.237-482-quest_field-100000003.json",
+      "20261226-220327.656-483-quest_get_quest_condition-100000003.json",
+      "20261226-220331.841-484-quest_battle_info-100000003.json",
+      "20261226-220349.322-485-quest_battle_info-100000003.json",
+      "20261226-220406.876-486-user_set_party_info-100000003.json",
+      "20261226-220408.077-487-friend_supporters-100000003.json",
+      "20261226-220417.876-488-quest_quest_start-100000003.json",
+      "20261226-220805.182-489-quest_quest_end-100000003.json",
+      "20261226-220915.256-490-mission_get_mission-100000003.json",
+      "20261226-220917.353-491-quest_world-100000003.json",
+      "20261226-220921.663-492-coop_get_list-100000003.json",
+      "20261226-220922.023-493-quest_field-100000003.json",
+      "20261226-220923.072-494-quest_get_quest_condition-100000003.json",
+      "20261226-220949.123-495-quest_get_quest_schedule-100000003.json",
+      "20261226-220949.502-496-payment_get_products-100000003.json",
+      "20261226-220949.802-497-presentbox_get_list-100000003.json",
+      "20261226-220950.748-498-coop_get_list-100000003.json",
+      "20261226-220950.912-499-info_get_information_list-100000003.json",
+      "20261226-220959.202-500-mission_set_flg_mission-100000003.json",
+      "20261226-221025.279-501-util_update_device_token-100000003.json",
+      "20261226-221254.385-502-info_get_information_list-100000003.json",
+      "20261226-221255.966-503-info_get_information_detail-100000003.json",
+      "20261226-222151.986-546-info_get_information_list-100000003.json",
+      "20261226-222153.393-547-info_get_information_detail-100000003.json"
+    ]
+  },
+  "reported_by": "ramza9745",
+  "install_id": "aXLruTNr",
+  "report_id": "20261226-222318-659fec"
+}
