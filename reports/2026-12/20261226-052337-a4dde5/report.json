@@ -1,0 +1,1243 @@
+{
+  "v": 1,
+  "sent_at": 1798262616517,
+  "title": "Guy LC",
+  "description": "Guys LC does not complete if done on hard. Went back to normal and the last quest showed cleared. Completed, but no rewards. It says I'm at 13/19 player missions.",
+  "expected": "",
+  "steps": "",
+  "area": "other",
+  "problem": "missing",
+  "frequency": "once",
+  "error_code": 0,
+  "field": {
+    "id": 297,
+    "name": "Lost Chapter: Gentle Giant"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Jaxxonus",
+    "rank": 70,
+    "party": [
+      {
+        "id": 91,
+        "name": "Agrias Oaks"
+      },
+      {
+        "id": 69,
+        "name": "Edgar Roni Figaro"
+      },
+      {
+        "id": 16,
+        "name": "Guy"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "CBy4EpB1",
+    "tester": "jaxxonus",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-14700KF",
+      "cores": 28,
+      "memory_gb": 32,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.3"
+    },
+    "server_version": "0.1.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": true,
+    "log_level": "debug",
+    "uptime_minutes": 344,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [11.21.42] Connection from <address> failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout)."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798261333665,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-230213.665-1240-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 234
+    },
+    {
+      "t": 1798261336621,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-230216.621-1241-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 193
+    },
+    {
+      "t": 1798261336632,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-230216.814-1242-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 341
+    },
+    {
+      "t": 1798261338713,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-230218.714-1243-mission_get_mission_reward-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "mission_id": 40841,
+        "day_id": 0
+      },
+      "ms": 51
+    },
+    {
+      "t": 1798261377471,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-230257.471-1244-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 61
+    },
+    {
+      "t": 1798261381277,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-230301.277-1245-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 62847,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 73,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798261495158,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-230455.158-1246-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 46
+    },
+    {
+      "t": 1798261497543,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-230457.543-1247-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 149
+    },
+    {
+      "t": 1798261497797,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-230457.798-1248-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798261528697,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-230528.697-1249-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1798261531474,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-230531.474-1250-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 62847,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 75,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798261824425,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231024.425-1251-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 243
+    },
+    {
+      "t": 1798261834929,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231034.929-1252-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798261844482,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231044.482-1253-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 180
+    },
+    {
+      "t": 1798261844594,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231044.662-1254-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 92
+    },
+    {
+      "t": 1798261844841,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231044.841-1255-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 297,
+        "difficulty_mode": 2
+      },
+      "ms": 90,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798261845051,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231045.051-1256-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 297,
+        "difficulty_mode": 2
+      },
+      "ms": 45,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798261845198,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231045.198-1257-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 62844,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 73,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798261845318,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231045.318-1258-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 214
+    },
+    {
+      "t": 1798261849341,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231049.341-1259-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 167
+    },
+    {
+      "t": 1798261849360,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231049.508-1260-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 707
+    },
+    {
+      "t": 1798261851555,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231051.555-1261-mission_get_mission_reward-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "mission_id": 40892,
+        "day_id": 0
+      },
+      "ms": 45
+    },
+    {
+      "t": 1798261871870,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231111.871-1262-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 144
+    },
+    {
+      "t": 1798261873718,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231113.718-1263-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798261874091,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231114.091-1264-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 158
+    },
+    {
+      "t": 1798261874365,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231114.366-1265-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798261881884,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231121.884-1266-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798261881974,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261225-231121.974-1267-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19,
+      "routine": true
+    },
+    {
+      "t": 1798261882059,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231122.059-1268-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798261882212,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231122.212-1269-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798261889112,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261225-231129.112-1270-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22,
+      "routine": true
+    },
+    {
+      "t": 1798261908679,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231148.680-1271-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798261917439,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231157.439-1272-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 156
+    },
+    {
+      "t": 1798261917734,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231157.734-1273-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798261923901,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231203.901-1274-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798261930712,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231210.712-1275-quest_get_field_reward-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 297
+      },
+      "ms": 91
+    },
+    {
+      "t": 1798261939896,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231219.896-1276-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798261946466,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231226.466-1277-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 297,
+        "difficulty_mode": 1
+      },
+      "ms": 73,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798261946648,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231226.648-1278-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 297,
+        "difficulty_mode": 1
+      },
+      "ms": 28,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798261978822,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231258.822-1279-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798261980980,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231300.980-1280-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798262107237,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231507.237-1281-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 62729,
+        "party_num": 1,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 64,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798262176187,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231616.187-1282-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 253
+    },
+    {
+      "t": 1798262186724,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231626.724-1283-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798262197031,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231637.031-1284-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 156
+    },
+    {
+      "t": 1798262197201,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231637.201-1285-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798262203773,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231643.773-1286-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 297,
+        "difficulty_mode": 2
+      },
+      "ms": 85,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798262203964,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231643.965-1287-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 297,
+        "difficulty_mode": 2
+      },
+      "ms": 44,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798262207863,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231647.863-1288-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 179
+    },
+    {
+      "t": 1798262208205,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231648.205-1289-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798262212891,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231652.891-1290-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798262228913,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231708.913-1291-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798262244295,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231724.295-1292-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 62704,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 76,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798262248436,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231728.436-1293-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 211
+    },
+    {
+      "t": 1798262248951,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231728.951-1294-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 173
+    },
+    {
+      "t": 1798262249119,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231729.124-1295-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798262249270,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231729.270-1296-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 297,
+        "difficulty_mode": 1
+      },
+      "ms": 99,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798262249463,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231729.463-1297-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 297,
+        "difficulty_mode": 1
+      },
+      "ms": 42,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798262263922,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231743.922-1298-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 235
+    },
+    {
+      "t": 1798262264373,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231744.373-1299-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798262264872,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231744.872-1300-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798262277131,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231757.131-1301-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 143
+    },
+    {
+      "t": 1798262277470,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231757.470-1302-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798262279897,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231759.897-1303-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798262285915,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231805.915-1304-quest_get_field_reward-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 297
+      },
+      "ms": 81
+    },
+    {
+      "t": 1798262347374,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-231907.374-1305-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798262400252,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-232000.252-1306-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798262400596,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-232000.596-1307-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 158
+    },
+    {
+      "t": 1798262400981,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-232000.981-1308-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798262406156,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-232006.156-1309-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798262406289,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-232006.289-1310-friend_friends-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 0
+      },
+      "ms": 49
+    },
+    {
+      "t": 1798262406318,
+      "kind": "api",
+      "endpoint": "friend_followers",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-232006.338-1311-friend_followers-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0
+      },
+      "ms": 49
+    },
+    {
+      "t": 1798262406319,
+      "kind": "api",
+      "endpoint": "friend_following_users",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-232006.367-1312-friend_following_users-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0
+      },
+      "ms": 79
+    },
+    {
+      "t": 1798262413207,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-232013.207-1313-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798262413297,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261225-232013.297-1314-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22,
+      "routine": true
+    },
+    {
+      "t": 1798262413385,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-232013.386-1315-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798262413532,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-232013.532-1316-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798262419275,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-232019.275-1317-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798262421025,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-232021.026-1318-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 31
+    },
+    {
+      "t": 1798262422885,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261225-232022.885-1319-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.25-5.39.18PM-debug.log",
+    "bytes": 773925,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 488813,
+    "raw_bytes": 7292236,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261225-230213.665-1240-quest_quest_end-100000000.json",
+      "20261225-230216.621-1241-mission_get_mission-100000000.json",
+      "20261225-230216.814-1242-quest_get_event_list-100000000.json",
+      "20261225-230218.714-1243-mission_get_mission_reward-100000000.json",
+      "20261225-230257.471-1244-friend_supporters-100000000.json",
+      "20261225-230301.277-1245-quest_quest_start-100000000.json",
+      "20261225-230455.158-1246-quest_quest_continue-100000000.json",
+      "20261225-230457.543-1247-quest_world-100000000.json",
+      "20261225-230457.798-1248-coop_get_list-100000000.json",
+      "20261225-230528.697-1249-friend_supporters-100000000.json",
+      "20261225-230531.474-1250-quest_quest_start-100000000.json",
+      "20261225-231024.425-1251-quest_quest_end-100000000.json",
+      "20261225-231034.929-1252-util_save_client_data-100000000.json",
+      "20261225-231044.482-1253-quest_world-100000000.json",
+      "20261225-231044.662-1254-coop_get_list-100000000.json",
+      "20261225-231044.841-1255-quest_field-100000000.json",
+      "20261225-231045.051-1256-quest_get_quest_condition-100000000.json",
+      "20261225-231045.198-1257-quest_quest_start-100000000.json",
+      "20261225-231045.318-1258-quest_quest_end-100000000.json",
+      "20261225-231049.341-1259-quest_get_event_list-100000000.json",
+      "20261225-231049.508-1260-mission_get_mission-100000000.json",
+      "20261225-231051.555-1261-mission_get_mission_reward-100000000.json",
+      "20261225-231111.871-1262-quest_world-100000000.json",
+      "20261225-231113.718-1263-coop_get_list-100000000.json",
+      "20261225-231114.091-1264-quest_get_event_list-100000000.json",
+      "20261225-231114.366-1265-shop_get_equipment_shop_list-100000000.json",
+      "20261225-231121.884-1266-quest_get_quest_schedule-100000000.json",
+      "20261225-231121.974-1267-payment_get_products-100000000.json",
+      "20261225-231122.059-1268-presentbox_get_list-100000000.json",
+      "20261225-231122.212-1269-info_get_information_list-100000000.json",
+      "20261225-231129.112-1270-payment_get_products-100000000.json",
+      "20261225-231148.680-1271-coop_get_list-100000000.json",
+      "20261225-231157.439-1272-quest_get_event_list-100000000.json",
+      "20261225-231157.734-1273-shop_get_equipment_shop_list-100000000.json",
+      "20261225-231203.901-1274-coop_get_list-100000000.json",
+      "20261225-231210.712-1275-quest_get_field_reward-100000000.json",
+      "20261225-231219.896-1276-coop_get_list-100000000.json",
+      "20261225-231226.466-1277-quest_field-100000000.json",
+      "20261225-231226.648-1278-quest_get_quest_condition-100000000.json",
+      "20261225-231258.822-1279-user_set_party_info-100000000.json",
+      "20261225-231300.980-1280-friend_supporters-100000000.json",
+      "20261225-231507.237-1281-quest_quest_start-100000000.json",
+      "20261225-231616.187-1282-quest_quest_end-100000000.json",
+      "20261225-231626.724-1283-util_save_client_data-100000000.json",
+      "20261225-231637.031-1284-quest_world-100000000.json",
+      "20261225-231637.201-1285-coop_get_list-100000000.json",
+      "20261225-231643.773-1286-quest_field-100000000.json",
+      "20261225-231643.965-1287-quest_get_quest_condition-100000000.json",
+      "20261225-231647.863-1288-quest_get_event_list-100000000.json",
+      "20261225-231648.205-1289-shop_get_equipment_shop_list-100000000.json",
+      "20261225-231652.891-1290-coop_get_list-100000000.json",
+      "20261225-231708.913-1291-coop_get_list-100000000.json",
+      "20261225-231724.295-1292-quest_quest_start-100000000.json",
+      "20261225-231728.436-1293-quest_quest_end-100000000.json",
+      "20261225-231728.951-1294-quest_world-100000000.json",
+      "20261225-231729.124-1295-coop_get_list-100000000.json",
+      "20261225-231729.270-1296-quest_field-100000000.json",
+      "20261225-231729.463-1297-quest_get_quest_condition-100000000.json",
+      "20261225-231743.922-1298-quest_get_event_list-100000000.json",
+      "20261225-231744.373-1299-shop_get_equipment_shop_list-100000000.json",
+      "20261225-231744.872-1300-coop_get_list-100000000.json",
+      "20261225-231757.131-1301-quest_get_event_list-100000000.json",
+      "20261225-231757.470-1302-shop_get_equipment_shop_list-100000000.json",
+      "20261225-231759.897-1303-coop_get_list-100000000.json",
+      "20261225-231805.915-1304-quest_get_field_reward-100000000.json",
+      "20261225-231907.374-1305-coop_get_list-100000000.json",
+      "20261225-232000.252-1306-coop_get_list-100000000.json",
+      "20261225-232000.596-1307-quest_get_event_list-100000000.json",
+      "20261225-232000.981-1308-shop_get_equipment_shop_list-100000000.json",
+      "20261225-232006.156-1309-coop_get_list-100000000.json",
+      "20261225-232006.289-1310-friend_friends-100000000.json",
+      "20261225-232006.338-1311-friend_followers-100000000.json",
+      "20261225-232006.367-1312-friend_following_users-100000000.json",
+      "20261225-232013.207-1313-quest_get_quest_schedule-100000000.json",
+      "20261225-232013.297-1314-payment_get_products-100000000.json",
+      "20261225-232013.386-1315-presentbox_get_list-100000000.json",
+      "20261225-232013.532-1316-info_get_information_list-100000000.json",
+      "20261225-232019.275-1317-info_get_information_list-100000000.json",
+      "20261225-232021.026-1318-info_get_information_detail-100000000.json",
+      "20261225-232022.885-1319-coop_get_list-100000000.json"
+    ]
+  },
+  "reported_by": "jaxxonus",
+  "install_id": "CBy4EpB1",
+  "report_id": "20261226-052337-a4dde5"
+}
