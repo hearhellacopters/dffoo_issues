@@ -1,0 +1,1284 @@
+{
+  "v": 1,
+  "sent_at": 1798306229217,
+  "title": "Aranea LC Rewards",
+  "description": "LC not showing complete upon completion. All stages appear as complete, but LC rewards page is not handing out last few rewards.",
+  "expected": "",
+  "steps": "",
+  "area": "other",
+  "problem": "other",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 298,
+    "name": "Lost Chapter: Commodore of the Skies"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Jaxxonus",
+    "rank": 112,
+    "party": [
+      {
+        "id": 91,
+        "name": "Agrias Oaks"
+      },
+      {
+        "id": 69,
+        "name": "Edgar Roni Figaro"
+      },
+      {
+        "id": 16,
+        "name": "Guy"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "CBy4EpB1",
+    "tester": "jaxxonus",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-14700KF",
+      "cores": 28,
+      "memory_gb": 32,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.3"
+    },
+    "server_version": "0.1.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": true,
+    "log_level": "debug",
+    "uptime_minutes": 1071,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [11.29.54] Connection from <address> failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout)."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798304961207,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-110921.207-2840-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 62889,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 71,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798304961941,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-110921.941-2841-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 225
+    },
+    {
+      "t": 1798304964939,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-110924.939-2842-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 222
+    },
+    {
+      "t": 1798304964957,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-110925.161-2843-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 379
+    },
+    {
+      "t": 1798304967092,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-110927.092-2844-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798305110064,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111150.064-2845-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798305119256,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111159.256-2846-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63022,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 71,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798305397174,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111637.174-2847-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 232
+    },
+    {
+      "t": 1798305407691,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111647.691-2848-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798305442714,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111722.714-2849-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 167
+    },
+    {
+      "t": 1798305442776,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111722.881-2850-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 130
+    },
+    {
+      "t": 1798305443137,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111723.137-2851-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 298,
+        "difficulty_mode": 2
+      },
+      "ms": 83,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798305443274,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111723.274-2852-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 298,
+        "difficulty_mode": 2
+      },
+      "ms": 35,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798305443405,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111723.405-2853-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63019,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 82,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798305443546,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111723.546-2854-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 255
+    },
+    {
+      "t": 1798305477891,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111757.891-2855-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 298,
+        "difficulty_mode": 1
+      },
+      "ms": 86,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798305478145,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111758.145-2856-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 298,
+        "difficulty_mode": 1
+      },
+      "ms": 37,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798305490927,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111810.928-2857-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798305492442,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111812.442-2858-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 57
+    },
+    {
+      "t": 1798305494701,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111814.701-2859-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 62904,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 58,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798305567162,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111927.162-2860-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 242
+    },
+    {
+      "t": 1798305577676,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111937.676-2861-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798305588360,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111948.360-2862-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 155
+    },
+    {
+      "t": 1798305588450,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111948.515-2863-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 88
+    },
+    {
+      "t": 1798305597005,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111957.005-2864-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798305599288,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-111959.288-2865-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 62900,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 69,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798305668366,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112108.366-2866-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 271
+    },
+    {
+      "t": 1798305678887,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112118.887-2867-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13
+    },
+    {
+      "t": 1798305691932,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112131.932-2868-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 150
+    },
+    {
+      "t": 1798305692081,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112132.082-2869-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798305701917,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112141.917-2870-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1798305703991,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112143.992-2871-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 62897,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 72,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798305760301,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112240.301-2872-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 233
+    },
+    {
+      "t": 1798305770821,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112250.821-2873-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798305778120,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112258.120-2874-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 157
+    },
+    {
+      "t": 1798305778271,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112258.277-2875-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798305781462,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112301.462-2876-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 195
+    },
+    {
+      "t": 1798305781475,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112301.657-2877-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 349
+    },
+    {
+      "t": 1798305784213,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112304.213-2878-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798305789571,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112309.571-2879-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 239
+    },
+    {
+      "t": 1798305790000,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112310.000-2880-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798305793635,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112313.635-2881-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798305802125,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112322.125-2882-quest_get_field_reward-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 298
+      },
+      "ms": 87
+    },
+    {
+      "t": 1798305813395,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112333.395-2883-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 297,
+        "difficulty_mode": 1
+      },
+      "ms": 91,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798305813414,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112333.486-2884-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 92
+    },
+    {
+      "t": 1798305813574,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112333.574-2885-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 297,
+        "difficulty_mode": 1
+      },
+      "ms": 38,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798305832037,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112352.037-2886-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798305833083,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112353.083-2887-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798305837340,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112357.340-2888-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 62726,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 78,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798305903118,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112503.118-2889-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 238
+    },
+    {
+      "t": 1798305913643,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112513.643-2890-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798305919301,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112519.301-2891-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 187
+    },
+    {
+      "t": 1798305919420,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112519.488-2892-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 91
+    },
+    {
+      "t": 1798305933550,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112533.550-2893-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 51
+    },
+    {
+      "t": 1798305935747,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112535.747-2894-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 62722,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 67,
+      "field": {
+        "id": 297,
+        "name": "Lost Chapter: Gentle Giant"
+      }
+    },
+    {
+      "t": 1798305988620,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112628.620-2895-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 243
+    },
+    {
+      "t": 1798305999132,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112639.132-2896-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798306004914,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112644.914-2897-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 235
+    },
+    {
+      "t": 1798306005037,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112645.149-2898-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 137
+    },
+    {
+      "t": 1798306041150,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112721.150-2899-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798306041500,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112721.500-2900-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 157
+    },
+    {
+      "t": 1798306041861,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112721.861-2901-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798306048091,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112728.091-2902-quest_get_field_reward-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 297
+      },
+      "ms": 113
+    },
+    {
+      "t": 1798306062581,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112742.582-2903-quest_get_field_reward-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 298
+      },
+      "ms": 65
+    },
+    {
+      "t": 1798306082964,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112802.964-2904-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798306082980,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112802.991-2905-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 298,
+        "difficulty_mode": 1
+      },
+      "ms": 103,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798306083189,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112803.189-2906-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 298,
+        "difficulty_mode": 1
+      },
+      "ms": 45,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798306088567,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112808.567-2907-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 298,
+        "difficulty_mode": 2
+      },
+      "ms": 80,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798306088743,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112808.743-2908-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 298,
+        "difficulty_mode": 2
+      },
+      "ms": 39,
+      "field": {
+        "id": 298,
+        "name": "Lost Chapter: Commodore of the Skies"
+      }
+    },
+    {
+      "t": 1798306102773,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112822.773-2909-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798306102894,
+      "kind": "api",
+      "endpoint": "friend_following_users",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112822.894-2910-friend_following_users-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798306102915,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112822.932-2911-friend_friends-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 0
+      },
+      "ms": 50
+    },
+    {
+      "t": 1798306102916,
+      "kind": "api",
+      "endpoint": "friend_followers",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112822.965-2912-friend_followers-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0
+      },
+      "ms": 76
+    },
+    {
+      "t": 1798306109056,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112829.056-2913-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798306109153,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261226-112829.153-2914-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13,
+      "routine": true
+    },
+    {
+      "t": 1798306109231,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112829.231-2915-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 31
+    },
+    {
+      "t": 1798306109378,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112829.378-2916-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798306110902,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112830.902-2917-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798306113045,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112833.045-2918-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798306117648,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-112837.648-2919-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.25-5.39.18PM-debug.log",
+    "bytes": 1032061,
+    "cut": true
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 428169,
+    "raw_bytes": 6819059,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261226-110921.207-2840-quest_quest_start-100000000.json",
+      "20261226-110921.941-2841-quest_quest_end-100000000.json",
+      "20261226-110924.939-2842-mission_get_mission-100000000.json",
+      "20261226-110925.161-2843-quest_get_event_list-100000000.json",
+      "20261226-110927.092-2844-mission_get_mission_rewards-100000000.json",
+      "20261226-111150.064-2845-friend_supporters-100000000.json",
+      "20261226-111159.256-2846-quest_quest_start-100000000.json",
+      "20261226-111637.174-2847-quest_quest_end-100000000.json",
+      "20261226-111647.691-2848-util_save_client_data-100000000.json",
+      "20261226-111722.714-2849-quest_world-100000000.json",
+      "20261226-111722.881-2850-coop_get_list-100000000.json",
+      "20261226-111723.137-2851-quest_field-100000000.json",
+      "20261226-111723.274-2852-quest_get_quest_condition-100000000.json",
+      "20261226-111723.405-2853-quest_quest_start-100000000.json",
+      "20261226-111723.546-2854-quest_quest_end-100000000.json",
+      "20261226-111757.891-2855-quest_field-100000000.json",
+      "20261226-111758.145-2856-quest_get_quest_condition-100000000.json",
+      "20261226-111810.928-2857-user_set_party_info-100000000.json",
+      "20261226-111812.442-2858-friend_supporters-100000000.json",
+      "20261226-111814.701-2859-quest_quest_start-100000000.json",
+      "20261226-111927.162-2860-quest_quest_end-100000000.json",
+      "20261226-111937.676-2861-util_save_client_data-100000000.json",
+      "20261226-111948.360-2862-quest_world-100000000.json",
+      "20261226-111948.515-2863-coop_get_list-100000000.json",
+      "20261226-111957.005-2864-friend_supporters-100000000.json",
+      "20261226-111959.288-2865-quest_quest_start-100000000.json",
+      "20261226-112108.366-2866-quest_quest_end-100000000.json",
+      "20261226-112118.887-2867-util_save_client_data-100000000.json",
+      "20261226-112131.932-2868-quest_world-100000000.json",
+      "20261226-112132.082-2869-coop_get_list-100000000.json",
+      "20261226-112141.917-2870-friend_supporters-100000000.json",
+      "20261226-112143.992-2871-quest_quest_start-100000000.json",
+      "20261226-112240.301-2872-quest_quest_end-100000000.json",
+      "20261226-112250.821-2873-util_save_client_data-100000000.json",
+      "20261226-112258.120-2874-quest_world-100000000.json",
+      "20261226-112258.277-2875-coop_get_list-100000000.json",
+      "20261226-112301.462-2876-mission_get_mission-100000000.json",
+      "20261226-112301.657-2877-quest_get_event_list-100000000.json",
+      "20261226-112304.213-2878-mission_get_mission_rewards-100000000.json",
+      "20261226-112309.571-2879-quest_get_event_list-100000000.json",
+      "20261226-112310.000-2880-shop_get_equipment_shop_list-100000000.json",
+      "20261226-112313.635-2881-coop_get_list-100000000.json",
+      "20261226-112322.125-2882-quest_get_field_reward-100000000.json",
+      "20261226-112333.395-2883-quest_field-100000000.json",
+      "20261226-112333.486-2884-coop_get_list-100000000.json",
+      "20261226-112333.574-2885-quest_get_quest_condition-100000000.json",
+      "20261226-112352.037-2886-user_set_party_info-100000000.json",
+      "20261226-112353.083-2887-friend_supporters-100000000.json",
+      "20261226-112357.340-2888-quest_quest_start-100000000.json",
+      "20261226-112503.118-2889-quest_quest_end-100000000.json",
+      "20261226-112513.643-2890-util_save_client_data-100000000.json",
+      "20261226-112519.301-2891-quest_world-100000000.json",
+      "20261226-112519.488-2892-coop_get_list-100000000.json",
+      "20261226-112533.550-2893-friend_supporters-100000000.json",
+      "20261226-112535.747-2894-quest_quest_start-100000000.json",
+      "20261226-112628.620-2895-quest_quest_end-100000000.json",
+      "20261226-112639.132-2896-util_save_client_data-100000000.json",
+      "20261226-112644.914-2897-quest_world-100000000.json",
+      "20261226-112645.149-2898-coop_get_list-100000000.json",
+      "20261226-112721.150-2899-coop_get_list-100000000.json",
+      "20261226-112721.500-2900-quest_get_event_list-100000000.json",
+      "20261226-112721.861-2901-shop_get_equipment_shop_list-100000000.json",
+      "20261226-112728.091-2902-quest_get_field_reward-100000000.json",
+      "20261226-112742.582-2903-quest_get_field_reward-100000000.json",
+      "20261226-112802.964-2904-coop_get_list-100000000.json",
+      "20261226-112802.991-2905-quest_field-100000000.json",
+      "20261226-112803.189-2906-quest_get_quest_condition-100000000.json",
+      "20261226-112808.567-2907-quest_field-100000000.json",
+      "20261226-112808.743-2908-quest_get_quest_condition-100000000.json",
+      "20261226-112822.773-2909-coop_get_list-100000000.json",
+      "20261226-112822.894-2910-friend_following_users-100000000.json",
+      "20261226-112822.932-2911-friend_friends-100000000.json",
+      "20261226-112822.965-2912-friend_followers-100000000.json",
+      "20261226-112829.056-2913-quest_get_quest_schedule-100000000.json",
+      "20261226-112829.153-2914-payment_get_products-100000000.json",
+      "20261226-112829.231-2915-presentbox_get_list-100000000.json",
+      "20261226-112829.378-2916-info_get_information_list-100000000.json",
+      "20261226-112830.902-2917-info_get_information_list-100000000.json",
+      "20261226-112833.045-2918-info_get_information_detail-100000000.json",
+      "20261226-112837.648-2919-coop_get_list-100000000.json"
+    ]
+  },
+  "reported_by": "jaxxonus",
+  "install_id": "CBy4EpB1",
+  "report_id": "20261226-173030-5134ba"
+}
