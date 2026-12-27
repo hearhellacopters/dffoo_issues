@@ -1,0 +1,1447 @@
+{
+  "v": 1,
+  "sent_at": 1798342461998,
+  "title": "Yellow Crystals not consumed",
+  "description": "Upgrading characters of all 6 colors after initial tutorial rewards.  I upgraded 5 to c60 as the maxes of the resources I had.  Yellow was last one and the only one I was able to go past c60 on Ramza in one jump, no crystals were consumed when I leveled up though.  It continued to happen as I continued to level all the way to c90 on two yellow characters.",
+  "expected": "",
+  "steps": "",
+  "area": "party",
+  "problem": "wrong_data",
+  "frequency": "always",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1798341995511,
+    "kind": "api",
+    "endpoint": "user_crystal_awakening",
+    "player_id": "100000001",
+    "status": 0,
+    "trace": "20261226-212635.511-2305-user_crystal_awakening-100000001.json",
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "chara_id": 176
+    },
+    "ms": 20
+  },
+  "player": {
+    "player_id": "100000001",
+    "nickname": "Resedria",
+    "rank": 9,
+    "party": [
+      {
+        "id": 46,
+        "name": "Ramza Beoulve"
+      },
+      {
+        "id": 116,
+        "name": "Arciela V. Adoulin"
+      },
+      {
+        "id": 183,
+        "name": "Weiss"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "110.0.5481.154",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "8k5D5Km0",
+    "tester": "allerious",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "11th Gen Intel(R) Core(TM) i5-11600KF @ 3.90GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.3"
+    },
+    "server_version": "0.1.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 447,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [9.22.54] user/crystal_awakening: character 46 to crystal 64 needs 1945 of crystal 11, 1755 held; nothing moves.",
+      "[warn] [9.23.10] user/crystal_awakening: character 46 to crystal 76 needs 4550 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.23.26] user/crystal_awakening: character 46 to crystal 84 needs 5830 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.23.34] user/crystal_awakening: character 46 to crystal 85 needs 5830 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.24.17] user/crystal_awakening: character 46 to crystal 86 needs 5830 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.25.26] user/crystal_awakening: character 46 to crystal 87 needs 5830 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.25.29] user/crystal_awakening: character 46 to crystal 88 needs 5830 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.25.31] user/crystal_awakening: character 46 to crystal 89 needs 5830 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.25.35] user/crystal_awakening: character 46 to crystal 90 needs 5830 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.26.08] user/crystal_awakening: character 176 to crystal 61 needs 1780 of crystal 11, 1755 held; nothing moves.",
+      "[warn] [9.26.16] user/crystal_awakening: character 176 to crystal 75 needs 4491 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.26.21] user/crystal_awakening: character 176 to crystal 84 needs 6041 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.26.24] user/crystal_awakening: character 176 to crystal 85 needs 6041 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.26.26] user/crystal_awakening: character 176 to crystal 86 needs 6041 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.26.28] user/crystal_awakening: character 176 to crystal 87 needs 6041 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.26.31] user/crystal_awakening: character 176 to crystal 88 needs 6041 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.26.33] user/crystal_awakening: character 176 to crystal 89 needs 6041 of crystal 10, 2283 held; nothing moves.",
+      "[warn] [9.26.35] user/crystal_awakening: character 176 to crystal 90 needs 6041 of crystal 10, 2283 held; nothing moves."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798340831392,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210711.392-2235-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 69,
+        "ins_weapon_id": 100002362,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798340834086,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210714.086-2236-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 72,
+        "ins_weapon_id": 100002109,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798340839572,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210719.572-2237-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 72,
+        "ins_weapon_id": 100002109,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 19
+    },
+    {
+      "t": 1798340841790,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210721.790-2238-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 133,
+        "ins_weapon_id": 100002158,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798340844138,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210724.138-2239-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 63,
+        "ins_weapon_id": 100002073,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798340847813,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210727.813-2240-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 63,
+        "ins_weapon_id": 100002073,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 19
+    },
+    {
+      "t": 1798340850158,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210730.158-2241-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 37,
+        "ins_weapon_id": 100002498,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798340852340,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210732.340-2242-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 47,
+        "ins_weapon_id": 100002053,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 21
+    },
+    {
+      "t": 1798340854673,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210734.673-2243-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 101,
+        "ins_weapon_id": 100002493,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 21
+    },
+    {
+      "t": 1798340856960,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210736.960-2244-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 123,
+        "ins_weapon_id": 100002404,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798340860013,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210740.013-2245-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 134,
+        "ins_weapon_id": 100002212,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798340862189,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210742.189-2246-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 143,
+        "ins_weapon_id": 100002393,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798340864380,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210744.380-2247-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 91,
+        "ins_weapon_id": 100002445,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 21
+    },
+    {
+      "t": 1798340867985,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210747.985-2248-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 91,
+        "ins_weapon_id": 100002445,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 19
+    },
+    {
+      "t": 1798340960389,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210920.389-2249-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 176,
+        "ins_weapon_id": 100001718,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798340967365,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-210927.365-2250-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 176
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798341056503,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211056.503-2251-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 31,
+        "ins_weapon_id": 100001819,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798341090657,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211130.657-2252-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 123,
+        "ins_weapon_id": 100002404,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798341143783,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211223.783-2253-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 59,
+        "ins_weapon_id": 100001900,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798341154445,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211234.445-2254-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 59
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798341165719,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211245.719-2255-user_set_party_info-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 29
+    },
+    {
+      "t": 1798341181601,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211301.601-2256-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 59
+      },
+      "ms": 61
+    },
+    {
+      "t": 1798341186363,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211306.363-2257-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 59
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798341201100,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211321.100-2258-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 53,
+        "ins_weapon_id": 100001971,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798341203572,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211323.572-2259-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 53
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798341213062,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211333.063-2260-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 53
+      },
+      "ms": 58
+    },
+    {
+      "t": 1798341216681,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211336.681-2261-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 53
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798341225721,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211345.721-2262-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798341232673,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211352.673-2263-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 91
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798341414443,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211654.443-2264-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 91
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798341432310,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211712.310-2265-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798341452669,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211732.669-2266-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 168,
+        "ins_weapon_id": 100001948,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798341469643,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211749.643-2267-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 91
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798341471537,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211751.537-2268-user_set_party_info-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798341479165,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211759.165-2269-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 91
+      },
+      "ms": 59
+    },
+    {
+      "t": 1798341482403,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211802.403-2270-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 91
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798341579824,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-211939.824-2271-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798341614326,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212014.326-2272-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 183,
+        "ins_weapon_id": 100001631,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798341618821,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212018.821-2273-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 116,
+        "ins_weapon_id": 100002337,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798341636436,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212036.436-2274-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 46,
+        "ins_weapon_id": 100002399,
+        "ins_guard_id": 0,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798341723824,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212203.824-2275-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 183
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798341726293,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212206.293-2276-user_set_party_info-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798341731750,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212211.751-2277-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 183
+      },
+      "ms": 58
+    },
+    {
+      "t": 1798341735297,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212215.297-2278-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 183
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798341740868,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212220.868-2279-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 116
+      },
+      "ms": 21
+    },
+    {
+      "t": 1798341748336,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212228.336-2280-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 116
+      },
+      "ms": 56
+    },
+    {
+      "t": 1798341751324,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212231.324-2281-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 116
+      },
+      "ms": 21
+    },
+    {
+      "t": 1798341755522,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212235.522-2282-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 46
+      },
+      "ms": 19
+    },
+    {
+      "t": 1798341774793,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212254.794-2283-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 46
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798341790494,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212310.494-2284-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 46
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798341794945,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212314.945-2285-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798341806779,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212326.779-2286-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 46
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798341814945,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212334.945-2287-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 46
+      },
+      "ms": 21
+    },
+    {
+      "t": 1798341857980,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212417.980-2288-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 46
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798341926898,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212526.898-2289-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 46
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798341929480,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212529.480-2290-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 46
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798341931947,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212531.947-2291-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 46
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798341935297,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212535.297-2292-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 46
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798341939714,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212539.714-2293-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798341944460,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212544.460-2294-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 46
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798341950873,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212550.873-2295-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798341956285,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212556.285-2296-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 176
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798341968777,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212608.777-2297-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 176
+      },
+      "ms": 21
+    },
+    {
+      "t": 1798341976193,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212616.193-2298-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 176
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798341981160,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212621.160-2299-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 176
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798341984544,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212624.544-2300-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 176
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798341986626,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212626.626-2301-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 176
+      },
+      "ms": 21
+    },
+    {
+      "t": 1798341988494,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212628.494-2302-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 176
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798341991361,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212631.361-2303-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 176
+      },
+      "ms": 19
+    },
+    {
+      "t": 1798341993394,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212633.394-2304-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 176
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798341995511,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212635.511-2305-user_crystal_awakening-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 176
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798342000053,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212640.053-2306-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 176
+      },
+      "ms": 21
+    },
+    {
+      "t": 1798342006965,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212646.965-2307-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798342017225,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212657.225-2308-quest_get_quest_schedule-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798342017290,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261226-212657.290-2309-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17,
+      "routine": true
+    },
+    {
+      "t": 1798342017357,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212657.357-2310-presentbox_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 18
+    },
+    {
+      "t": 1798342017473,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212657.473-2311-info_get_information_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798342022610,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212702.610-2312-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798342051822,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212731.822-2313-info_get_information_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798342052956,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261226-212732.956-2314-info_get_information_detail-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 17
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.26-2.06.58PM-debug.log",
+    "bytes": 724089,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 49564,
+    "raw_bytes": 185352,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261226-210711.392-2235-useritem_set_equipment-100000001.json",
+      "20261226-210714.086-2236-useritem_set_equipment-100000001.json",
+      "20261226-210719.572-2237-useritem_set_equipment-100000001.json",
+      "20261226-210721.790-2238-useritem_set_equipment-100000001.json",
+      "20261226-210724.138-2239-useritem_set_equipment-100000001.json",
+      "20261226-210727.813-2240-useritem_set_equipment-100000001.json",
+      "20261226-210730.158-2241-useritem_set_equipment-100000001.json",
+      "20261226-210732.340-2242-useritem_set_equipment-100000001.json",
+      "20261226-210734.673-2243-useritem_set_equipment-100000001.json",
+      "20261226-210736.960-2244-useritem_set_equipment-100000001.json",
+      "20261226-210740.013-2245-useritem_set_equipment-100000001.json",
+      "20261226-210742.189-2246-useritem_set_equipment-100000001.json",
+      "20261226-210744.380-2247-useritem_set_equipment-100000001.json",
+      "20261226-210747.985-2248-useritem_set_equipment-100000001.json",
+      "20261226-210920.389-2249-useritem_set_equipment-100000001.json",
+      "20261226-210927.365-2250-user_get_summonboard_condition-100000001.json",
+      "20261226-211056.503-2251-useritem_set_equipment-100000001.json",
+      "20261226-211130.657-2252-useritem_set_equipment-100000001.json",
+      "20261226-211223.783-2253-useritem_set_equipment-100000001.json",
+      "20261226-211234.445-2254-user_get_summonboard_condition-100000001.json",
+      "20261226-211245.719-2255-user_set_party_info-100000001.json",
+      "20261226-211301.601-2256-user_crystal_awakening-100000001.json",
+      "20261226-211306.363-2257-user_get_summonboard_condition-100000001.json",
+      "20261226-211321.100-2258-useritem_set_equipment-100000001.json",
+      "20261226-211323.572-2259-user_get_summonboard_condition-100000001.json",
+      "20261226-211333.063-2260-user_crystal_awakening-100000001.json",
+      "20261226-211336.681-2261-user_get_summonboard_condition-100000001.json",
+      "20261226-211345.721-2262-coop_get_list-100000001.json",
+      "20261226-211352.673-2263-user_get_summonboard_condition-100000001.json",
+      "20261226-211654.443-2264-user_get_summonboard_condition-100000001.json",
+      "20261226-211712.310-2265-coop_get_list-100000001.json",
+      "20261226-211732.669-2266-useritem_set_equipment-100000001.json",
+      "20261226-211749.643-2267-user_get_summonboard_condition-100000001.json",
+      "20261226-211751.537-2268-user_set_party_info-100000001.json",
+      "20261226-211759.165-2269-user_crystal_awakening-100000001.json",
+      "20261226-211802.403-2270-user_get_summonboard_condition-100000001.json",
+      "20261226-211939.824-2271-coop_get_list-100000001.json",
+      "20261226-212014.326-2272-useritem_set_equipment-100000001.json",
+      "20261226-212018.821-2273-useritem_set_equipment-100000001.json",
+      "20261226-212036.436-2274-useritem_set_equipment-100000001.json",
+      "20261226-212203.824-2275-user_get_summonboard_condition-100000001.json",
+      "20261226-212206.293-2276-user_set_party_info-100000001.json",
+      "20261226-212211.751-2277-user_crystal_awakening-100000001.json",
+      "20261226-212215.297-2278-user_get_summonboard_condition-100000001.json",
+      "20261226-212220.868-2279-user_get_summonboard_condition-100000001.json",
+      "20261226-212228.336-2280-user_crystal_awakening-100000001.json",
+      "20261226-212231.324-2281-user_get_summonboard_condition-100000001.json",
+      "20261226-212235.522-2282-user_get_summonboard_condition-100000001.json",
+      "20261226-212254.794-2283-user_crystal_awakening-100000001.json",
+      "20261226-212310.494-2284-user_crystal_awakening-100000001.json",
+      "20261226-212314.945-2285-util_save_client_data-100000001.json",
+      "20261226-212326.779-2286-user_crystal_awakening-100000001.json",
+      "20261226-212334.945-2287-user_crystal_awakening-100000001.json",
+      "20261226-212417.980-2288-user_crystal_awakening-100000001.json",
+      "20261226-212526.898-2289-user_crystal_awakening-100000001.json",
+      "20261226-212529.480-2290-user_crystal_awakening-100000001.json",
+      "20261226-212531.947-2291-user_crystal_awakening-100000001.json",
+      "20261226-212535.297-2292-user_crystal_awakening-100000001.json",
+      "20261226-212539.714-2293-util_save_client_data-100000001.json",
+      "20261226-212544.460-2294-user_get_summonboard_condition-100000001.json",
+      "20261226-212550.873-2295-coop_get_list-100000001.json",
+      "20261226-212556.285-2296-user_get_summonboard_condition-100000001.json",
+      "20261226-212608.777-2297-user_crystal_awakening-100000001.json",
+      "20261226-212616.193-2298-user_crystal_awakening-100000001.json",
+      "20261226-212621.160-2299-user_crystal_awakening-100000001.json",
+      "20261226-212624.544-2300-user_crystal_awakening-100000001.json",
+      "20261226-212626.626-2301-user_crystal_awakening-100000001.json",
+      "20261226-212628.494-2302-user_crystal_awakening-100000001.json",
+      "20261226-212631.361-2303-user_crystal_awakening-100000001.json",
+      "20261226-212633.394-2304-user_crystal_awakening-100000001.json",
+      "20261226-212635.511-2305-user_crystal_awakening-100000001.json",
+      "20261226-212640.053-2306-user_get_summonboard_condition-100000001.json",
+      "20261226-212646.965-2307-coop_get_list-100000001.json",
+      "20261226-212657.225-2308-quest_get_quest_schedule-100000001.json",
+      "20261226-212657.290-2309-payment_get_products-100000001.json",
+      "20261226-212657.357-2310-presentbox_get_list-100000001.json",
+      "20261226-212657.473-2311-info_get_information_list-100000001.json",
+      "20261226-212702.610-2312-coop_get_list-100000001.json",
+      "20261226-212731.822-2313-info_get_information_list-100000001.json",
+      "20261226-212732.956-2314-info_get_information_detail-100000001.json"
+    ]
+  },
+  "reported_by": "allerious",
+  "install_id": "8k5D5Km0",
+  "report_id": "20261227-033423-b6c75d"
+}
