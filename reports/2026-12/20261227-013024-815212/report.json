@@ -1,0 +1,1352 @@
+{
+  "v": 1,
+  "sent_at": 1798335023325,
+  "title": "Formation",
+  "description": "Boss wave is stuck to close together.",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "visual",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 1018,
+    "name": "Heartless Gaze: Catalyst"
+  },
+  "quest_id": 63845,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 738,
+    "party": [
+      {
+        "id": 82,
+        "name": "Rydia"
+      },
+      {
+        "id": 76,
+        "name": "Lenna"
+      },
+      {
+        "id": 64,
+        "name": "Kain Highwind"
+      }
+    ],
+    "open_quest": {
+      "quest_id": 63845,
+      "field_id": 1018,
+      "difficulty_mode": 1
+    }
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Firefox",
+    "version": "162.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.3"
+    },
+    "server_version": "0.1.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 367,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 7",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 6",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 5",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [6.53.16] Connection from 192.168.1.182 failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout).",
+      "[warn] [7.30.37] JSON API data did NOT pass validation.",
+      "[warn] [7.30.37] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [7.30.37] must have required property 'ins_id'",
+      "[warn] [7.30.54] JSON API data did NOT pass validation.",
+      "[warn] [7.30.54] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [7.30.54] must have required property 'ins_id'",
+      "[warn] [9.38.11] JSON API data did NOT pass validation.",
+      "[warn] [9.38.11] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [9.38.11] must have required property 'ins_id'",
+      "[warn] [9.38.19] JSON API data did NOT pass validation.",
+      "[warn] [9.38.19] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [9.38.19] must have required property 'ins_id'",
+      "[warn] [10.01.18] JSON API data did NOT pass validation.",
+      "[warn] [10.01.18] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [10.01.18] must have required property 'ins_id'"
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798332049477,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094049.477-1100-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 555
+    },
+    {
+      "t": 1798332059816,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094059.816-1101-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798332175297,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094255.297-1102-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 615
+    },
+    {
+      "t": 1798332176128,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094256.128-1103-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1798332181139,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094301.139-1104-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1678,
+        "difficulty_mode": 1
+      },
+      "ms": 349,
+      "field": {
+        "id": 1678,
+        "name": "Token Challenge Clanging All the Way"
+      }
+    },
+    {
+      "t": 1798332181541,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094301.541-1105-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1678,
+        "difficulty_mode": 1
+      },
+      "ms": 227,
+      "field": {
+        "id": 1678,
+        "name": "Token Challenge Clanging All the Way"
+      }
+    },
+    {
+      "t": 1798332215308,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094335.308-1106-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 75
+    },
+    {
+      "t": 1798332217848,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094337.848-1107-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 209
+    },
+    {
+      "t": 1798332221783,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094341.783-1108-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64347,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 358,
+      "field": {
+        "id": 1678,
+        "name": "Token Challenge Clanging All the Way"
+      }
+    },
+    {
+      "t": 1798332278612,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094438.612-1109-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 905
+    },
+    {
+      "t": 1798332289144,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094449.144-1110-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1798332302126,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094502.126-1111-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 572
+    },
+    {
+      "t": 1798332304806,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094504.806-1112-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798332392781,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094632.781-1113-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 179
+    },
+    {
+      "t": 1798332396645,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094636.645-1114-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64348,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 330,
+      "field": {
+        "id": 1678,
+        "name": "Token Challenge Clanging All the Way"
+      }
+    },
+    {
+      "t": 1798332542296,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094902.296-1115-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 913
+    },
+    {
+      "t": 1798332552802,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-094912.802-1116-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798332680827,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095120.827-1117-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 776
+    },
+    {
+      "t": 1798332683946,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095123.946-1118-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798332684297,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095124.297-1119-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1678,
+        "difficulty_mode": 1
+      },
+      "ms": 326,
+      "field": {
+        "id": 1678,
+        "name": "Token Challenge Clanging All the Way"
+      }
+    },
+    {
+      "t": 1798332684651,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095124.651-1120-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1678,
+        "difficulty_mode": 1
+      },
+      "ms": 234,
+      "field": {
+        "id": 1678,
+        "name": "Token Challenge Clanging All the Way"
+      }
+    },
+    {
+      "t": 1798332696319,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095136.319-1121-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 198
+    },
+    {
+      "t": 1798332699961,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095139.961-1122-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64349,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 318,
+      "field": {
+        "id": 1678,
+        "name": "Token Challenge Clanging All the Way"
+      }
+    },
+    {
+      "t": 1798332778098,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095258.098-1123-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 861
+    },
+    {
+      "t": 1798332788626,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095308.626-1124-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1798332800991,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095320.991-1125-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 568
+    },
+    {
+      "t": 1798332804063,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095324.063-1126-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798332808743,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095328.743-1127-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 182
+    },
+    {
+      "t": 1798332811623,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095331.623-1128-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64505,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 306,
+      "field": {
+        "id": 1678,
+        "name": "Token Challenge Clanging All the Way"
+      }
+    },
+    {
+      "t": 1798333028734,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095708.735-1129-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 914
+    },
+    {
+      "t": 1798333039243,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095719.244-1130-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1798333093091,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095813.091-1131-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 711
+    },
+    {
+      "t": 1798333095928,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095815.929-1132-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1798333096278,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095816.278-1133-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1678,
+        "difficulty_mode": 1
+      },
+      "ms": 309,
+      "field": {
+        "id": 1678,
+        "name": "Token Challenge Clanging All the Way"
+      }
+    },
+    {
+      "t": 1798333096629,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095816.629-1134-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1678,
+        "difficulty_mode": 1
+      },
+      "ms": 225,
+      "field": {
+        "id": 1678,
+        "name": "Token Challenge Clanging All the Way"
+      }
+    },
+    {
+      "t": 1798333117247,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095837.247-1135-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 162
+    },
+    {
+      "t": 1798333150943,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095910.943-1136-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64350,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 322,
+      "field": {
+        "id": 1678,
+        "name": "Token Challenge Clanging All the Way"
+      }
+    },
+    {
+      "t": 1798333245625,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100045.625-1137-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 865
+    },
+    {
+      "t": 1798333256152,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100056.152-1138-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 79
+    },
+    {
+      "t": 1798333267460,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100107.460-1139-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 658
+    },
+    {
+      "t": 1798333270340,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100110.340-1140-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 51
+    },
+    {
+      "t": 1798333277824,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100117.824-1141-quest_quest_skip-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 64350,
+        "difficulty_mode": 1,
+        "party_num": 0
+      },
+      "ms": 830,
+      "field": {
+        "id": 1678,
+        "name": "Token Challenge Clanging All the Way"
+      }
+    },
+    {
+      "t": 1798333300472,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100140.472-1142-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 654
+    },
+    {
+      "t": 1798333300502,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100141.126-1143-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1334
+    },
+    {
+      "t": 1798333317018,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100157.018-1144-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 547
+    },
+    {
+      "t": 1798333393931,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100313.931-1145-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798333394228,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100314.228-1146-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 75
+    },
+    {
+      "t": 1798333401104,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100321.104-1147-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 158,
+        "eqsi_id": 671559,
+        "count": 10
+      },
+      "ms": 140
+    },
+    {
+      "t": 1798333403999,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100324.000-1148-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 158,
+        "eqsi_id": 671560,
+        "count": 15
+      },
+      "ms": 124
+    },
+    {
+      "t": 1798333474211,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100434.211-1149-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 158,
+        "eqsi_id": 671561,
+        "count": 40
+      },
+      "ms": 121
+    },
+    {
+      "t": 1798333477139,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100437.139-1150-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 158,
+        "eqsi_id": 671562,
+        "count": 40
+      },
+      "ms": 119
+    },
+    {
+      "t": 1798333506685,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100506.685-1151-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 637
+    },
+    {
+      "t": 1798333507442,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100507.442-1152-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1798333513932,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100513.932-1153-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 359,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798333514330,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100514.330-1154-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 225,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798333708958,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100828.958-1155-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 87
+    },
+    {
+      "t": 1798333715751,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100835.751-1156-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 194
+    },
+    {
+      "t": 1798333719259,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100839.259-1157-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63842,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 328,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798333774561,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100934.561-1158-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1023
+    },
+    {
+      "t": 1798333785072,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100945.072-1159-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798333799667,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100959.667-1160-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 593
+    },
+    {
+      "t": 1798333802642,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101002.642-1161-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798333853574,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101053.574-1162-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 157
+    },
+    {
+      "t": 1798333856653,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101056.653-1163-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63843,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 323,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798334141567,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101541.568-1164-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1080
+    },
+    {
+      "t": 1798334152094,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101552.094-1165-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798334177865,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101617.865-1166-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 588
+    },
+    {
+      "t": 1798334180663,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101620.663-1167-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1798334181035,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101621.035-1168-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 310,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798334181388,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101621.389-1169-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 257,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798334484329,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102124.330-1170-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 507,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798334484899,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102124.899-1171-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 236,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798334489465,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102129.465-1172-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 177
+    },
+    {
+      "t": 1798334492376,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102132.376-1173-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63844,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 349,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798334740519,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102540.520-1174-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1186
+    },
+    {
+      "t": 1798334751058,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102551.058-1175-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798334766685,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102606.685-1176-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 775
+    },
+    {
+      "t": 1798334770443,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102610.443-1177-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1798334892282,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102812.282-1178-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 230
+    },
+    {
+      "t": 1798334919849,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102839.849-1179-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63845,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 389,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.27-5.40.13AM-debug.log",
+    "bytes": 337917,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 425388,
+    "raw_bytes": 6064770,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261227-094049.477-1100-quest_world-100000000.json",
+      "20261227-094059.816-1101-coop_get_list-100000000.json",
+      "20261227-094255.297-1102-quest_get_event_list-100000000.json",
+      "20261227-094256.128-1103-shop_get_equipment_shop_list-100000000.json",
+      "20261227-094301.139-1104-quest_field-100000000.json",
+      "20261227-094301.541-1105-quest_get_quest_condition-100000000.json",
+      "20261227-094335.308-1106-user_set_party_info-100000000.json",
+      "20261227-094337.848-1107-friend_supporters-100000000.json",
+      "20261227-094341.783-1108-quest_quest_start-100000000.json",
+      "20261227-094438.612-1109-quest_quest_end-100000000.json",
+      "20261227-094449.144-1110-util_save_client_data-100000000.json",
+      "20261227-094502.126-1111-quest_world-100000000.json",
+      "20261227-094504.806-1112-coop_get_list-100000000.json",
+      "20261227-094632.781-1113-friend_supporters-100000000.json",
+      "20261227-094636.645-1114-quest_quest_start-100000000.json",
+      "20261227-094902.296-1115-quest_quest_end-100000000.json",
+      "20261227-094912.802-1116-util_save_client_data-100000000.json",
+      "20261227-095120.827-1117-quest_world-100000000.json",
+      "20261227-095123.946-1118-coop_get_list-100000000.json",
+      "20261227-095124.297-1119-quest_field-100000000.json",
+      "20261227-095124.651-1120-quest_get_quest_condition-100000000.json",
+      "20261227-095136.319-1121-friend_supporters-100000000.json",
+      "20261227-095139.961-1122-quest_quest_start-100000000.json",
+      "20261227-095258.098-1123-quest_quest_end-100000000.json",
+      "20261227-095308.626-1124-util_save_client_data-100000000.json",
+      "20261227-095320.991-1125-quest_world-100000000.json",
+      "20261227-095324.063-1126-coop_get_list-100000000.json",
+      "20261227-095328.743-1127-friend_supporters-100000000.json",
+      "20261227-095331.623-1128-quest_quest_start-100000000.json",
+      "20261227-095708.735-1129-quest_quest_end-100000000.json",
+      "20261227-095719.244-1130-util_save_client_data-100000000.json",
+      "20261227-095813.091-1131-quest_world-100000000.json",
+      "20261227-095815.929-1132-coop_get_list-100000000.json",
+      "20261227-095816.278-1133-quest_field-100000000.json",
+      "20261227-095816.629-1134-quest_get_quest_condition-100000000.json",
+      "20261227-095837.247-1135-friend_supporters-100000000.json",
+      "20261227-095910.943-1136-quest_quest_start-100000000.json",
+      "20261227-100045.625-1137-quest_quest_end-100000000.json",
+      "20261227-100056.152-1138-util_save_client_data-100000000.json",
+      "20261227-100107.460-1139-quest_world-100000000.json",
+      "20261227-100110.340-1140-coop_get_list-100000000.json",
+      "20261227-100117.824-1141-quest_quest_skip-100000000.json",
+      "20261227-100140.472-1142-quest_get_event_list-100000000.json",
+      "20261227-100141.126-1143-mission_get_mission-100000000.json",
+      "20261227-100157.018-1144-mission_get_mission_rewards-100000000.json",
+      "20261227-100313.931-1145-shop_get_equipment_shop_list-100000000.json",
+      "20261227-100314.228-1146-shop_get_equipment_shop_products-100000000.json",
+      "20261227-100321.104-1147-shop_purchase_equipment_shop_product-100000000.json",
+      "20261227-100324.000-1148-shop_purchase_equipment_shop_product-100000000.json",
+      "20261227-100434.211-1149-shop_purchase_equipment_shop_product-100000000.json",
+      "20261227-100437.139-1150-shop_purchase_equipment_shop_product-100000000.json",
+      "20261227-100506.685-1151-quest_get_event_list-100000000.json",
+      "20261227-100507.442-1152-shop_get_equipment_shop_list-100000000.json",
+      "20261227-100513.932-1153-quest_field-100000000.json",
+      "20261227-100514.330-1154-quest_get_quest_condition-100000000.json",
+      "20261227-100828.958-1155-user_set_party_info-100000000.json",
+      "20261227-100835.751-1156-friend_supporters-100000000.json",
+      "20261227-100839.259-1157-quest_quest_start-100000000.json",
+      "20261227-100934.561-1158-quest_quest_end-100000000.json",
+      "20261227-100945.072-1159-util_save_client_data-100000000.json",
+      "20261227-100959.667-1160-quest_world-100000000.json",
+      "20261227-101002.642-1161-coop_get_list-100000000.json",
+      "20261227-101053.574-1162-friend_supporters-100000000.json",
+      "20261227-101056.653-1163-quest_quest_start-100000000.json",
+      "20261227-101541.568-1164-quest_quest_end-100000000.json",
+      "20261227-101552.094-1165-util_save_client_data-100000000.json",
+      "20261227-101617.865-1166-quest_world-100000000.json",
+      "20261227-101620.663-1167-coop_get_list-100000000.json",
+      "20261227-101621.035-1168-quest_field-100000000.json",
+      "20261227-101621.389-1169-quest_get_quest_condition-100000000.json",
+      "20261227-102124.330-1170-quest_field-100000000.json",
+      "20261227-102124.899-1171-quest_get_quest_condition-100000000.json",
+      "20261227-102129.465-1172-friend_supporters-100000000.json",
+      "20261227-102132.376-1173-quest_quest_start-100000000.json",
+      "20261227-102540.520-1174-quest_quest_end-100000000.json",
+      "20261227-102551.058-1175-util_save_client_data-100000000.json",
+      "20261227-102606.685-1176-quest_world-100000000.json",
+      "20261227-102610.443-1177-coop_get_list-100000000.json",
+      "20261227-102812.282-1178-friend_supporters-100000000.json",
+      "20261227-102839.849-1179-quest_quest_start-100000000.json"
+    ]
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20261227-013024-815212"
+}
