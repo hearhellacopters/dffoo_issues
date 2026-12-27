@@ -1,0 +1,1321 @@
+{
+  "v": 1,
+  "sent_at": 1798346700060,
+  "title": "no death audio",
+  "description": "it should be that on death enemies have death screams but the past 3 clears have no screams and 0 audio on their death. it was the dragons, ghosts, and machines so far that have had none.",
+  "expected": "death audio",
+  "steps": "play a crystal level 3 run? same units maybe",
+  "area": "battle",
+  "problem": "missing",
+  "frequency": "sometimes",
+  "error_code": 0,
+  "field": {
+    "id": 2029,
+    "name": "Crystal Quests"
+  },
+  "quest_id": 0,
+  "characters": [
+    {
+      "id": 33,
+      "name": "Cecil Harvey (Paladin)"
+    },
+    {
+      "id": 8,
+      "name": "Hope Estheim"
+    },
+    {
+      "id": 10,
+      "name": "Warrior of Light"
+    }
+  ],
+  "moment": {
+    "t": 1798346506710,
+    "kind": "api",
+    "endpoint": "quest_quest_end",
+    "player_id": "100000000",
+    "status": 0,
+    "trace": "20261226-204146.710-1930-quest_quest_end-100000000.json",
+    "device_type": 2,
+    "ver": 1035001,
+    "ms": 525
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "D4C",
+    "rank": 46,
+    "party": [
+      {
+        "id": 33,
+        "name": "Cecil Harvey (Paladin)"
+      },
+      {
+        "id": 8,
+        "name": "Hope Estheim"
+      },
+      {
+        "id": 10,
+        "name": "Warrior of Light"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "110.0.5481.154",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "ZhqfLexD",
+    "tester": "zeck1422",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 10 Pro",
+      "os_release": "10.0.19045",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i5-3570K CPU @ 3.40GHz",
+      "cores": 4,
+      "memory_gb": 32,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.3"
+    },
+    "server_version": "0.1.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 561,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798343458478,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195058.478-1866-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 8,
+        "summon_id": 50,
+        "board_id": 50,
+        "board_num": 0
+      },
+      "ms": 127
+    },
+    {
+      "t": 1798343463406,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195103.406-1867-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 8,
+        "summon_id": 50,
+        "board_id": 50,
+        "board_num": 0
+      },
+      "ms": 147
+    },
+    {
+      "t": 1798343475428,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195115.428-1868-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 8,
+        "ins_weapon_id": 100000944,
+        "ins_guard_id": 100001028,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 5444,
+        "decoration_skin_id": -1
+      },
+      "ms": 55
+    },
+    {
+      "t": 1798343482120,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195122.120-1869-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 8,
+        "ins_weapon_id": 100000944,
+        "ins_guard_id": 100001028,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 5444,
+        "decoration_skin_id": -1
+      },
+      "ms": 59
+    },
+    {
+      "t": 1798343492789,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195132.789-1870-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 8,
+        "ins_weapon_id": 100000944,
+        "ins_guard_id": 100001028,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 5444,
+        "decoration_skin_id": -1
+      },
+      "ms": 53
+    },
+    {
+      "t": 1798343498959,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195138.959-1871-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 51
+    },
+    {
+      "t": 1798343499057,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261226-195139.057-1872-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41,
+      "routine": true
+    },
+    {
+      "t": 1798343499159,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195139.159-1873-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 35
+    },
+    {
+      "t": 1798343499241,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195139.241-1874-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798343499291,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195139.291-1875-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798343500758,
+      "kind": "api",
+      "endpoint": "login_login_bonus_check",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195140.758-1876-login_login_bonus_check-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798343500841,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195140.841-1877-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798343501862,
+      "kind": "api",
+      "endpoint": "presentbox_receive",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195141.862-1878-presentbox_receive-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1798343503012,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195143.012-1879-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 39
+    },
+    {
+      "t": 1798343504229,
+      "kind": "api",
+      "endpoint": "presentbox_receive",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195144.229-1880-presentbox_receive-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 300
+    },
+    {
+      "t": 1798343505260,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195145.260-1881-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 49
+    },
+    {
+      "t": 1798343513857,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195153.857-1882-gacha_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 57
+    },
+    {
+      "t": 1798343533412,
+      "kind": "api",
+      "endpoint": "shop_get_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195213.412-1883-shop_get_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798343537571,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195217.571-1884-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798343537673,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195217.673-1885-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 210
+    },
+    {
+      "t": 1798343542131,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195222.131-1886-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 71
+    },
+    {
+      "t": 1798343553276,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195233.276-1887-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1,
+        "eqsi_id": 101242,
+        "count": 1
+      },
+      "ms": 135
+    },
+    {
+      "t": 1798343557610,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195237.610-1888-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798343557694,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195237.694-1889-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 240
+    },
+    {
+      "t": 1798343563054,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195243.054-1890-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 355
+    },
+    {
+      "t": 1798343563084,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195243.409-1891-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1303
+    },
+    {
+      "t": 1798343566451,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195246.451-1892-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1798343584161,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195304.161-1893-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 278
+    },
+    {
+      "t": 1798343586164,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195306.164-1894-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798343589213,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195309.213-1895-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 474
+    },
+    {
+      "t": 1798343589711,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195309.711-1896-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1798343590994,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195310.994-1897-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 196,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798343591229,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195311.229-1898-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 65,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798343594834,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195314.834-1899-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798343619084,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195339.084-1900-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 90000,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0,
+        "field_id": 2029
+      },
+      "ms": 154,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798343781019,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195621.019-1901-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 53
+    },
+    {
+      "t": 1798343785220,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195625.220-1902-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798343785571,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195625.571-1903-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 436
+    },
+    {
+      "t": 1798343789829,
+      "kind": "api",
+      "endpoint": "quest_quest_change",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195629.829-1904-quest_quest_change-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029
+      },
+      "ms": 80,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798343789962,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195629.962-1905-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 132,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798343790130,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195630.130-1906-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 74,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798343802819,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-195642.819-1907-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 90021,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0,
+        "field_id": 2029
+      },
+      "ms": 118,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798344682551,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201122.551-1908-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 642
+    },
+    {
+      "t": 1798344693071,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201133.071-1909-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798344718973,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201158.973-1910-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 301
+    },
+    {
+      "t": 1798344721016,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201201.016-1911-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798344721363,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201201.363-1912-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 315
+    },
+    {
+      "t": 1798344721754,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201201.754-1913-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 169,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798344721955,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201201.955-1914-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 68,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798344820289,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201340.289-1915-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 90018,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0,
+        "field_id": 2029
+      },
+      "ms": 139,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798345432698,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202352.699-1916-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 509
+    },
+    {
+      "t": 1798345443237,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202403.238-1917-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798345455100,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202415.100-1918-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 282
+    },
+    {
+      "t": 1798345457020,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202417.020-1919-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798345457372,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202417.372-1920-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 289
+    },
+    {
+      "t": 1798345457742,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202417.743-1921-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 155,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798345457927,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202417.927-1922-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 62,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798345477107,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202437.108-1923-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798345482828,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202442.828-1924-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1798345489878,
+      "kind": "api",
+      "endpoint": "user_learn_crystal_board",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202449.878-1925-user_learn_crystal_board-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "color_id": 6
+      },
+      "ms": 105
+    },
+    {
+      "t": 1798345518660,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202518.660-1926-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 68
+    },
+    {
+      "t": 1798345520473,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202520.473-1927-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 489
+    },
+    {
+      "t": 1798345521050,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202521.050-1928-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798345549082,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202549.082-1929-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 90019,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0,
+        "field_id": 2029
+      },
+      "ms": 140,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798346506710,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204146.710-1930-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 525
+    },
+    {
+      "t": 1798346517907,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204157.907-1931-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798346538130,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204218.130-1932-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 296
+    },
+    {
+      "t": 1798346540160,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204220.160-1933-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798346540528,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204220.528-1934-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 358
+    },
+    {
+      "t": 1798346540952,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204220.952-1935-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 153,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798346541136,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204221.136-1936-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 142,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798346544133,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204224.133-1937-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 354
+    },
+    {
+      "t": 1798346544572,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204224.572-1938-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798346550633,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204230.633-1939-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 62
+    },
+    {
+      "t": 1798346550748,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261226-204230.748-1940-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38,
+      "routine": true
+    },
+    {
+      "t": 1798346550829,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204230.829-1941-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798346550965,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204230.965-1942-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798346556950,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204236.950-1943-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798346559183,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204239.183-1944-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798346560356,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-204240.357-1945-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 33
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.26-2.45.36PM-debug.log",
+    "bytes": 1048466,
+    "cut": true
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 458711,
+    "raw_bytes": 6720525,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261226-195058.478-1866-user_learn_summonboard-100000000.json",
+      "20261226-195103.406-1867-user_learn_summonboard-100000000.json",
+      "20261226-195115.428-1868-useritem_set_equipment-100000000.json",
+      "20261226-195122.120-1869-useritem_set_equipment-100000000.json",
+      "20261226-195132.789-1870-useritem_set_equipment-100000000.json",
+      "20261226-195138.959-1871-quest_get_quest_schedule-100000000.json",
+      "20261226-195139.057-1872-payment_get_products-100000000.json",
+      "20261226-195139.159-1873-presentbox_get_list-100000000.json",
+      "20261226-195139.241-1874-coop_get_list-100000000.json",
+      "20261226-195139.291-1875-info_get_information_list-100000000.json",
+      "20261226-195140.758-1876-login_login_bonus_check-100000000.json",
+      "20261226-195140.841-1877-presentbox_get_list-100000000.json",
+      "20261226-195141.862-1878-presentbox_receive-100000000.json",
+      "20261226-195143.012-1879-presentbox_get_list-100000000.json",
+      "20261226-195144.229-1880-presentbox_receive-100000000.json",
+      "20261226-195145.260-1881-presentbox_get_list-100000000.json",
+      "20261226-195153.857-1882-gacha_get_list-100000000.json",
+      "20261226-195213.412-1883-shop_get_shop_products-100000000.json",
+      "20261226-195217.571-1884-shop_get_equipment_shop_list-100000000.json",
+      "20261226-195217.673-1885-shop_get_equipment_shop_products-100000000.json",
+      "20261226-195222.131-1886-shop_get_equipment_shop_products-100000000.json",
+      "20261226-195233.276-1887-shop_purchase_equipment_shop_product-100000000.json",
+      "20261226-195237.610-1888-shop_get_equipment_shop_list-100000000.json",
+      "20261226-195237.694-1889-shop_get_equipment_shop_products-100000000.json",
+      "20261226-195243.054-1890-quest_get_event_list-100000000.json",
+      "20261226-195243.409-1891-mission_get_mission-100000000.json",
+      "20261226-195246.451-1892-mission_get_mission_rewards-100000000.json",
+      "20261226-195304.161-1893-quest_world-100000000.json",
+      "20261226-195306.164-1894-coop_get_list-100000000.json",
+      "20261226-195309.213-1895-quest_get_event_list-100000000.json",
+      "20261226-195309.711-1896-shop_get_equipment_shop_list-100000000.json",
+      "20261226-195310.994-1897-quest_field-100000000.json",
+      "20261226-195311.229-1898-quest_get_quest_condition-100000000.json",
+      "20261226-195314.834-1899-util_save_client_data-100000000.json",
+      "20261226-195339.084-1900-quest_quest_start-100000000.json",
+      "20261226-195621.019-1901-quest_quest_continue-100000000.json",
+      "20261226-195625.220-1902-coop_get_list-100000000.json",
+      "20261226-195625.571-1903-quest_get_event_list-100000000.json",
+      "20261226-195629.829-1904-quest_quest_change-100000000.json",
+      "20261226-195629.962-1905-quest_field-100000000.json",
+      "20261226-195630.130-1906-quest_get_quest_condition-100000000.json",
+      "20261226-195642.819-1907-quest_quest_start-100000000.json",
+      "20261226-201122.551-1908-quest_quest_end-100000000.json",
+      "20261226-201133.071-1909-util_save_client_data-100000000.json",
+      "20261226-201158.973-1910-quest_world-100000000.json",
+      "20261226-201201.016-1911-coop_get_list-100000000.json",
+      "20261226-201201.363-1912-quest_get_event_list-100000000.json",
+      "20261226-201201.754-1913-quest_field-100000000.json",
+      "20261226-201201.955-1914-quest_get_quest_condition-100000000.json",
+      "20261226-201340.289-1915-quest_quest_start-100000000.json",
+      "20261226-202352.699-1916-quest_quest_end-100000000.json",
+      "20261226-202403.238-1917-util_save_client_data-100000000.json",
+      "20261226-202415.100-1918-quest_world-100000000.json",
+      "20261226-202417.020-1919-coop_get_list-100000000.json",
+      "20261226-202417.372-1920-quest_get_event_list-100000000.json",
+      "20261226-202417.743-1921-quest_field-100000000.json",
+      "20261226-202417.927-1922-quest_get_quest_condition-100000000.json",
+      "20261226-202437.108-1923-util_save_client_data-100000000.json",
+      "20261226-202442.828-1924-util_save_client_data-100000000.json",
+      "20261226-202449.878-1925-user_learn_crystal_board-100000000.json",
+      "20261226-202518.660-1926-coop_get_list-100000000.json",
+      "20261226-202520.473-1927-quest_get_event_list-100000000.json",
+      "20261226-202521.050-1928-shop_get_equipment_shop_list-100000000.json",
+      "20261226-202549.082-1929-quest_quest_start-100000000.json",
+      "20261226-204146.710-1930-quest_quest_end-100000000.json",
+      "20261226-204157.907-1931-util_save_client_data-100000000.json",
+      "20261226-204218.130-1932-quest_world-100000000.json",
+      "20261226-204220.160-1933-coop_get_list-100000000.json",
+      "20261226-204220.528-1934-quest_get_event_list-100000000.json",
+      "20261226-204220.952-1935-quest_field-100000000.json",
+      "20261226-204221.136-1936-quest_get_quest_condition-100000000.json",
+      "20261226-204224.133-1937-quest_get_event_list-100000000.json",
+      "20261226-204224.572-1938-shop_get_equipment_shop_list-100000000.json",
+      "20261226-204230.633-1939-quest_get_quest_schedule-100000000.json",
+      "20261226-204230.748-1940-payment_get_products-100000000.json",
+      "20261226-204230.829-1941-presentbox_get_list-100000000.json",
+      "20261226-204230.965-1942-info_get_information_list-100000000.json",
+      "20261226-204236.950-1943-coop_get_list-100000000.json",
+      "20261226-204239.183-1944-info_get_information_list-100000000.json",
+      "20261226-204240.357-1945-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "zeck1422",
+  "install_id": "ZhqfLexD",
+  "report_id": "20261227-044501-477795"
+}
