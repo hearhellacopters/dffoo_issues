@@ -1,0 +1,1232 @@
+{
+  "v": 1,
+  "sent_at": 1798331290304,
+  "title": "Missions are not syncing up",
+  "description": "Checked my Ch.3 missions and the normal mode shows 32/33 while hard shows 21/33. I've only been completing them on hard",
+  "expected": "I thought the progress would be the same",
+  "steps": "Complete some quests in a new chapter on hard and check if the missions are synced. I haven't tried on others yet, only noticed on ch 3.",
+  "area": "missions",
+  "problem": "visual",
+  "frequency": "",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Onion",
+    "rank": 22,
+    "party": [
+      {
+        "id": 115,
+        "name": "Cinque"
+      },
+      {
+        "id": 79,
+        "name": "Jecht"
+      },
+      {
+        "id": 35,
+        "name": "Squall Leonhart"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Chrome",
+    "version": "110.0.0.0",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "09Bf4HcM",
+    "tester": "onion__knight",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26200",
+      "arch": "x64",
+      "cpu": "12th Gen Intel(R) Core(TM) i7-12650H",
+      "cores": 16,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.3"
+    },
+    "server_version": "0.1.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 290,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798328870606,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184750.606-839-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798328884262,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184804.262-840-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 162
+    },
+    {
+      "t": 1798328884309,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184804.424-841-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 148
+    },
+    {
+      "t": 1798328895342,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184815.342-842-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798328898073,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184818.073-843-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 501,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 82,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798328909856,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184829.856-844-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 499
+    },
+    {
+      "t": 1798328914366,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184834.366-845-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1798328926929,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184846.929-846-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 246
+    },
+    {
+      "t": 1798328926988,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184847.175-847-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 220
+    },
+    {
+      "t": 1798328938724,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184858.724-848-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 62
+    },
+    {
+      "t": 1798328940629,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184900.629-849-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 357,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 93,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798328976724,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184936.724-850-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 317
+    },
+    {
+      "t": 1798328981246,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184941.246-851-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 75
+    },
+    {
+      "t": 1798328997093,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184957.093-852-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 255
+    },
+    {
+      "t": 1798328997153,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-184957.348-853-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 228
+    },
+    {
+      "t": 1798329009524,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185009.524-854-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 92
+    },
+    {
+      "t": 1798329011554,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185011.554-855-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 486,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 98,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798329034151,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185034.152-856-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 335
+    },
+    {
+      "t": 1798329038684,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185038.685-857-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 90
+    },
+    {
+      "t": 1798329051909,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185051.910-858-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 249
+    },
+    {
+      "t": 1798329051972,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185052.158-859-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 220
+    },
+    {
+      "t": 1798329052257,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185052.257-860-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 2
+      },
+      "ms": 103,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798329052419,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185052.420-861-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 2
+      },
+      "ms": 47,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798329057883,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185057.883-862-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1798329060607,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185100.607-863-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 400,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 78,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798329072452,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185112.453-864-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 341
+    },
+    {
+      "t": 1798329076952,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185116.952-865-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798329086991,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185126.991-866-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 275
+    },
+    {
+      "t": 1798329087052,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185127.266-867-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 257
+    },
+    {
+      "t": 1798329092135,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185132.135-868-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1798329094171,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185134.171-869-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 502,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 75,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798329105965,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185145.965-870-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 363
+    },
+    {
+      "t": 1798329110486,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185150.486-871-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798329120933,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185200.933-872-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 210
+    },
+    {
+      "t": 1798329121067,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185201.143-873-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 119
+    },
+    {
+      "t": 1798329124618,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185204.618-874-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 306,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 76,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798329128256,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185208.256-875-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 563
+    },
+    {
+      "t": 1798329129062,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185209.062-876-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 184
+    },
+    {
+      "t": 1798329133821,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185213.821-877-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1798329136018,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185216.018-878-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798329136035,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185216.050-879-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 358,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 83,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798329166584,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185246.584-880-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 327
+    },
+    {
+      "t": 1798329177787,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185257.787-881-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 64
+    },
+    {
+      "t": 1798329194922,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185314.922-882-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 196
+    },
+    {
+      "t": 1798329194975,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185315.118-883-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 175
+    },
+    {
+      "t": 1798329203036,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185323.036-884-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1798329204923,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185324.923-885-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 476,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 94,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798329225247,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185345.247-886-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 429
+    },
+    {
+      "t": 1798329229758,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185349.758-887-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1798329241573,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185401.573-888-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 206
+    },
+    {
+      "t": 1798329241699,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185401.779-889-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 127
+    },
+    {
+      "t": 1798329245746,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185405.747-890-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 213
+    },
+    {
+      "t": 1798329245761,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185405.959-891-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 485
+    },
+    {
+      "t": 1798329248054,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185408.054-892-mission_get_mission_reward-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "mission_id": 1045,
+        "day_id": 0
+      },
+      "ms": 60
+    },
+    {
+      "t": 1798329250722,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185410.722-893-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798329250801,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185410.801-894-friend_friends-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 0
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798329250813,
+      "kind": "api",
+      "endpoint": "friend_following_users",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185410.835-895-friend_following_users-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0
+      },
+      "ms": 57
+    },
+    {
+      "t": 1798329250833,
+      "kind": "api",
+      "endpoint": "friend_followers",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185410.870-896-friend_followers-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0
+      },
+      "ms": 66
+    },
+    {
+      "t": 1798329254108,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185414.108-897-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 310
+    },
+    {
+      "t": 1798329254134,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185414.418-898-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 865
+    },
+    {
+      "t": 1798329304751,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-185504.751-899-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798330796317,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-191956.318-900-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1324
+    },
+    {
+      "t": 1798330796559,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-191957.641-901-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1148
+    },
+    {
+      "t": 1798330797730,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-191957.730-902-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 3,
+        "difficulty_mode": 2
+      },
+      "ms": 159,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798330798000,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-191958.000-903-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 3,
+        "difficulty_mode": 2
+      },
+      "ms": 126,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798330810469,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192010.469-904-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 98
+    },
+    {
+      "t": 1798330814307,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192014.307-905-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 2881,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 90,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798330902571,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192142.571-906-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 550
+    },
+    {
+      "t": 1798330913075,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192153.075-907-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1798330931534,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192211.534-908-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 225
+    },
+    {
+      "t": 1798330931591,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192211.759-909-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 199
+    },
+    {
+      "t": 1798330945968,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192225.968-910-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798330946056,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261226-192226.056-911-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43,
+      "routine": true
+    },
+    {
+      "t": 1798330946164,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192226.164-912-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 53
+    },
+    {
+      "t": 1798330946326,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192226.327-913-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1798330948025,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192228.025-914-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 71
+    },
+    {
+      "t": 1798330954121,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192234.121-915-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798330955881,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192235.881-916-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798331128631,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192528.631-917-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 360
+    },
+    {
+      "t": 1798331128657,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-192528.991-918-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 595
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.26-2.38.33PM-debug.log",
+    "bytes": 277071,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 491916,
+    "raw_bytes": 8479871,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261226-184750.606-839-util_save_client_data-100000000.json",
+      "20261226-184804.262-840-quest_world-100000000.json",
+      "20261226-184804.424-841-coop_get_list-100000000.json",
+      "20261226-184815.342-842-friend_supporters-100000000.json",
+      "20261226-184818.073-843-quest_quest_start-100000000.json",
+      "20261226-184829.856-844-quest_quest_end-100000000.json",
+      "20261226-184834.366-845-util_save_client_data-100000000.json",
+      "20261226-184846.929-846-quest_world-100000000.json",
+      "20261226-184847.175-847-coop_get_list-100000000.json",
+      "20261226-184858.724-848-friend_supporters-100000000.json",
+      "20261226-184900.629-849-quest_quest_start-100000000.json",
+      "20261226-184936.724-850-quest_quest_end-100000000.json",
+      "20261226-184941.246-851-util_save_client_data-100000000.json",
+      "20261226-184957.093-852-quest_world-100000000.json",
+      "20261226-184957.348-853-coop_get_list-100000000.json",
+      "20261226-185009.524-854-friend_supporters-100000000.json",
+      "20261226-185011.554-855-quest_quest_start-100000000.json",
+      "20261226-185034.152-856-quest_quest_end-100000000.json",
+      "20261226-185038.685-857-util_save_client_data-100000000.json",
+      "20261226-185051.910-858-quest_world-100000000.json",
+      "20261226-185052.158-859-coop_get_list-100000000.json",
+      "20261226-185052.257-860-quest_field-100000000.json",
+      "20261226-185052.420-861-quest_get_quest_condition-100000000.json",
+      "20261226-185057.883-862-friend_supporters-100000000.json",
+      "20261226-185100.607-863-quest_quest_start-100000000.json",
+      "20261226-185112.453-864-quest_quest_end-100000000.json",
+      "20261226-185116.952-865-util_save_client_data-100000000.json",
+      "20261226-185126.991-866-quest_world-100000000.json",
+      "20261226-185127.266-867-coop_get_list-100000000.json",
+      "20261226-185132.135-868-friend_supporters-100000000.json",
+      "20261226-185134.171-869-quest_quest_start-100000000.json",
+      "20261226-185145.965-870-quest_quest_end-100000000.json",
+      "20261226-185150.486-871-util_save_client_data-100000000.json",
+      "20261226-185200.933-872-quest_world-100000000.json",
+      "20261226-185201.143-873-coop_get_list-100000000.json",
+      "20261226-185204.618-874-quest_quest_start-100000000.json",
+      "20261226-185208.256-875-quest_quest_end-100000000.json",
+      "20261226-185209.062-876-quest_world-100000000.json",
+      "20261226-185213.821-877-friend_supporters-100000000.json",
+      "20261226-185216.018-878-coop_get_list-100000000.json",
+      "20261226-185216.050-879-quest_quest_start-100000000.json",
+      "20261226-185246.584-880-quest_quest_end-100000000.json",
+      "20261226-185257.787-881-util_save_client_data-100000000.json",
+      "20261226-185314.922-882-quest_world-100000000.json",
+      "20261226-185315.118-883-coop_get_list-100000000.json",
+      "20261226-185323.036-884-friend_supporters-100000000.json",
+      "20261226-185324.923-885-quest_quest_start-100000000.json",
+      "20261226-185345.247-886-quest_quest_end-100000000.json",
+      "20261226-185349.758-887-util_save_client_data-100000000.json",
+      "20261226-185401.573-888-quest_world-100000000.json",
+      "20261226-185401.779-889-coop_get_list-100000000.json",
+      "20261226-185405.747-890-quest_get_event_list-100000000.json",
+      "20261226-185405.959-891-mission_get_mission-100000000.json",
+      "20261226-185408.054-892-mission_get_mission_reward-100000000.json",
+      "20261226-185410.722-893-coop_get_list-100000000.json",
+      "20261226-185410.801-894-friend_friends-100000000.json",
+      "20261226-185410.835-895-friend_following_users-100000000.json",
+      "20261226-185410.870-896-friend_followers-100000000.json",
+      "20261226-185414.108-897-quest_get_event_list-100000000.json",
+      "20261226-185414.418-898-mission_get_mission-100000000.json",
+      "20261226-185504.751-899-coop_get_list-100000000.json",
+      "20261226-191956.318-900-quest_world-100000000.json",
+      "20261226-191957.641-901-coop_get_list-100000000.json",
+      "20261226-191957.730-902-quest_field-100000000.json",
+      "20261226-191958.000-903-quest_get_quest_condition-100000000.json",
+      "20261226-192010.469-904-friend_supporters-100000000.json",
+      "20261226-192014.307-905-quest_quest_start-100000000.json",
+      "20261226-192142.571-906-quest_quest_end-100000000.json",
+      "20261226-192153.075-907-util_save_client_data-100000000.json",
+      "20261226-192211.534-908-quest_world-100000000.json",
+      "20261226-192211.759-909-coop_get_list-100000000.json",
+      "20261226-192225.968-910-quest_get_quest_schedule-100000000.json",
+      "20261226-192226.056-911-payment_get_products-100000000.json",
+      "20261226-192226.164-912-presentbox_get_list-100000000.json",
+      "20261226-192226.327-913-info_get_information_list-100000000.json",
+      "20261226-192228.025-914-coop_get_list-100000000.json",
+      "20261226-192234.121-915-info_get_information_list-100000000.json",
+      "20261226-192235.881-916-info_get_information_detail-100000000.json",
+      "20261226-192528.631-917-mission_get_mission-100000000.json",
+      "20261226-192528.991-918-quest_get_event_list-100000000.json"
+    ]
+  },
+  "reported_by": "onion__knight",
+  "install_id": "09Bf4HcM",
+  "report_id": "20261227-002813-87eff3"
+}
