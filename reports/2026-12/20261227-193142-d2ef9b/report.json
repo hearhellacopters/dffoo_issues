@@ -1,0 +1,1288 @@
+{
+  "v": 1,
+  "sent_at": 1798399907114,
+  "title": "No unlock description",
+  "description": "For the quests after the last one unlocked there is no unlock condition showed only an empty box",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "missing",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 1957,
+    "name": "Token Challenge Summer Special Co-op Pt. 1"
+  },
+  "quest_id": 3,
+  "characters": [],
+  "moment": {
+    "t": 1798399769028,
+    "kind": "api",
+    "endpoint": "info_get_information_list",
+    "player_id": "100000000",
+    "status": 0,
+    "trace": "20261227-202929.028-3196-info_get_information_list-100000000.json",
+    "device_type": 2,
+    "ver": 1035001,
+    "ms": 37
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Einar",
+    "rank": 50,
+    "party": [
+      {
+        "id": 171,
+        "name": "Lunafreya Nox Fleuret"
+      },
+      {
+        "id": 10,
+        "name": "Warrior of Light"
+      },
+      {
+        "id": 144,
+        "name": "Aranea Highwind"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "8HIBAxTZ",
+    "tester": "carnifex00",
+    "system": {
+      "platform": "darwin",
+      "os": "Darwin Kernel Version 27.3.0: Sat Nov 14 16:55:23 PST 2026; root:xnu-13432.61.2~6/RELEASE_ARM64_T8103",
+      "os_release": "27.3.0",
+      "arch": "arm64",
+      "cpu": "Apple M1",
+      "cores": 8,
+      "memory_gb": 8,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.3"
+    },
+    "server_version": "0.1.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 1900,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798398691747,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201131.747-3118-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 79186,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 87,
+      "field": {
+        "id": 2035,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1798398823862,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201343.863-3119-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 2
+      },
+      "ms": 64
+    },
+    {
+      "t": 1798398830160,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201350.160-3120-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1798398832540,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201352.540-3121-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 179
+    },
+    {
+      "t": 1798398833062,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201353.062-3122-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798398836849,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201356.849-3123-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 993,
+        "difficulty_mode": 1
+      },
+      "ms": 112,
+      "field": {
+        "id": 993,
+        "name": "Dare to Defy"
+      }
+    },
+    {
+      "t": 1798398837038,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201357.038-3124-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 993,
+        "difficulty_mode": 1
+      },
+      "ms": 27,
+      "field": {
+        "id": 993,
+        "name": "Dare to Defy"
+      }
+    },
+    {
+      "t": 1798398852226,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201412.227-3125-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53936,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 83,
+      "field": {
+        "id": 993,
+        "name": "Dare to Defy"
+      }
+    },
+    {
+      "t": 1798399158749,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201918.750-3126-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 100
+    },
+    {
+      "t": 1798399161647,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201921.647-3127-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 162
+    },
+    {
+      "t": 1798399165568,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201925.568-3128-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798399166079,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201926.079-3129-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 993,
+        "difficulty_mode": 1
+      },
+      "ms": 117,
+      "field": {
+        "id": 993,
+        "name": "Dare to Defy"
+      }
+    },
+    {
+      "t": 1798399166274,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201926.274-3130-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 993,
+        "difficulty_mode": 1
+      },
+      "ms": 50,
+      "field": {
+        "id": 993,
+        "name": "Dare to Defy"
+      }
+    },
+    {
+      "t": 1798399168432,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201928.432-3131-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 161
+    },
+    {
+      "t": 1798399169050,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201929.050-3132-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798399172018,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201932.018-3133-quest_get_field_reward-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 993
+      },
+      "ms": 68
+    },
+    {
+      "t": 1798399182267,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201942.268-3134-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798399182406,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-201942.407-3135-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32,
+      "routine": true
+    },
+    {
+      "t": 1798399182540,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201942.540-3136-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798399182671,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201942.671-3137-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798399182781,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201942.781-3138-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798399185946,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201945.946-3139-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798399188198,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-201948.198-3140-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798399215957,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202015.957-3141-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798399218202,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202018.202-3142-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 155
+    },
+    {
+      "t": 1798399218669,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202018.669-3143-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798399237702,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202037.702-3144-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798399237920,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-202037.920-3145-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38,
+      "routine": true
+    },
+    {
+      "t": 1798399238087,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202038.087-3146-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798399238252,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202038.252-3147-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798399238360,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202038.360-3148-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798399241872,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202041.872-3149-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798399247798,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202047.798-3150-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 42
+    },
+    {
+      "t": 1798399286922,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202126.922-3151-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1798399298881,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202138.881-3152-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 166
+    },
+    {
+      "t": 1798399299344,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202139.344-3153-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798399338023,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202218.023-3154-quest_get_field_reward-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 1957
+      },
+      "ms": 70
+    },
+    {
+      "t": 1798399345431,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202225.432-3155-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1957,
+        "difficulty_mode": 1
+      },
+      "ms": 102,
+      "field": {
+        "id": 1957,
+        "name": "Token Challenge Summer Special Co-op Pt. 1"
+      }
+    },
+    {
+      "t": 1798399345617,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202225.617-3156-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1957,
+        "difficulty_mode": 1
+      },
+      "ms": 52,
+      "field": {
+        "id": 1957,
+        "name": "Token Challenge Summer Special Co-op Pt. 1"
+      }
+    },
+    {
+      "t": 1798399357628,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202237.629-3157-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1798399363205,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202243.205-3158-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 80950,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 75,
+      "field": {
+        "id": 1957,
+        "name": "Token Challenge Summer Special Co-op Pt. 1"
+      }
+    },
+    {
+      "t": 1798399388404,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202308.404-3159-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 232
+    },
+    {
+      "t": 1798399398845,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202318.845-3160-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798399414413,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202334.414-3161-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 153
+    },
+    {
+      "t": 1798399418502,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202338.502-3162-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798399419014,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202339.014-3163-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1957,
+        "difficulty_mode": 1
+      },
+      "ms": 91,
+      "field": {
+        "id": 1957,
+        "name": "Token Challenge Summer Special Co-op Pt. 1"
+      }
+    },
+    {
+      "t": 1798399419233,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202339.233-3164-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1957,
+        "difficulty_mode": 1
+      },
+      "ms": 83,
+      "field": {
+        "id": 1957,
+        "name": "Token Challenge Summer Special Co-op Pt. 1"
+      }
+    },
+    {
+      "t": 1798399443907,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202403.907-3165-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 224
+    },
+    {
+      "t": 1798399444405,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202404.405-3166-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798399449735,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202409.735-3167-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1539,
+        "difficulty_mode": 1
+      },
+      "ms": 92,
+      "field": {
+        "id": 1539,
+        "name": "Token Challenge Summer Special Co-op Part 2"
+      }
+    },
+    {
+      "t": 1798399449915,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202409.916-3168-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1539,
+        "difficulty_mode": 1
+      },
+      "ms": 29,
+      "field": {
+        "id": 1539,
+        "name": "Token Challenge Summer Special Co-op Part 2"
+      }
+    },
+    {
+      "t": 1798399459235,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202419.236-3169-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 64
+    },
+    {
+      "t": 1798399464379,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202424.380-3170-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81087,
+        "party_num": 7,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 79,
+      "field": {
+        "id": 1539,
+        "name": "Token Challenge Summer Special Co-op Part 2"
+      }
+    },
+    {
+      "t": 1798399503812,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202503.812-3171-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 321
+    },
+    {
+      "t": 1798399514218,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202514.219-3172-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798399530255,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202530.255-3173-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 236
+    },
+    {
+      "t": 1798399534689,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202534.689-3174-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798399535155,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202535.155-3175-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1539,
+        "difficulty_mode": 1
+      },
+      "ms": 97,
+      "field": {
+        "id": 1539,
+        "name": "Token Challenge Summer Special Co-op Part 2"
+      }
+    },
+    {
+      "t": 1798399535319,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202535.319-3176-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1539,
+        "difficulty_mode": 1
+      },
+      "ms": 26,
+      "field": {
+        "id": 1539,
+        "name": "Token Challenge Summer Special Co-op Part 2"
+      }
+    },
+    {
+      "t": 1798399546852,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202546.852-3177-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 162
+    },
+    {
+      "t": 1798399547344,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202547.344-3178-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798399560808,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202600.808-3179-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798399560963,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-202600.964-3180-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37,
+      "routine": true
+    },
+    {
+      "t": 1798399561095,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202601.095-3181-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798399561319,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202601.319-3182-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798399561343,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202601.360-3183-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798399621173,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202701.173-3184-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798399622999,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202702.999-3185-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798399747840,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202907.840-3186-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 57
+    },
+    {
+      "t": 1798399749162,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202909.162-3187-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 196
+    },
+    {
+      "t": 1798399749602,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202909.602-3188-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798399752746,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202912.746-3189-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1957,
+        "difficulty_mode": 1
+      },
+      "ms": 111,
+      "field": {
+        "id": 1957,
+        "name": "Token Challenge Summer Special Co-op Pt. 1"
+      }
+    },
+    {
+      "t": 1798399752936,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202912.937-3190-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1957,
+        "difficulty_mode": 1
+      },
+      "ms": 144,
+      "field": {
+        "id": 1957,
+        "name": "Token Challenge Summer Special Co-op Pt. 1"
+      }
+    },
+    {
+      "t": 1798399766886,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202926.886-3191-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798399767045,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-202927.045-3192-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33,
+      "routine": true
+    },
+    {
+      "t": 1798399767176,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202927.176-3193-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 43
+    },
+    {
+      "t": 1798399767370,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202927.370-3194-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798399767441,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202927.441-3195-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798399769028,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202929.028-3196-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798399770356,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-202930.356-3197-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 34
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.26-12.51.23PM-debug.log",
+    "bytes": 1048559,
+    "cut": true
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 318216,
+    "raw_bytes": 3307177,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261227-201131.747-3118-quest_quest_start-100000000.json",
+      "20261227-201343.863-3119-quest_quest_continue-100000000.json",
+      "20261227-201350.160-3120-coop_get_list-100000000.json",
+      "20261227-201352.540-3121-quest_get_event_list-100000000.json",
+      "20261227-201353.062-3122-shop_get_equipment_shop_list-100000000.json",
+      "20261227-201356.849-3123-quest_field-100000000.json",
+      "20261227-201357.038-3124-quest_get_quest_condition-100000000.json",
+      "20261227-201412.227-3125-quest_quest_start-100000000.json",
+      "20261227-201918.750-3126-quest_quest_continue-100000000.json",
+      "20261227-201921.647-3127-quest_world-100000000.json",
+      "20261227-201925.568-3128-coop_get_list-100000000.json",
+      "20261227-201926.079-3129-quest_field-100000000.json",
+      "20261227-201926.274-3130-quest_get_quest_condition-100000000.json",
+      "20261227-201928.432-3131-quest_get_event_list-100000000.json",
+      "20261227-201929.050-3132-shop_get_equipment_shop_list-100000000.json",
+      "20261227-201932.018-3133-quest_get_field_reward-100000000.json",
+      "20261227-201942.268-3134-quest_get_quest_schedule-100000000.json",
+      "20261227-201942.407-3135-payment_get_products-100000000.json",
+      "20261227-201942.540-3136-presentbox_get_list-100000000.json",
+      "20261227-201942.671-3137-coop_get_list-100000000.json",
+      "20261227-201942.781-3138-info_get_information_list-100000000.json",
+      "20261227-201945.946-3139-info_get_information_list-100000000.json",
+      "20261227-201948.198-3140-info_get_information_detail-100000000.json",
+      "20261227-202015.957-3141-coop_get_list-100000000.json",
+      "20261227-202018.202-3142-quest_get_event_list-100000000.json",
+      "20261227-202018.669-3143-shop_get_equipment_shop_list-100000000.json",
+      "20261227-202037.702-3144-quest_get_quest_schedule-100000000.json",
+      "20261227-202037.920-3145-payment_get_products-100000000.json",
+      "20261227-202038.087-3146-presentbox_get_list-100000000.json",
+      "20261227-202038.252-3147-coop_get_list-100000000.json",
+      "20261227-202038.360-3148-info_get_information_list-100000000.json",
+      "20261227-202041.872-3149-info_get_information_list-100000000.json",
+      "20261227-202047.798-3150-info_get_information_detail-100000000.json",
+      "20261227-202126.922-3151-coop_get_list-100000000.json",
+      "20261227-202138.881-3152-quest_get_event_list-100000000.json",
+      "20261227-202139.344-3153-shop_get_equipment_shop_list-100000000.json",
+      "20261227-202218.023-3154-quest_get_field_reward-100000000.json",
+      "20261227-202225.432-3155-quest_field-100000000.json",
+      "20261227-202225.617-3156-quest_get_quest_condition-100000000.json",
+      "20261227-202237.629-3157-friend_supporters-100000000.json",
+      "20261227-202243.205-3158-quest_quest_start-100000000.json",
+      "20261227-202308.404-3159-quest_quest_end-100000000.json",
+      "20261227-202318.845-3160-util_save_client_data-100000000.json",
+      "20261227-202334.414-3161-quest_world-100000000.json",
+      "20261227-202338.502-3162-coop_get_list-100000000.json",
+      "20261227-202339.014-3163-quest_field-100000000.json",
+      "20261227-202339.233-3164-quest_get_quest_condition-100000000.json",
+      "20261227-202403.907-3165-quest_get_event_list-100000000.json",
+      "20261227-202404.405-3166-shop_get_equipment_shop_list-100000000.json",
+      "20261227-202409.735-3167-quest_field-100000000.json",
+      "20261227-202409.916-3168-quest_get_quest_condition-100000000.json",
+      "20261227-202419.236-3169-friend_supporters-100000000.json",
+      "20261227-202424.380-3170-quest_quest_start-100000000.json",
+      "20261227-202503.812-3171-quest_quest_end-100000000.json",
+      "20261227-202514.219-3172-util_save_client_data-100000000.json",
+      "20261227-202530.255-3173-quest_world-100000000.json",
+      "20261227-202534.689-3174-coop_get_list-100000000.json",
+      "20261227-202535.155-3175-quest_field-100000000.json",
+      "20261227-202535.319-3176-quest_get_quest_condition-100000000.json",
+      "20261227-202546.852-3177-quest_get_event_list-100000000.json",
+      "20261227-202547.344-3178-shop_get_equipment_shop_list-100000000.json",
+      "20261227-202600.808-3179-quest_get_quest_schedule-100000000.json",
+      "20261227-202600.964-3180-payment_get_products-100000000.json",
+      "20261227-202601.095-3181-presentbox_get_list-100000000.json",
+      "20261227-202601.319-3182-coop_get_list-100000000.json",
+      "20261227-202601.360-3183-info_get_information_list-100000000.json",
+      "20261227-202701.173-3184-info_get_information_list-100000000.json",
+      "20261227-202702.999-3185-info_get_information_detail-100000000.json",
+      "20261227-202907.840-3186-coop_get_list-100000000.json",
+      "20261227-202909.162-3187-quest_get_event_list-100000000.json",
+      "20261227-202909.602-3188-shop_get_equipment_shop_list-100000000.json",
+      "20261227-202912.746-3189-quest_field-100000000.json",
+      "20261227-202912.937-3190-quest_get_quest_condition-100000000.json",
+      "20261227-202926.886-3191-quest_get_quest_schedule-100000000.json",
+      "20261227-202927.045-3192-payment_get_products-100000000.json",
+      "20261227-202927.176-3193-presentbox_get_list-100000000.json",
+      "20261227-202927.370-3194-coop_get_list-100000000.json",
+      "20261227-202927.441-3195-info_get_information_list-100000000.json",
+      "20261227-202929.028-3196-info_get_information_list-100000000.json",
+      "20261227-202930.356-3197-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "carnifex00",
+  "install_id": "8HIBAxTZ",
+  "report_id": "20261227-193142-d2ef9b"
+}
