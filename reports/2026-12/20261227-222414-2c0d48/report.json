@@ -1,0 +1,1318 @@
+{
+  "v": 1,
+  "sent_at": 1798410251014,
+  "title": "Thunderclap Extension II in-battle tooltip",
+  "description": "thunderclap extension II in-battle tooltip is incorrect, only showing 7 HP dumps out of the 12 (1 + 4 + 7 according to out of battle description and observation).",
+  "expected": "",
+  "steps": "",
+  "area": "battle",
+  "problem": "text",
+  "frequency": "always",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [
+    {
+      "id": 187,
+      "name": "Rufus Shinra"
+    }
+  ],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "NeraMor",
+    "rank": 41,
+    "party": [
+      {
+        "id": 187,
+        "name": "Rufus Shinra"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "124.0.6367.82",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "V98bFW1l",
+    "tester": "neramor",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "13th Gen Intel(R) Core(TM) i5-13400F",
+      "cores": 16,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.4"
+    },
+    "server_version": "0.1.4",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 281,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798408952731,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-140232.731-1200-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 97
+    },
+    {
+      "t": 1798409032844,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-140352.844-1201-user_crystal_awakening-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187
+      },
+      "ms": 99
+    },
+    {
+      "t": 1798409120312,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-140520.312-1202-user_crystal_awakening-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187
+      },
+      "ms": 80
+    },
+    {
+      "t": 1798409129739,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-140529.739-1203-user_get_summonboard_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187
+      },
+      "ms": 45
+    },
+    {
+      "t": 1798409187018,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-140627.018-1204-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187,
+        "summon_id": 50,
+        "board_id": 50,
+        "board_num": 0
+      },
+      "ms": 275
+    },
+    {
+      "t": 1798409364533,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-140924.533-1205-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187,
+        "ins_weapon_id": 100000068,
+        "ins_guard_id": 100000500,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2369,
+        "decoration_skin_id": -1
+      },
+      "ms": 58
+    },
+    {
+      "t": 1798409417446,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141017.446-1206-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187,
+        "ins_weapon_id": 100000068,
+        "ins_guard_id": 100000500,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2369,
+        "decoration_skin_id": -1
+      },
+      "ms": 43
+    },
+    {
+      "t": 1798409420294,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141020.294-1207-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 243
+    },
+    {
+      "t": 1798409420369,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141020.537-1208-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 209
+    },
+    {
+      "t": 1798409420618,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141020.618-1209-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 2
+      },
+      "ms": 162,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798409420824,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141020.825-1210-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 2
+      },
+      "ms": 68,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798409448639,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141048.639-1211-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 67,
+        "ins_weapon_id": 100000412,
+        "ins_guard_id": 100000109,
+        "ins_skin_id": 0,
+        "favorite_num": 1,
+        "weapon_skin_id": 669,
+        "decoration_skin_id": -1
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798409503301,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141143.301-1212-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187,
+        "ins_weapon_id": 100000068,
+        "ins_guard_id": 100000500,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2369,
+        "decoration_skin_id": -1
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798409514178,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141154.178-1213-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 2,
+        "current_six_party_num": 0
+      },
+      "ms": 50
+    },
+    {
+      "t": 1798409515718,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141155.718-1214-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798409515785,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-141155.785-1215-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20,
+      "routine": true
+    },
+    {
+      "t": 1798409515852,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141155.852-1216-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 39
+    },
+    {
+      "t": 1798409515935,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141155.935-1217-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798409515985,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141155.985-1218-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798409519019,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141159.019-1219-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798409519981,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141159.981-1220-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 35
+    },
+    {
+      "t": 1798409637659,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141357.659-1221-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798409641669,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141401.669-1222-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1798409643820,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141403.821-1223-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 353,
+        "party_num": 2,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 97,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798409692833,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141452.833-1224-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 342
+    },
+    {
+      "t": 1798409697341,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141457.341-1225-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798409707301,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141507.301-1226-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 212
+    },
+    {
+      "t": 1798409707368,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141507.513-1227-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 179
+    },
+    {
+      "t": 1798409715857,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141515.858-1228-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187,
+        "ins_weapon_id": 100000068,
+        "ins_guard_id": 100000500,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2369,
+        "decoration_skin_id": -1
+      },
+      "ms": 63
+    },
+    {
+      "t": 1798409718310,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141518.310-1229-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1798409755604,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141555.604-1230-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187,
+        "ins_weapon_id": 100000068,
+        "ins_guard_id": 100000500,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2369,
+        "decoration_skin_id": -1
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798409759799,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141559.799-1231-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 354,
+        "party_num": 2,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 100,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798409828093,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141708.093-1232-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 405
+    },
+    {
+      "t": 1798409838628,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141718.628-1233-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798409847551,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141727.551-1234-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 202
+    },
+    {
+      "t": 1798409847629,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141727.753-1235-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 158
+    },
+    {
+      "t": 1798409847816,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141727.816-1236-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 2
+      },
+      "ms": 74,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798409847930,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141727.930-1237-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 2
+      },
+      "ms": 49,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798409862221,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141742.221-1238-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 266
+    },
+    {
+      "t": 1798409862517,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141742.517-1239-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798409864287,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141744.287-1240-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798409865138,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141745.138-1241-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2126,
+        "difficulty_mode": 1
+      },
+      "ms": 105,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798409865270,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141745.270-1242-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2126,
+        "difficulty_mode": 1
+      },
+      "ms": 22,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798409918680,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141838.680-1243-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187,
+        "ins_weapon_id": 100000068,
+        "ins_guard_id": 100000500,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2369,
+        "decoration_skin_id": -1
+      },
+      "ms": 32
+    },
+    {
+      "t": 1798409924528,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141844.528-1244-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187,
+        "ins_weapon_id": 100000068,
+        "ins_guard_id": 100000500,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2369,
+        "decoration_skin_id": -1
+      },
+      "ms": 42
+    },
+    {
+      "t": 1798409929069,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-141849.069-1245-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19,
+      "routine": true
+    },
+    {
+      "t": 1798409934297,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141854.297-1246-useritem_equipment_composite-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 73
+    },
+    {
+      "t": 1798409937785,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-141857.786-1247-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34,
+      "routine": true
+    },
+    {
+      "t": 1798409944287,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141904.287-1248-useritem_equipment_composite-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 65
+    },
+    {
+      "t": 1798409970552,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-141930.552-1249-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20,
+      "routine": true
+    },
+    {
+      "t": 1798409973705,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141933.705-1250-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798409975771,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141935.771-1251-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 226
+    },
+    {
+      "t": 1798409976056,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141936.056-1252-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798409980187,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141940.187-1253-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 271
+    },
+    {
+      "t": 1798409980503,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141940.503-1254-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798409982770,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141942.770-1255-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 2
+      },
+      "ms": 113,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798409982920,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141942.920-1256-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 2
+      },
+      "ms": 39,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798409989318,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141949.318-1257-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798409996283,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141956.283-1258-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187,
+        "ins_weapon_id": 100000068,
+        "ins_guard_id": 100000500,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2369,
+        "decoration_skin_id": -1
+      },
+      "ms": 39
+    },
+    {
+      "t": 1798409998830,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-141958.830-1259-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 59
+    },
+    {
+      "t": 1798410000795,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142000.795-1260-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 354,
+        "party_num": 2,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 86,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798410022200,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142022.200-1261-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 342
+    },
+    {
+      "t": 1798410032731,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142032.731-1262-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798410038694,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142038.694-1263-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 204
+    },
+    {
+      "t": 1798410038776,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142038.898-1264-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 149
+    },
+    {
+      "t": 1798410045743,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142045.743-1265-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187,
+        "ins_weapon_id": 100000068,
+        "ins_guard_id": 100000500,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2369,
+        "decoration_skin_id": -1
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798410047731,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142047.731-1266-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 65
+    },
+    {
+      "t": 1798410049473,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142049.473-1267-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 354,
+        "party_num": 2,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 99,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798410090452,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142130.452-1268-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 334
+    },
+    {
+      "t": 1798410100985,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142140.985-1269-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798410115558,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142155.558-1270-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 225
+    },
+    {
+      "t": 1798410115626,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142155.784-1271-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 189
+    },
+    {
+      "t": 1798410196832,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142316.833-1272-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187,
+        "ins_weapon_id": 100000068,
+        "ins_guard_id": 100000500,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 2369,
+        "decoration_skin_id": -1
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798410206130,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142326.130-1273-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798410206212,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-142326.212-1274-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37,
+      "routine": true
+    },
+    {
+      "t": 1798410206293,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142326.293-1275-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 42
+    },
+    {
+      "t": 1798410206376,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142326.376-1276-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798410206427,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142326.427-1277-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798410207263,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142327.263-1278-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798410208805,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-142328.805-1279-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 32
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.27-9.43.19AM-debug.log",
+    "bytes": 382573,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 267013,
+    "raw_bytes": 3438003,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261227-140232.731-1200-shop_get_equipment_shop_products-100000000.json",
+      "20261227-140352.844-1201-user_crystal_awakening-100000000.json",
+      "20261227-140520.312-1202-user_crystal_awakening-100000000.json",
+      "20261227-140529.739-1203-user_get_summonboard_condition-100000000.json",
+      "20261227-140627.018-1204-user_learn_summonboard-100000000.json",
+      "20261227-140924.533-1205-useritem_set_equipment-100000000.json",
+      "20261227-141017.446-1206-useritem_set_equipment-100000000.json",
+      "20261227-141020.294-1207-quest_world-100000000.json",
+      "20261227-141020.537-1208-coop_get_list-100000000.json",
+      "20261227-141020.618-1209-quest_field-100000000.json",
+      "20261227-141020.825-1210-quest_get_quest_condition-100000000.json",
+      "20261227-141048.639-1211-useritem_set_equipment-100000000.json",
+      "20261227-141143.301-1212-useritem_set_equipment-100000000.json",
+      "20261227-141154.178-1213-user_set_party_info-100000000.json",
+      "20261227-141155.718-1214-quest_get_quest_schedule-100000000.json",
+      "20261227-141155.785-1215-payment_get_products-100000000.json",
+      "20261227-141155.852-1216-presentbox_get_list-100000000.json",
+      "20261227-141155.935-1217-coop_get_list-100000000.json",
+      "20261227-141155.985-1218-info_get_information_list-100000000.json",
+      "20261227-141159.019-1219-info_get_information_list-100000000.json",
+      "20261227-141159.981-1220-info_get_information_detail-100000000.json",
+      "20261227-141357.659-1221-coop_get_list-100000000.json",
+      "20261227-141401.669-1222-friend_supporters-100000000.json",
+      "20261227-141403.821-1223-quest_quest_start-100000000.json",
+      "20261227-141452.833-1224-quest_quest_end-100000000.json",
+      "20261227-141457.341-1225-util_save_client_data-100000000.json",
+      "20261227-141507.301-1226-quest_world-100000000.json",
+      "20261227-141507.513-1227-coop_get_list-100000000.json",
+      "20261227-141515.858-1228-useritem_set_equipment-100000000.json",
+      "20261227-141518.310-1229-friend_supporters-100000000.json",
+      "20261227-141555.604-1230-useritem_set_equipment-100000000.json",
+      "20261227-141559.799-1231-quest_quest_start-100000000.json",
+      "20261227-141708.093-1232-quest_quest_end-100000000.json",
+      "20261227-141718.628-1233-util_save_client_data-100000000.json",
+      "20261227-141727.551-1234-quest_world-100000000.json",
+      "20261227-141727.753-1235-coop_get_list-100000000.json",
+      "20261227-141727.816-1236-quest_field-100000000.json",
+      "20261227-141727.930-1237-quest_get_quest_condition-100000000.json",
+      "20261227-141742.221-1238-quest_get_event_list-100000000.json",
+      "20261227-141742.517-1239-shop_get_equipment_shop_list-100000000.json",
+      "20261227-141744.287-1240-coop_get_list-100000000.json",
+      "20261227-141745.138-1241-quest_field-100000000.json",
+      "20261227-141745.270-1242-quest_get_quest_condition-100000000.json",
+      "20261227-141838.680-1243-useritem_set_equipment-100000000.json",
+      "20261227-141844.528-1244-useritem_set_equipment-100000000.json",
+      "20261227-141849.069-1245-payment_get_products-100000000.json",
+      "20261227-141854.297-1246-useritem_equipment_composite-100000000.json",
+      "20261227-141857.786-1247-payment_get_products-100000000.json",
+      "20261227-141904.287-1248-useritem_equipment_composite-100000000.json",
+      "20261227-141930.552-1249-payment_get_products-100000000.json",
+      "20261227-141933.705-1250-coop_get_list-100000000.json",
+      "20261227-141935.771-1251-quest_get_event_list-100000000.json",
+      "20261227-141936.056-1252-shop_get_equipment_shop_list-100000000.json",
+      "20261227-141940.187-1253-quest_get_event_list-100000000.json",
+      "20261227-141940.503-1254-shop_get_equipment_shop_list-100000000.json",
+      "20261227-141942.770-1255-quest_field-100000000.json",
+      "20261227-141942.920-1256-quest_get_quest_condition-100000000.json",
+      "20261227-141949.318-1257-coop_get_list-100000000.json",
+      "20261227-141956.283-1258-useritem_set_equipment-100000000.json",
+      "20261227-141958.830-1259-friend_supporters-100000000.json",
+      "20261227-142000.795-1260-quest_quest_start-100000000.json",
+      "20261227-142022.200-1261-quest_quest_end-100000000.json",
+      "20261227-142032.731-1262-util_save_client_data-100000000.json",
+      "20261227-142038.694-1263-quest_world-100000000.json",
+      "20261227-142038.898-1264-coop_get_list-100000000.json",
+      "20261227-142045.743-1265-useritem_set_equipment-100000000.json",
+      "20261227-142047.731-1266-friend_supporters-100000000.json",
+      "20261227-142049.473-1267-quest_quest_start-100000000.json",
+      "20261227-142130.452-1268-quest_quest_end-100000000.json",
+      "20261227-142140.985-1269-util_save_client_data-100000000.json",
+      "20261227-142155.558-1270-quest_world-100000000.json",
+      "20261227-142155.784-1271-coop_get_list-100000000.json",
+      "20261227-142316.833-1272-useritem_set_equipment-100000000.json",
+      "20261227-142326.130-1273-quest_get_quest_schedule-100000000.json",
+      "20261227-142326.212-1274-payment_get_products-100000000.json",
+      "20261227-142326.293-1275-presentbox_get_list-100000000.json",
+      "20261227-142326.376-1276-coop_get_list-100000000.json",
+      "20261227-142326.427-1277-info_get_information_list-100000000.json",
+      "20261227-142327.263-1278-info_get_information_list-100000000.json",
+      "20261227-142328.805-1279-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "neramor",
+  "install_id": "V98bFW1l",
+  "report_id": "20261227-222414-2c0d48"
+}
