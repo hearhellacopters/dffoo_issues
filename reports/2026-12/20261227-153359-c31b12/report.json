@@ -1,0 +1,1163 @@
+{
+  "v": 1,
+  "sent_at": 1798385639448,
+  "title": "Gear full popup sends back to title screen",
+  "description": "Trying to draw with insuffucient gear slots correctly shows the error popup introduced in the 0.1.1 update. However, pressing OK on this popup sends me back to the title screen. I don't know if this is intended behaviour, but it doesn't look like it.",
+  "expected": "The popup closing, and being returned to the banner page",
+  "steps": "Try to draw with insufficient gear slots remaining.",
+  "area": "draw",
+  "problem": "crash",
+  "frequency": "always",
+  "error_code": 2101,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1798384969516,
+    "kind": "api",
+    "endpoint": "gacha_draw",
+    "player_id": "100000000",
+    "status": 2101,
+    "trace": "20261227-162249.517-652-gacha_draw-100000000.json",
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "gacha_id": 2954,
+      "payment_type": 99
+    },
+    "error_mes": "There is not enough room for this draw.\nIt needs 11 free gear slots, and 7 are free.\nSell or enhance some gear first. Nothing was spent.",
+    "ms": 59
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "cecceccu",
+    "rank": 10,
+    "party": [
+      {
+        "id": 10,
+        "name": "Warrior of Light"
+      },
+      {
+        "id": 130,
+        "name": "The Emperor"
+      },
+      {
+        "id": 13,
+        "name": "Rem Tokimiya"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "DImXcMYu",
+    "tester": "cecceccu",
+    "system": {
+      "platform": "linux",
+      "os": "#1 SMP PREEMPT_DYNAMIC Fri, 08 Aug 2025 00:20:07 +0000",
+      "os_release": "6.11.11-valve24-2-neptune-611-gfd0dd251480d",
+      "arch": "x64",
+      "cpu": "AMD Custom APU 0932",
+      "cores": 8,
+      "memory_gb": 14,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.4"
+    },
+    "server_version": "0.1.4",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.17"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 136,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [3.45.47] Connection from 192.168.1.114 failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout).",
+      "[warn] [3.57.17] Connection from 192.168.1.114 failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout).",
+      "[warn] [4.02.58] gacha/draw: banner 2954 needs 11 gear slots and 7 are free.",
+      "[warn] [4.02.58] Player #100000000 refused with a message: There is not enough room for this draw. It needs 11 free gear slots, and 7 are free. Sell or enhance some gear first. Nothing was spent.",
+      "[warn] [4.04.04] gacha/draw: banner 2954 needs 11 gear slots and 7 are free.",
+      "[warn] [4.04.04] Player #100000000 refused with a message: There is not enough room for this draw. It needs 11 free gear slots, and 7 are free. Sell or enhance some gear first. Nothing was spent.",
+      "[warn] [4.07.50] gacha/draw: banner 2954 needs 11 gear slots and 7 are free.",
+      "[warn] [4.07.50] Player #100000000 refused with a message: There is not enough room for this draw. It needs 11 free gear slots, and 7 are free. Sell or enhance some gear first. Nothing was spent.",
+      "[warn] [4.08.46] gacha/draw: banner 2954 needs 11 gear slots and 7 are free.",
+      "[warn] [4.08.46] Player #100000000 refused with a message: There is not enough room for this draw. It needs 11 free gear slots, and 7 are free. Sell or enhance some gear first. Nothing was spent.",
+      "[warn] [4.22.49] gacha/draw: banner 2954 needs 11 gear slots and 7 are free.",
+      "[warn] [4.22.49] Player #100000000 refused with a message: There is not enough room for this draw. It needs 11 free gear slots, and 7 are free. Sell or enhance some gear first. Nothing was spent.",
+      "[warn] [4.24.17] Connection from 192.168.1.114 failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout).",
+      "[warn] [4.29.47] Connection from 192.168.1.114 failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout)."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798384057206,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160737.206-599-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798384057899,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160737.899-600-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798384061458,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160741.458-601-gacha_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 51
+    },
+    {
+      "t": 1798384070088,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 2101,
+      "trace": "20261227-160750.088-602-gacha_draw-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2954,
+        "payment_type": 99
+      },
+      "error_mes": "There is not enough room for this draw.\nIt needs 11 free gear slots, and 7 are free.\nSell or enhance some gear first. Nothing was spent.",
+      "ms": 46
+    },
+    {
+      "t": 1798384078285,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160758.285-603-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798384078515,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160758.515-604-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798384078628,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160758.628-605-master_check_update_cdn-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798384086558,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160806.558-606-util_user_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 88
+    },
+    {
+      "t": 1798384086733,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160806.733-607-useritem_get_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1798384086899,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160806.899-608-useritem_get_consume_item-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798384087001,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160807.001-609-useritem_get_summon_beast-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798384087101,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160807.101-610-useritem_get_passive_ability-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1798384087217,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160807.217-611-useritem_get_character-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798384087828,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160807.828-612-user_get_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798384087930,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160807.930-613-util_load_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798384088032,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160808.032-614-useritem_get_stamp-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798384088136,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160808.136-615-useritem_get_saying-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798384088234,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160808.234-616-useritem_get_status_icon-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798384088336,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160808.336-617-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 128,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798384088554,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160808.554-618-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 206
+    },
+    {
+      "t": 1798384088869,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160808.869-619-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 287
+    },
+    {
+      "t": 1798384090009,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160810.009-620-login_login_check-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 64
+    },
+    {
+      "t": 1798384092691,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160812.691-621-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798384092782,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-160812.783-622-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36,
+      "routine": true
+    },
+    {
+      "t": 1798384092887,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160812.887-623-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 35
+    },
+    {
+      "t": 1798384093001,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160813.001-624-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798384093063,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160813.063-625-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798384119784,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160839.784-626-gacha_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798384126601,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 2101,
+      "trace": "20261227-160846.601-627-gacha_draw-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2954,
+        "payment_type": 99
+      },
+      "error_mes": "There is not enough room for this draw.\nIt needs 11 free gear slots, and 7 are free.\nSell or enhance some gear first. Nothing was spent.",
+      "ms": 49
+    },
+    {
+      "t": 1798384141294,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160901.294-628-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798384141523,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160901.523-629-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798384141672,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160901.672-630-master_check_update_cdn-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798384149529,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160909.530-631-util_user_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 98
+    },
+    {
+      "t": 1798384149687,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160909.687-632-useritem_get_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 62
+    },
+    {
+      "t": 1798384149838,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160909.838-633-useritem_get_consume_item-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798384149944,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160909.944-634-useritem_get_summon_beast-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798384150038,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160910.038-635-useritem_get_passive_ability-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798384150156,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160910.156-636-useritem_get_character-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1798384150769,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160910.769-637-user_get_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798384150871,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160910.871-638-util_load_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798384150973,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160910.973-639-useritem_get_stamp-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798384151129,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160911.129-640-useritem_get_saying-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798384151227,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160911.227-641-useritem_get_status_icon-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798384151327,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160911.327-642-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 161,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798384151593,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160911.593-643-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 258
+    },
+    {
+      "t": 1798384152043,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160912.043-644-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 303
+    },
+    {
+      "t": 1798384153047,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160913.048-645-login_login_check-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 59
+    },
+    {
+      "t": 1798384155798,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160915.798-646-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798384155911,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-160915.912-647-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31,
+      "routine": true
+    },
+    {
+      "t": 1798384156015,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160916.015-648-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798384156126,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160916.126-649-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798384156178,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-160916.178-650-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798384964303,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162244.303-651-gacha_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1798384969516,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 2101,
+      "trace": "20261227-162249.517-652-gacha_draw-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2954,
+        "payment_type": 99
+      },
+      "error_mes": "There is not enough room for this draw.\nIt needs 11 free gear slots, and 7 are free.\nSell or enhance some gear first. Nothing was spent.",
+      "ms": 59
+    },
+    {
+      "t": 1798384974507,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162254.508-653-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798384974743,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162254.743-654-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798384974899,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162254.899-655-master_check_update_cdn-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798384982791,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162302.791-656-util_user_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 98
+    },
+    {
+      "t": 1798384982943,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162302.943-657-useritem_get_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 59
+    },
+    {
+      "t": 1798384983096,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162303.096-658-useritem_get_consume_item-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798384983197,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162303.197-659-useritem_get_summon_beast-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798384983301,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162303.301-660-useritem_get_passive_ability-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798384983416,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162303.416-661-useritem_get_character-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798384984027,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162304.027-662-user_get_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798384984131,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162304.131-663-util_load_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798384984234,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162304.234-664-useritem_get_stamp-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798384984327,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162304.327-665-useritem_get_saying-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798384984431,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162304.431-666-useritem_get_status_icon-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798384984531,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162304.531-667-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 130,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798384984728,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162304.729-668-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 218
+    },
+    {
+      "t": 1798384985027,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162305.027-669-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 286
+    },
+    {
+      "t": 1798384986181,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162306.181-670-login_login_check-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 61
+    },
+    {
+      "t": 1798384988625,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162308.625-671-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798384988731,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-162308.731-672-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31,
+      "routine": true
+    },
+    {
+      "t": 1798384988832,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162308.832-673-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798384988929,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162308.929-674-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798384988981,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162308.981-675-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798384990548,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162310.548-676-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 35
+    },
+    {
+      "t": 1798385090015,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162450.015-677-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 29
+    },
+    {
+      "t": 1798385316443,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-162836.443-678-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 39
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.27-2.19.55PM-debug.log",
+    "bytes": 648550,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 307809,
+    "raw_bytes": 6208193,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261227-160737.206-599-mission_get_mission_rewards-100000000.json",
+      "20261227-160737.899-600-mission_get_mission_rewards-100000000.json",
+      "20261227-160741.458-601-gacha_get_list-100000000.json",
+      "20261227-160750.088-602-gacha_draw-100000000.json",
+      "20261227-160758.285-603-master_get_master-100000000.json",
+      "20261227-160758.515-604-master_get_master-100000000.json",
+      "20261227-160758.628-605-master_check_update_cdn-100000000.json",
+      "20261227-160806.558-606-util_user_data-100000000.json",
+      "20261227-160806.733-607-useritem_get_equipment-100000000.json",
+      "20261227-160806.899-608-useritem_get_consume_item-100000000.json",
+      "20261227-160807.001-609-useritem_get_summon_beast-100000000.json",
+      "20261227-160807.101-610-useritem_get_passive_ability-100000000.json",
+      "20261227-160807.217-611-useritem_get_character-100000000.json",
+      "20261227-160807.828-612-user_get_party_info-100000000.json",
+      "20261227-160807.930-613-util_load_client_data-100000000.json",
+      "20261227-160808.032-614-useritem_get_stamp-100000000.json",
+      "20261227-160808.136-615-useritem_get_saying-100000000.json",
+      "20261227-160808.234-616-useritem_get_status_icon-100000000.json",
+      "20261227-160808.336-617-quest_field-100000000.json",
+      "20261227-160808.554-618-quest_world-100000000.json",
+      "20261227-160808.869-619-mission_get_mission-100000000.json",
+      "20261227-160810.009-620-login_login_check-100000000.json",
+      "20261227-160812.691-621-quest_get_quest_schedule-100000000.json",
+      "20261227-160812.783-622-payment_get_products-100000000.json",
+      "20261227-160812.887-623-presentbox_get_list-100000000.json",
+      "20261227-160813.001-624-coop_get_list-100000000.json",
+      "20261227-160813.063-625-info_get_information_list-100000000.json",
+      "20261227-160839.784-626-gacha_get_list-100000000.json",
+      "20261227-160846.601-627-gacha_draw-100000000.json",
+      "20261227-160901.294-628-master_get_master-100000000.json",
+      "20261227-160901.523-629-master_get_master-100000000.json",
+      "20261227-160901.672-630-master_check_update_cdn-100000000.json",
+      "20261227-160909.530-631-util_user_data-100000000.json",
+      "20261227-160909.687-632-useritem_get_equipment-100000000.json",
+      "20261227-160909.838-633-useritem_get_consume_item-100000000.json",
+      "20261227-160909.944-634-useritem_get_summon_beast-100000000.json",
+      "20261227-160910.038-635-useritem_get_passive_ability-100000000.json",
+      "20261227-160910.156-636-useritem_get_character-100000000.json",
+      "20261227-160910.769-637-user_get_party_info-100000000.json",
+      "20261227-160910.871-638-util_load_client_data-100000000.json",
+      "20261227-160910.973-639-useritem_get_stamp-100000000.json",
+      "20261227-160911.129-640-useritem_get_saying-100000000.json",
+      "20261227-160911.227-641-useritem_get_status_icon-100000000.json",
+      "20261227-160911.327-642-quest_field-100000000.json",
+      "20261227-160911.593-643-quest_world-100000000.json",
+      "20261227-160912.043-644-mission_get_mission-100000000.json",
+      "20261227-160913.048-645-login_login_check-100000000.json",
+      "20261227-160915.798-646-quest_get_quest_schedule-100000000.json",
+      "20261227-160915.912-647-payment_get_products-100000000.json",
+      "20261227-160916.015-648-presentbox_get_list-100000000.json",
+      "20261227-160916.126-649-coop_get_list-100000000.json",
+      "20261227-160916.178-650-info_get_information_list-100000000.json",
+      "20261227-162244.303-651-gacha_get_list-100000000.json",
+      "20261227-162249.517-652-gacha_draw-100000000.json",
+      "20261227-162254.508-653-master_get_master-100000000.json",
+      "20261227-162254.743-654-master_get_master-100000000.json",
+      "20261227-162254.899-655-master_check_update_cdn-100000000.json",
+      "20261227-162302.791-656-util_user_data-100000000.json",
+      "20261227-162302.943-657-useritem_get_equipment-100000000.json",
+      "20261227-162303.096-658-useritem_get_consume_item-100000000.json",
+      "20261227-162303.197-659-useritem_get_summon_beast-100000000.json",
+      "20261227-162303.301-660-useritem_get_passive_ability-100000000.json",
+      "20261227-162303.416-661-useritem_get_character-100000000.json",
+      "20261227-162304.027-662-user_get_party_info-100000000.json",
+      "20261227-162304.131-663-util_load_client_data-100000000.json",
+      "20261227-162304.234-664-useritem_get_stamp-100000000.json",
+      "20261227-162304.327-665-useritem_get_saying-100000000.json",
+      "20261227-162304.431-666-useritem_get_status_icon-100000000.json",
+      "20261227-162304.531-667-quest_field-100000000.json",
+      "20261227-162304.729-668-quest_world-100000000.json",
+      "20261227-162305.027-669-mission_get_mission-100000000.json",
+      "20261227-162306.181-670-login_login_check-100000000.json",
+      "20261227-162308.625-671-quest_get_quest_schedule-100000000.json",
+      "20261227-162308.731-672-payment_get_products-100000000.json",
+      "20261227-162308.832-673-presentbox_get_list-100000000.json",
+      "20261227-162308.929-674-coop_get_list-100000000.json",
+      "20261227-162308.981-675-info_get_information_list-100000000.json",
+      "20261227-162310.548-676-info_get_information_detail-100000000.json",
+      "20261227-162450.015-677-info_get_information_detail-100000000.json",
+      "20261227-162836.443-678-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "cecceccu",
+  "install_id": "DImXcMYu",
+  "report_id": "20261227-153359-c31b12"
+}
