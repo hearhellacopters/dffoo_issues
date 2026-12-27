@@ -1,0 +1,1245 @@
+{
+  "v": 1,
+  "sent_at": 1798342430366,
+  "title": "Only seeing enemy A and B",
+  "description": "Whenever I would load into the fight, the camera's position/ enemy position is done to where I can only see enemy A and B while C is out of view",
+  "expected": "Being able to see all targets for the fight",
+  "steps": "Each time I load the fight (from the ex to Chaos dificulties) the problem will show up",
+  "area": "events",
+  "problem": "visual",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 975,
+    "name": "Return of the Queen"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Lion_Cam",
+    "rank": 49,
+    "party": [
+      {
+        "id": 82,
+        "name": "Rydia"
+      },
+      {
+        "id": 53,
+        "name": "Zack Fair"
+      },
+      {
+        "id": 33,
+        "name": "Cecil Harvey (Paladin)"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "110.0.5481.154",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "yVppZCHD",
+    "tester": "lion_cam",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26200",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-4790 CPU @ 3.60GHz",
+      "cores": 8,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.3"
+    },
+    "server_version": "0.1.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 335,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [5.41.20] resource html: no page /resource/html/option/battle_log.html, answered the placeholder.",
+      "[warn] [8.30.39] Connection from 192.168.4.74 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [8.30.39] Connection from 192.168.4.74 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [8.30.39] Connection from 192.168.4.74 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [8.30.39] Connection from 192.168.4.74 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered)."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798341028893,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201028.893-905-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 82,
+        "ins_weapon_id": 100000757,
+        "ins_guard_id": 100000685,
+        "ins_skin_id": 0,
+        "favorite_num": 1,
+        "weapon_skin_id": 2812,
+        "decoration_skin_id": -1
+      },
+      "ms": 53
+    },
+    {
+      "t": 1798341043610,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201043.610-906-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 82,
+        "ins_weapon_id": 100000757,
+        "ins_guard_id": 100000685,
+        "ins_skin_id": 0,
+        "favorite_num": 1,
+        "weapon_skin_id": 2812,
+        "decoration_skin_id": -1
+      },
+      "ms": 68
+    },
+    {
+      "t": 1798341051701,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201051.701-907-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798341051783,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261226-201051.783-908-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30,
+      "routine": true
+    },
+    {
+      "t": 1798341051866,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201051.866-909-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 33
+    },
+    {
+      "t": 1798341051949,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201051.949-910-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798341052000,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201052.000-911-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798341053316,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201053.316-912-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798341055311,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201055.311-913-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798341219836,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201339.836-914-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798341220085,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201340.085-915-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798341220236,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201340.236-916-master_check_update_cdn-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798341236570,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201356.570-917-util_user_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 196
+    },
+    {
+      "t": 1798341236813,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201356.813-918-useritem_get_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 173
+    },
+    {
+      "t": 1798341237040,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201357.040-919-useritem_get_consume_item-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 69
+    },
+    {
+      "t": 1798341237184,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201357.184-920-useritem_get_summon_beast-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798341237268,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201357.268-921-useritem_get_passive_ability-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1798341237400,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201357.400-922-useritem_get_character-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 115
+    },
+    {
+      "t": 1798341238652,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201358.653-923-user_get_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798341238735,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201358.736-924-util_load_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798341238836,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201358.836-925-useritem_get_stamp-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798341238948,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201358.948-926-useritem_get_saying-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798341239035,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201359.035-927-useritem_get_status_icon-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798341239135,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201359.135-928-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 192,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798341239430,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201359.430-929-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 467
+    },
+    {
+      "t": 1798341240089,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201400.089-930-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 556
+    },
+    {
+      "t": 1798341241561,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201401.561-931-login_login_check-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 81
+    },
+    {
+      "t": 1798341244073,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201404.073-932-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 63
+    },
+    {
+      "t": 1798341244160,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261226-201404.160-933-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36,
+      "routine": true
+    },
+    {
+      "t": 1798341244260,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201404.260-934-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 41
+    },
+    {
+      "t": 1798341244361,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201404.361-935-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 68
+    },
+    {
+      "t": 1798341244426,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201404.429-936-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1798341274313,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201434.313-937-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 421
+    },
+    {
+      "t": 1798341276528,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201436.528-938-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1798341278207,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201438.207-939-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 402
+    },
+    {
+      "t": 1798341278697,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201438.697-940-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798341282657,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201442.657-941-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 975,
+        "difficulty_mode": 1
+      },
+      "ms": 170,
+      "field": {
+        "id": 975,
+        "name": "Return of the Queen"
+      }
+    },
+    {
+      "t": 1798341282856,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201442.856-942-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 975,
+        "difficulty_mode": 1
+      },
+      "ms": 83,
+      "field": {
+        "id": 975,
+        "name": "Return of the Queen"
+      }
+    },
+    {
+      "t": 1798341286751,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201446.751-943-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798341287025,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201447.025-944-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 54
+    },
+    {
+      "t": 1798341310899,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201510.899-945-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1798341318086,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201518.086-946-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 96
+    },
+    {
+      "t": 1798341323105,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201523.106-947-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53851,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 166,
+      "field": {
+        "id": 975,
+        "name": "Return of the Queen"
+      }
+    },
+    {
+      "t": 1798341355178,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201555.178-948-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 673
+    },
+    {
+      "t": 1798341365921,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201605.921-949-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798341382974,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201622.974-950-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 360
+    },
+    {
+      "t": 1798341385138,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201625.138-951-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798341406327,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201646.327-952-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 53,
+        "ins_weapon_id": 100001403,
+        "ins_guard_id": 100001416,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 62
+    },
+    {
+      "t": 1798341415739,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201655.739-953-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 33,
+        "ins_weapon_id": 100001502,
+        "ins_guard_id": 100001602,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 64
+    },
+    {
+      "t": 1798341428437,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201708.437-954-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 53,
+        "ins_weapon_id": 100001403,
+        "ins_guard_id": 100001416,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 58
+    },
+    {
+      "t": 1798341431682,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201711.682-955-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 92
+    },
+    {
+      "t": 1798341435340,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201715.340-956-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53852,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 177,
+      "field": {
+        "id": 975,
+        "name": "Return of the Queen"
+      }
+    },
+    {
+      "t": 1798341486443,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201806.443-957-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 572
+    },
+    {
+      "t": 1798341497051,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201817.051-958-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798341520068,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201840.068-959-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 396
+    },
+    {
+      "t": 1798341522162,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201842.162-960-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798341546526,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201906.526-961-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 53,
+        "ins_weapon_id": 100001403,
+        "ins_guard_id": 100001416,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 64
+    },
+    {
+      "t": 1798341552274,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201912.275-962-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 97
+    },
+    {
+      "t": 1798341556610,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-201916.610-963-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53853,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 172,
+      "field": {
+        "id": 975,
+        "name": "Return of the Queen"
+      }
+    },
+    {
+      "t": 1798341614107,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202014.107-964-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 574
+    },
+    {
+      "t": 1798341624640,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202024.640-965-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798341636208,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202036.208-966-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 363
+    },
+    {
+      "t": 1798341638225,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202038.225-967-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798341638574,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202038.574-968-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 975,
+        "difficulty_mode": 1
+      },
+      "ms": 165,
+      "field": {
+        "id": 975,
+        "name": "Return of the Queen"
+      }
+    },
+    {
+      "t": 1798341638774,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202038.774-969-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 975,
+        "difficulty_mode": 1
+      },
+      "ms": 79,
+      "field": {
+        "id": 975,
+        "name": "Return of the Queen"
+      }
+    },
+    {
+      "t": 1798341651375,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202051.375-970-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 88
+    },
+    {
+      "t": 1798341654886,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202054.886-971-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53854,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 148,
+      "field": {
+        "id": 975,
+        "name": "Return of the Queen"
+      }
+    },
+    {
+      "t": 1798341856561,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202416.561-972-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 608
+    },
+    {
+      "t": 1798341867258,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202427.258-973-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798341877531,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202437.531-974-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 495
+    },
+    {
+      "t": 1798341880121,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202440.121-975-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 64
+    },
+    {
+      "t": 1798341900988,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202500.988-976-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798341903773,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202503.773-977-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1798341908620,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202508.620-978-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798341908718,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261226-202508.718-979-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38,
+      "routine": true
+    },
+    {
+      "t": 1798341908802,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202508.802-980-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798341908902,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202508.902-981-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798341908953,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202508.953-982-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798341911295,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202511.295-983-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798341913060,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261226-202513.060-984-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 32
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.26-2.58.53PM-debug.log",
+    "bytes": 306570,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 287060,
+    "raw_bytes": 4240784,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261226-201028.893-905-useritem_set_equipment-100000000.json",
+      "20261226-201043.610-906-useritem_set_equipment-100000000.json",
+      "20261226-201051.701-907-quest_get_quest_schedule-100000000.json",
+      "20261226-201051.783-908-payment_get_products-100000000.json",
+      "20261226-201051.866-909-presentbox_get_list-100000000.json",
+      "20261226-201051.949-910-coop_get_list-100000000.json",
+      "20261226-201052.000-911-info_get_information_list-100000000.json",
+      "20261226-201053.316-912-info_get_information_list-100000000.json",
+      "20261226-201055.311-913-info_get_information_detail-100000000.json",
+      "20261226-201339.836-914-master_get_master-100000000.json",
+      "20261226-201340.085-915-master_get_master-100000000.json",
+      "20261226-201340.236-916-master_check_update_cdn-100000000.json",
+      "20261226-201356.570-917-util_user_data-100000000.json",
+      "20261226-201356.813-918-useritem_get_equipment-100000000.json",
+      "20261226-201357.040-919-useritem_get_consume_item-100000000.json",
+      "20261226-201357.184-920-useritem_get_summon_beast-100000000.json",
+      "20261226-201357.268-921-useritem_get_passive_ability-100000000.json",
+      "20261226-201357.400-922-useritem_get_character-100000000.json",
+      "20261226-201358.653-923-user_get_party_info-100000000.json",
+      "20261226-201358.736-924-util_load_client_data-100000000.json",
+      "20261226-201358.836-925-useritem_get_stamp-100000000.json",
+      "20261226-201358.948-926-useritem_get_saying-100000000.json",
+      "20261226-201359.035-927-useritem_get_status_icon-100000000.json",
+      "20261226-201359.135-928-quest_field-100000000.json",
+      "20261226-201359.430-929-quest_world-100000000.json",
+      "20261226-201400.089-930-mission_get_mission-100000000.json",
+      "20261226-201401.561-931-login_login_check-100000000.json",
+      "20261226-201404.073-932-quest_get_quest_schedule-100000000.json",
+      "20261226-201404.160-933-payment_get_products-100000000.json",
+      "20261226-201404.260-934-presentbox_get_list-100000000.json",
+      "20261226-201404.361-935-coop_get_list-100000000.json",
+      "20261226-201404.429-936-info_get_information_list-100000000.json",
+      "20261226-201434.313-937-quest_world-100000000.json",
+      "20261226-201436.528-938-coop_get_list-100000000.json",
+      "20261226-201438.207-939-quest_get_event_list-100000000.json",
+      "20261226-201438.697-940-shop_get_equipment_shop_list-100000000.json",
+      "20261226-201442.657-941-quest_field-100000000.json",
+      "20261226-201442.856-942-quest_get_quest_condition-100000000.json",
+      "20261226-201446.751-943-shop_get_equipment_shop_list-100000000.json",
+      "20261226-201447.025-944-shop_get_equipment_shop_products-100000000.json",
+      "20261226-201510.899-945-util_save_client_data-100000000.json",
+      "20261226-201518.086-946-friend_supporters-100000000.json",
+      "20261226-201523.106-947-quest_quest_start-100000000.json",
+      "20261226-201555.178-948-quest_quest_end-100000000.json",
+      "20261226-201605.921-949-util_save_client_data-100000000.json",
+      "20261226-201622.974-950-quest_world-100000000.json",
+      "20261226-201625.138-951-coop_get_list-100000000.json",
+      "20261226-201646.327-952-useritem_set_equipment-100000000.json",
+      "20261226-201655.739-953-useritem_set_equipment-100000000.json",
+      "20261226-201708.437-954-useritem_set_equipment-100000000.json",
+      "20261226-201711.682-955-friend_supporters-100000000.json",
+      "20261226-201715.340-956-quest_quest_start-100000000.json",
+      "20261226-201806.443-957-quest_quest_end-100000000.json",
+      "20261226-201817.051-958-util_save_client_data-100000000.json",
+      "20261226-201840.068-959-quest_world-100000000.json",
+      "20261226-201842.162-960-coop_get_list-100000000.json",
+      "20261226-201906.526-961-useritem_set_equipment-100000000.json",
+      "20261226-201912.275-962-friend_supporters-100000000.json",
+      "20261226-201916.610-963-quest_quest_start-100000000.json",
+      "20261226-202014.107-964-quest_quest_end-100000000.json",
+      "20261226-202024.640-965-util_save_client_data-100000000.json",
+      "20261226-202036.208-966-quest_world-100000000.json",
+      "20261226-202038.225-967-coop_get_list-100000000.json",
+      "20261226-202038.574-968-quest_field-100000000.json",
+      "20261226-202038.774-969-quest_get_quest_condition-100000000.json",
+      "20261226-202051.375-970-friend_supporters-100000000.json",
+      "20261226-202054.886-971-quest_quest_start-100000000.json",
+      "20261226-202416.561-972-quest_quest_end-100000000.json",
+      "20261226-202427.258-973-util_save_client_data-100000000.json",
+      "20261226-202437.531-974-quest_world-100000000.json",
+      "20261226-202440.121-975-coop_get_list-100000000.json",
+      "20261226-202500.988-976-util_save_client_data-100000000.json",
+      "20261226-202503.773-977-util_save_client_data-100000000.json",
+      "20261226-202508.620-978-quest_get_quest_schedule-100000000.json",
+      "20261226-202508.718-979-payment_get_products-100000000.json",
+      "20261226-202508.802-980-presentbox_get_list-100000000.json",
+      "20261226-202508.902-981-coop_get_list-100000000.json",
+      "20261226-202508.953-982-info_get_information_list-100000000.json",
+      "20261226-202511.295-983-info_get_information_list-100000000.json",
+      "20261226-202513.060-984-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "lion_cam",
+  "install_id": "yVppZCHD",
+  "report_id": "20261227-033351-6b691f"
+}
