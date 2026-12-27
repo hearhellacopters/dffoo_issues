@@ -1,0 +1,1245 @@
+{
+  "v": 1,
+  "sent_at": 1798394505243,
+  "title": "No death sound",
+  "description": "Killing shiva doesn't trigger the usual death sound effect. This is the first time I've been able to play with sound on, I will look into other levels where this might be happening.",
+  "expected": "Death sound to play upon defeat of boss",
+  "steps": "",
+  "area": "battle",
+  "problem": "missing",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 738,
+    "name": "神・幻獣界〜シヴァ〜"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1798394230786,
+    "kind": "api",
+    "endpoint": "quest_quest_end",
+    "player_id": "100000000",
+    "status": 0,
+    "trace": "20261227-095710.787-537-quest_quest_end-100000000.json",
+    "device_type": 2,
+    "ver": 1082000,
+    "ms": 1181
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Flowey",
+    "rank": 385,
+    "party": [
+      {
+        "id": 8,
+        "name": "ホープ・エストハイム"
+      },
+      {
+        "id": 125,
+        "name": "アルティミシア"
+      },
+      {
+        "id": 13,
+        "name": "レム・トキミヤ"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1082000,
+    "build": "JP 1.82.0 Android client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "ppTxL07W",
+    "tester": "floweysmom",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "12th Gen Intel(R) Core(TM) i7-1250U",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.4"
+    },
+    "server_version": "0.1.4",
+    "game_version": "JP",
+    "mver": 82002000,
+    "patches": [
+      {
+        "name": "Default_JP_Patch",
+        "patch_version": "0.0.15"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 699,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "JP 1.82.0 Android client, update 8",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798362431430,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-010711.431-467-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 287
+    },
+    {
+      "t": 1798362447309,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-010727.309-468-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "quest_id": 63411,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0
+      },
+      "ms": 874,
+      "field": {
+        "id": 738,
+        "name": "神・幻獣界〜シヴァ〜"
+      }
+    },
+    {
+      "t": 1798362506859,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-010826.859-469-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 1672
+    },
+    {
+      "t": 1798362517345,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-010837.345-470-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 73
+    },
+    {
+      "t": 1798362532170,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-010852.170-471-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "quest_id": 63411,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0
+      },
+      "ms": 425,
+      "field": {
+        "id": 738,
+        "name": "神・幻獣界〜シヴァ〜"
+      }
+    },
+    {
+      "t": 1798362590508,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-010950.509-472-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 849
+    },
+    {
+      "t": 1798362600976,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-011000.976-473-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 295
+    },
+    {
+      "t": 1798362636048,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-011036.048-474-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "quest_id": 63411,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0
+      },
+      "ms": 823,
+      "field": {
+        "id": 738,
+        "name": "神・幻獣界〜シヴァ〜"
+      }
+    },
+    {
+      "t": 1798362694547,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-011134.547-475-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 3628
+    },
+    {
+      "t": 1798362705021,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-011145.021-476-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 97
+    },
+    {
+      "t": 1798362740224,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-011220.224-477-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "quest_id": 63411,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0
+      },
+      "ms": 721,
+      "field": {
+        "id": 738,
+        "name": "神・幻獣界〜シヴァ〜"
+      }
+    },
+    {
+      "t": 1798362798686,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-011318.686-478-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 5624
+    },
+    {
+      "t": 1798362809137,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-011329.137-479-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 81
+    },
+    {
+      "t": 1798362831169,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-011351.169-480-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "quest_id": 63411,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0
+      },
+      "ms": 617,
+      "field": {
+        "id": 738,
+        "name": "神・幻獣界〜シヴァ〜"
+      }
+    },
+    {
+      "t": 1798362890499,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-011450.500-481-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 1542
+    },
+    {
+      "t": 1798362900919,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-011500.919-482-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 318
+    },
+    {
+      "t": 1798362912060,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-011512.060-483-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "quest_id": 63411,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0
+      },
+      "ms": 745,
+      "field": {
+        "id": 738,
+        "name": "神・幻獣界〜シヴァ〜"
+      }
+    },
+    {
+      "t": 1798362957028,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-011557.028-484-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 637
+    },
+    {
+      "t": 1798362967543,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-011607.543-485-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 115
+    },
+    {
+      "t": 1798393999613,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095319.613-486-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 98
+    },
+    {
+      "t": 1798393999829,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095319.829-487-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 85
+    },
+    {
+      "t": 1798394000102,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095320.102-488-master_check_update_cdn-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 100
+    },
+    {
+      "t": 1798394011556,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095331.556-489-util_user_data-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 410
+    },
+    {
+      "t": 1798394012133,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095332.133-490-useritem_get_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 126
+    },
+    {
+      "t": 1798394012403,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095332.403-491-useritem_get_consume_item-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 96
+    },
+    {
+      "t": 1798394012602,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095332.602-492-useritem_get_summon_beast-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 86
+    },
+    {
+      "t": 1798394012805,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095332.805-493-useritem_get_passive_ability-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 137
+    },
+    {
+      "t": 1798394013162,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095333.162-494-useritem_get_character-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 129
+    },
+    {
+      "t": 1798394014258,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095334.258-495-user_get_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 81
+    },
+    {
+      "t": 1798394014455,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095334.455-496-util_load_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 105
+    },
+    {
+      "t": 1798394014659,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095334.659-497-useritem_get_stamp-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 55
+    },
+    {
+      "t": 1798394014949,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095334.949-498-useritem_get_saying-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 81
+    },
+    {
+      "t": 1798394015144,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095335.144-499-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 411,
+      "field": {
+        "id": 1,
+        "name": "1章 プリムス島"
+      }
+    },
+    {
+      "t": 1798394015735,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095335.735-500-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 831
+    },
+    {
+      "t": 1798394016804,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095336.804-501-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 980
+    },
+    {
+      "t": 1798394018650,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095338.651-502-login_login_check-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 183
+    },
+    {
+      "t": 1798394019815,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095339.815-503-user_get_summonboard_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 87
+    },
+    {
+      "t": 1798394022890,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095342.890-504-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 61
+    },
+    {
+      "t": 1798394023052,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095343.052-505-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 93
+    },
+    {
+      "t": 1798394023253,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095343.253-506-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 91
+    },
+    {
+      "t": 1798394023355,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095343.355-507-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 89
+    },
+    {
+      "t": 1798394026238,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095346.238-508-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 626
+    },
+    {
+      "t": 1798394026275,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095346.864-509-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 1404
+    },
+    {
+      "t": 1798394030349,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095350.350-510-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 232
+    },
+    {
+      "t": 1798394033874,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095353.874-511-gacha_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 143
+    },
+    {
+      "t": 1798394047556,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095407.556-512-gacha_draw-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3446,
+        "payment_type": 99
+      },
+      "ms": 395
+    },
+    {
+      "t": 1798394054014,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095414.014-513-gacha_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 132
+    },
+    {
+      "t": 1798394056987,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095416.987-514-gacha_draw-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3445,
+        "payment_type": 8
+      },
+      "ms": 379
+    },
+    {
+      "t": 1798394061992,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095421.992-515-gacha_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 150
+    },
+    {
+      "t": 1798394063405,
+      "kind": "api",
+      "endpoint": "shop_get_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095423.405-516-shop_get_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 114
+    },
+    {
+      "t": 1798394071763,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095431.763-517-gacha_draw-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3445,
+        "payment_type": 8
+      },
+      "ms": 299
+    },
+    {
+      "t": 1798394084186,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095444.186-518-gacha_draw-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3445,
+        "payment_type": 8
+      },
+      "ms": 371
+    },
+    {
+      "t": 1798394089059,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095449.059-519-gacha_draw-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3445,
+        "payment_type": 8
+      },
+      "ms": 875
+    },
+    {
+      "t": 1798394094704,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095454.704-520-gacha_draw-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3445,
+        "payment_type": 8
+      },
+      "ms": 375
+    },
+    {
+      "t": 1798394099818,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095459.818-521-gacha_draw-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3445,
+        "payment_type": 8
+      },
+      "ms": 888
+    },
+    {
+      "t": 1798394106345,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095506.346-522-gacha_draw-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3445,
+        "payment_type": 8
+      },
+      "ms": 358
+    },
+    {
+      "t": 1798394111628,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095511.628-523-gacha_draw-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "gacha_id": 3445,
+        "payment_type": 8
+      },
+      "ms": 867
+    },
+    {
+      "t": 1798394118784,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095518.784-524-gacha_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 152
+    },
+    {
+      "t": 1798394122109,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095522.109-525-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 1085
+    },
+    {
+      "t": 1798394122174,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095523.195-526-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 4471
+    },
+    {
+      "t": 1798394128558,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095528.558-527-mission_get_mission_reward-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "mission_id": 41562,
+        "day_id": 0
+      },
+      "ms": 128
+    },
+    {
+      "t": 1798394131255,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095531.255-528-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 650
+    },
+    {
+      "t": 1798394133918,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095533.918-529-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 89
+    },
+    {
+      "t": 1798394135315,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095535.315-530-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 808
+    },
+    {
+      "t": 1798394152295,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095552.295-531-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 1531
+    },
+    {
+      "t": 1798394159046,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095559.046-532-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "field_id": 738,
+        "difficulty_mode": 1
+      },
+      "ms": 481,
+      "field": {
+        "id": 738,
+        "name": "神・幻獣界〜シヴァ〜"
+      }
+    },
+    {
+      "t": 1798394159092,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095559.527-533-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 1238
+    },
+    {
+      "t": 1798394160175,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095600.330-534-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "field_id": 738,
+        "difficulty_mode": 1
+      },
+      "ms": 374,
+      "field": {
+        "id": 738,
+        "name": "神・幻獣界〜シヴァ〜"
+      }
+    },
+    {
+      "t": 1798394168584,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095608.584-535-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 290
+    },
+    {
+      "t": 1798394172328,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095612.328-536-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "quest_id": 63411,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0
+      },
+      "ms": 578,
+      "field": {
+        "id": 738,
+        "name": "神・幻獣界〜シヴァ〜"
+      }
+    },
+    {
+      "t": 1798394230786,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095710.787-537-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 1181
+    },
+    {
+      "t": 1798394261582,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095741.582-538-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 903
+    },
+    {
+      "t": 1798394261708,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095742.485-539-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 871
+    },
+    {
+      "t": 1798394272150,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095752.150-540-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 75
+    },
+    {
+      "t": 1798394272314,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095752.314-541-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 93
+    },
+    {
+      "t": 1798394272624,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095752.624-542-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 100
+    },
+    {
+      "t": 1798394274373,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095754.373-543-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 82
+    },
+    {
+      "t": 1798394275378,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095755.378-544-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 71
+    },
+    {
+      "t": 1798394278044,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095801.382-545-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ms": 3413
+    },
+    {
+      "t": 1798394280854,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-095801.457-546-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1082000,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 685
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.26-10.22.42PM-debug.log",
+    "bytes": 177863,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 503973,
+    "raw_bytes": 8639331,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261227-010711.431-467-util_save_client_data-100000000.json",
+      "20261227-010727.309-468-quest_quest_start-100000000.json",
+      "20261227-010826.859-469-quest_quest_end-100000000.json",
+      "20261227-010837.345-470-util_save_client_data-100000000.json",
+      "20261227-010852.170-471-quest_quest_start-100000000.json",
+      "20261227-010950.509-472-quest_quest_end-100000000.json",
+      "20261227-011000.976-473-util_save_client_data-100000000.json",
+      "20261227-011036.048-474-quest_quest_start-100000000.json",
+      "20261227-011134.547-475-quest_quest_end-100000000.json",
+      "20261227-011145.021-476-util_save_client_data-100000000.json",
+      "20261227-011220.224-477-quest_quest_start-100000000.json",
+      "20261227-011318.686-478-quest_quest_end-100000000.json",
+      "20261227-011329.137-479-util_save_client_data-100000000.json",
+      "20261227-011351.169-480-quest_quest_start-100000000.json",
+      "20261227-011450.500-481-quest_quest_end-100000000.json",
+      "20261227-011500.919-482-util_save_client_data-100000000.json",
+      "20261227-011512.060-483-quest_quest_start-100000000.json",
+      "20261227-011557.028-484-quest_quest_end-100000000.json",
+      "20261227-011607.543-485-util_save_client_data-100000000.json",
+      "20261227-095319.613-486-master_get_master-100000000.json",
+      "20261227-095319.829-487-master_get_master-100000000.json",
+      "20261227-095320.102-488-master_check_update_cdn-100000000.json",
+      "20261227-095331.556-489-util_user_data-100000000.json",
+      "20261227-095332.133-490-useritem_get_equipment-100000000.json",
+      "20261227-095332.403-491-useritem_get_consume_item-100000000.json",
+      "20261227-095332.602-492-useritem_get_summon_beast-100000000.json",
+      "20261227-095332.805-493-useritem_get_passive_ability-100000000.json",
+      "20261227-095333.162-494-useritem_get_character-100000000.json",
+      "20261227-095334.258-495-user_get_party_info-100000000.json",
+      "20261227-095334.455-496-util_load_client_data-100000000.json",
+      "20261227-095334.659-497-useritem_get_stamp-100000000.json",
+      "20261227-095334.949-498-useritem_get_saying-100000000.json",
+      "20261227-095335.144-499-quest_field-100000000.json",
+      "20261227-095335.735-500-quest_world-100000000.json",
+      "20261227-095336.804-501-mission_get_mission-100000000.json",
+      "20261227-095338.651-502-login_login_check-100000000.json",
+      "20261227-095339.815-503-user_get_summonboard_condition-100000000.json",
+      "20261227-095342.890-504-quest_get_quest_schedule-100000000.json",
+      "20261227-095343.052-505-presentbox_get_list-100000000.json",
+      "20261227-095343.253-506-coop_get_list-100000000.json",
+      "20261227-095343.355-507-info_get_information_list-100000000.json",
+      "20261227-095346.238-508-quest_get_event_list-100000000.json",
+      "20261227-095346.864-509-mission_get_mission-100000000.json",
+      "20261227-095350.350-510-mission_get_mission_rewards-100000000.json",
+      "20261227-095353.874-511-gacha_get_list-100000000.json",
+      "20261227-095407.556-512-gacha_draw-100000000.json",
+      "20261227-095414.014-513-gacha_get_list-100000000.json",
+      "20261227-095416.987-514-gacha_draw-100000000.json",
+      "20261227-095421.992-515-gacha_get_list-100000000.json",
+      "20261227-095423.405-516-shop_get_shop_products-100000000.json",
+      "20261227-095431.763-517-gacha_draw-100000000.json",
+      "20261227-095444.186-518-gacha_draw-100000000.json",
+      "20261227-095449.059-519-gacha_draw-100000000.json",
+      "20261227-095454.704-520-gacha_draw-100000000.json",
+      "20261227-095459.818-521-gacha_draw-100000000.json",
+      "20261227-095506.346-522-gacha_draw-100000000.json",
+      "20261227-095511.628-523-gacha_draw-100000000.json",
+      "20261227-095518.784-524-gacha_get_list-100000000.json",
+      "20261227-095522.109-525-quest_get_event_list-100000000.json",
+      "20261227-095523.195-526-mission_get_mission-100000000.json",
+      "20261227-095528.558-527-mission_get_mission_reward-100000000.json",
+      "20261227-095531.255-528-quest_world-100000000.json",
+      "20261227-095533.918-529-coop_get_list-100000000.json",
+      "20261227-095535.315-530-quest_get_event_list-100000000.json",
+      "20261227-095552.295-531-quest_get_event_list-100000000.json",
+      "20261227-095559.046-532-quest_field-100000000.json",
+      "20261227-095559.527-533-coop_get_list-100000000.json",
+      "20261227-095600.330-534-quest_get_quest_condition-100000000.json",
+      "20261227-095608.584-535-friend_supporters-100000000.json",
+      "20261227-095612.328-536-quest_quest_start-100000000.json",
+      "20261227-095710.787-537-quest_quest_end-100000000.json",
+      "20261227-095741.582-538-quest_world-100000000.json",
+      "20261227-095742.485-539-coop_get_list-100000000.json",
+      "20261227-095752.150-540-quest_get_quest_schedule-100000000.json",
+      "20261227-095752.314-541-presentbox_get_list-100000000.json",
+      "20261227-095752.624-542-info_get_information_list-100000000.json",
+      "20261227-095754.373-543-info_get_information_list-100000000.json",
+      "20261227-095755.378-544-info_get_information_detail-100000000.json",
+      "20261227-095801.382-545-coop_get_list-100000000.json",
+      "20261227-095801.457-546-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "floweysmom",
+  "install_id": "ppTxL07W",
+  "report_id": "20261227-180146-d577a3"
+}
