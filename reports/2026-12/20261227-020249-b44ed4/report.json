@@ -1,0 +1,1376 @@
+{
+  "v": 1,
+  "sent_at": 1798336968117,
+  "title": "Formation",
+  "description": "Wave 3 Mantis is merging",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "visual",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 1675,
+    "name": "Heartless Gaze: Pitch"
+  },
+  "quest_id": 63853,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 738,
+    "party": [
+      {
+        "id": 82,
+        "name": "Rydia"
+      },
+      {
+        "id": 76,
+        "name": "Lenna"
+      },
+      {
+        "id": 64,
+        "name": "Kain Highwind"
+      }
+    ],
+    "open_quest": {
+      "quest_id": 63853,
+      "field_id": 1675,
+      "difficulty_mode": 1
+    }
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Firefox",
+    "version": "162.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.3"
+    },
+    "server_version": "0.1.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 399,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 7",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 6",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 5",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [6.53.16] Connection from 192.168.1.182 failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout).",
+      "[warn] [7.30.37] JSON API data did NOT pass validation.",
+      "[warn] [7.30.37] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [7.30.37] must have required property 'ins_id'",
+      "[warn] [7.30.54] JSON API data did NOT pass validation.",
+      "[warn] [7.30.54] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [7.30.54] must have required property 'ins_id'",
+      "[warn] [9.38.11] JSON API data did NOT pass validation.",
+      "[warn] [9.38.11] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [9.38.11] must have required property 'ins_id'",
+      "[warn] [9.38.19] JSON API data did NOT pass validation.",
+      "[warn] [9.38.19] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [9.38.19] must have required property 'ins_id'",
+      "[warn] [10.01.18] JSON API data did NOT pass validation.",
+      "[warn] [10.01.18] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [10.01.18] must have required property 'ins_id'"
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798333507442,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100507.442-1152-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1798333513932,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100513.932-1153-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 359,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798333514330,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100514.330-1154-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 225,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798333708958,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100828.958-1155-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 87
+    },
+    {
+      "t": 1798333715751,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100835.751-1156-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 194
+    },
+    {
+      "t": 1798333719259,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100839.259-1157-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63842,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 328,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798333774561,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100934.561-1158-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1023
+    },
+    {
+      "t": 1798333785072,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100945.072-1159-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798333799667,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-100959.667-1160-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 593
+    },
+    {
+      "t": 1798333802642,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101002.642-1161-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798333853574,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101053.574-1162-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 157
+    },
+    {
+      "t": 1798333856653,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101056.653-1163-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63843,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 323,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798334141567,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101541.568-1164-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1080
+    },
+    {
+      "t": 1798334152094,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101552.094-1165-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798334177865,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101617.865-1166-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 588
+    },
+    {
+      "t": 1798334180663,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101620.663-1167-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1798334181035,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101621.035-1168-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 310,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798334181388,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-101621.389-1169-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 257,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798334484329,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102124.330-1170-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 507,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798334484899,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102124.899-1171-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 236,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798334489465,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102129.465-1172-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 177
+    },
+    {
+      "t": 1798334492376,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102132.376-1173-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63844,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 349,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798334740519,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102540.520-1174-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1186
+    },
+    {
+      "t": 1798334751058,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102551.058-1175-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798334766685,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102606.685-1176-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 775
+    },
+    {
+      "t": 1798334770443,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102610.443-1177-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1798334892282,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102812.282-1178-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 230
+    },
+    {
+      "t": 1798334919849,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-102839.849-1179-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63845,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 389,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798335110201,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103150.201-1180-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1027
+    },
+    {
+      "t": 1798335120730,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103200.730-1181-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798335149062,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103229.062-1182-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 611
+    },
+    {
+      "t": 1798335151975,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103231.975-1183-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798335152345,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103232.345-1184-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 321,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798335152714,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103232.714-1185-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1018,
+        "difficulty_mode": 1
+      },
+      "ms": 247,
+      "field": {
+        "id": 1018,
+        "name": "Heartless Gaze: Catalyst"
+      }
+    },
+    {
+      "t": 1798335165334,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103245.334-1186-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 633
+    },
+    {
+      "t": 1798335166134,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103246.134-1187-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798335186150,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103306.150-1188-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1019,
+        "difficulty_mode": 1
+      },
+      "ms": 308,
+      "field": {
+        "id": 1019,
+        "name": "Heartless Gaze: Rising"
+      }
+    },
+    {
+      "t": 1798335186499,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103306.499-1189-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1019,
+        "difficulty_mode": 1
+      },
+      "ms": 253,
+      "field": {
+        "id": 1019,
+        "name": "Heartless Gaze: Rising"
+      }
+    },
+    {
+      "t": 1798335258012,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103418.012-1190-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 175
+    },
+    {
+      "t": 1798335314160,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103514.160-1191-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63847,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 348,
+      "field": {
+        "id": 1019,
+        "name": "Heartless Gaze: Rising"
+      }
+    },
+    {
+      "t": 1798335466213,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103746.213-1192-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 929
+    },
+    {
+      "t": 1798335476740,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103756.740-1193-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798335506276,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103826.276-1194-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 593
+    },
+    {
+      "t": 1798335509215,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103829.215-1195-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798335509598,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103829.598-1196-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1019,
+        "difficulty_mode": 1
+      },
+      "ms": 322,
+      "field": {
+        "id": 1019,
+        "name": "Heartless Gaze: Rising"
+      }
+    },
+    {
+      "t": 1798335509965,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103829.965-1197-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1019,
+        "difficulty_mode": 1
+      },
+      "ms": 235,
+      "field": {
+        "id": 1019,
+        "name": "Heartless Gaze: Rising"
+      }
+    },
+    {
+      "t": 1798335517633,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103837.633-1198-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 162
+    },
+    {
+      "t": 1798335520606,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103840.606-1199-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63848,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 312,
+      "field": {
+        "id": 1019,
+        "name": "Heartless Gaze: Rising"
+      }
+    },
+    {
+      "t": 1798335599110,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-103959.110-1200-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 931
+    },
+    {
+      "t": 1798335609637,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-104009.637-1201-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 115
+    },
+    {
+      "t": 1798335623582,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-104023.582-1202-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 746
+    },
+    {
+      "t": 1798335626436,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-104026.436-1203-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1798335823697,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-104343.698-1204-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 186
+    },
+    {
+      "t": 1798335826496,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-104346.496-1205-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63849,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 350,
+      "field": {
+        "id": 1019,
+        "name": "Heartless Gaze: Rising"
+      }
+    },
+    {
+      "t": 1798335987947,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-104627.947-1206-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1018
+    },
+    {
+      "t": 1798335998478,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-104638.478-1207-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1798336014745,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-104654.745-1208-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 599
+    },
+    {
+      "t": 1798336017711,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-104657.712-1209-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 75
+    },
+    {
+      "t": 1798336018083,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-104658.083-1210-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1019,
+        "difficulty_mode": 1
+      },
+      "ms": 354,
+      "field": {
+        "id": 1019,
+        "name": "Heartless Gaze: Rising"
+      }
+    },
+    {
+      "t": 1798336018506,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-104658.506-1211-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1019,
+        "difficulty_mode": 1
+      },
+      "ms": 232,
+      "field": {
+        "id": 1019,
+        "name": "Heartless Gaze: Rising"
+      }
+    },
+    {
+      "t": 1798336095418,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-104815.419-1212-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 212
+    },
+    {
+      "t": 1798336098428,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-104818.428-1213-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63850,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 354,
+      "field": {
+        "id": 1019,
+        "name": "Heartless Gaze: Rising"
+      }
+    },
+    {
+      "t": 1798336211737,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105011.738-1214-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1075
+    },
+    {
+      "t": 1798336222248,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105022.248-1215-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798336248311,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105048.311-1216-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 975
+    },
+    {
+      "t": 1798336252191,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105052.191-1217-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 81
+    },
+    {
+      "t": 1798336258334,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105058.334-1218-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1025
+    },
+    {
+      "t": 1798336259607,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105059.607-1219-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 111
+    },
+    {
+      "t": 1798336263977,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105103.977-1220-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1675,
+        "difficulty_mode": 1
+      },
+      "ms": 509,
+      "field": {
+        "id": 1675,
+        "name": "Heartless Gaze: Pitch"
+      }
+    },
+    {
+      "t": 1798336264542,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105104.542-1221-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1675,
+        "difficulty_mode": 1
+      },
+      "ms": 344,
+      "field": {
+        "id": 1675,
+        "name": "Heartless Gaze: Pitch"
+      }
+    },
+    {
+      "t": 1798336278722,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105118.722-1222-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 249
+    },
+    {
+      "t": 1798336299529,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105139.529-1223-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63852,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 474,
+      "field": {
+        "id": 1675,
+        "name": "Heartless Gaze: Pitch"
+      }
+    },
+    {
+      "t": 1798336634036,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105714.036-1224-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1038
+    },
+    {
+      "t": 1798336644542,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105724.542-1225-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1798336789673,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105949.673-1226-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 631
+    },
+    {
+      "t": 1798336792794,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105952.794-1227-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798336793151,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105953.151-1228-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1675,
+        "difficulty_mode": 1
+      },
+      "ms": 332,
+      "field": {
+        "id": 1675,
+        "name": "Heartless Gaze: Pitch"
+      }
+    },
+    {
+      "t": 1798336793551,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-105953.551-1229-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1675,
+        "difficulty_mode": 1
+      },
+      "ms": 244,
+      "field": {
+        "id": 1675,
+        "name": "Heartless Gaze: Pitch"
+      }
+    },
+    {
+      "t": 1798336801968,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-110001.969-1230-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 172
+    },
+    {
+      "t": 1798336814729,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-110014.729-1231-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63853,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 317,
+      "field": {
+        "id": 1675,
+        "name": "Heartless Gaze: Pitch"
+      }
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.27-5.40.13AM-debug.log",
+    "bytes": 354620,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 341254,
+    "raw_bytes": 4034364,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261227-100507.442-1152-shop_get_equipment_shop_list-100000000.json",
+      "20261227-100513.932-1153-quest_field-100000000.json",
+      "20261227-100514.330-1154-quest_get_quest_condition-100000000.json",
+      "20261227-100828.958-1155-user_set_party_info-100000000.json",
+      "20261227-100835.751-1156-friend_supporters-100000000.json",
+      "20261227-100839.259-1157-quest_quest_start-100000000.json",
+      "20261227-100934.561-1158-quest_quest_end-100000000.json",
+      "20261227-100945.072-1159-util_save_client_data-100000000.json",
+      "20261227-100959.667-1160-quest_world-100000000.json",
+      "20261227-101002.642-1161-coop_get_list-100000000.json",
+      "20261227-101053.574-1162-friend_supporters-100000000.json",
+      "20261227-101056.653-1163-quest_quest_start-100000000.json",
+      "20261227-101541.568-1164-quest_quest_end-100000000.json",
+      "20261227-101552.094-1165-util_save_client_data-100000000.json",
+      "20261227-101617.865-1166-quest_world-100000000.json",
+      "20261227-101620.663-1167-coop_get_list-100000000.json",
+      "20261227-101621.035-1168-quest_field-100000000.json",
+      "20261227-101621.389-1169-quest_get_quest_condition-100000000.json",
+      "20261227-102124.330-1170-quest_field-100000000.json",
+      "20261227-102124.899-1171-quest_get_quest_condition-100000000.json",
+      "20261227-102129.465-1172-friend_supporters-100000000.json",
+      "20261227-102132.376-1173-quest_quest_start-100000000.json",
+      "20261227-102540.520-1174-quest_quest_end-100000000.json",
+      "20261227-102551.058-1175-util_save_client_data-100000000.json",
+      "20261227-102606.685-1176-quest_world-100000000.json",
+      "20261227-102610.443-1177-coop_get_list-100000000.json",
+      "20261227-102812.282-1178-friend_supporters-100000000.json",
+      "20261227-102839.849-1179-quest_quest_start-100000000.json",
+      "20261227-103150.201-1180-quest_quest_end-100000000.json",
+      "20261227-103200.730-1181-util_save_client_data-100000000.json",
+      "20261227-103229.062-1182-quest_world-100000000.json",
+      "20261227-103231.975-1183-coop_get_list-100000000.json",
+      "20261227-103232.345-1184-quest_field-100000000.json",
+      "20261227-103232.714-1185-quest_get_quest_condition-100000000.json",
+      "20261227-103245.334-1186-quest_get_event_list-100000000.json",
+      "20261227-103246.134-1187-shop_get_equipment_shop_list-100000000.json",
+      "20261227-103306.150-1188-quest_field-100000000.json",
+      "20261227-103306.499-1189-quest_get_quest_condition-100000000.json",
+      "20261227-103418.012-1190-friend_supporters-100000000.json",
+      "20261227-103514.160-1191-quest_quest_start-100000000.json",
+      "20261227-103746.213-1192-quest_quest_end-100000000.json",
+      "20261227-103756.740-1193-util_save_client_data-100000000.json",
+      "20261227-103826.276-1194-quest_world-100000000.json",
+      "20261227-103829.215-1195-coop_get_list-100000000.json",
+      "20261227-103829.598-1196-quest_field-100000000.json",
+      "20261227-103829.965-1197-quest_get_quest_condition-100000000.json",
+      "20261227-103837.633-1198-friend_supporters-100000000.json",
+      "20261227-103840.606-1199-quest_quest_start-100000000.json",
+      "20261227-103959.110-1200-quest_quest_end-100000000.json",
+      "20261227-104009.637-1201-util_save_client_data-100000000.json",
+      "20261227-104023.582-1202-quest_world-100000000.json",
+      "20261227-104026.436-1203-coop_get_list-100000000.json",
+      "20261227-104343.698-1204-friend_supporters-100000000.json",
+      "20261227-104346.496-1205-quest_quest_start-100000000.json",
+      "20261227-104627.947-1206-quest_quest_end-100000000.json",
+      "20261227-104638.478-1207-util_save_client_data-100000000.json",
+      "20261227-104654.745-1208-quest_world-100000000.json",
+      "20261227-104657.712-1209-coop_get_list-100000000.json",
+      "20261227-104658.083-1210-quest_field-100000000.json",
+      "20261227-104658.506-1211-quest_get_quest_condition-100000000.json",
+      "20261227-104815.419-1212-friend_supporters-100000000.json",
+      "20261227-104818.428-1213-quest_quest_start-100000000.json",
+      "20261227-105011.738-1214-quest_quest_end-100000000.json",
+      "20261227-105022.248-1215-util_save_client_data-100000000.json",
+      "20261227-105048.311-1216-quest_world-100000000.json",
+      "20261227-105052.191-1217-coop_get_list-100000000.json",
+      "20261227-105058.334-1218-quest_get_event_list-100000000.json",
+      "20261227-105059.607-1219-shop_get_equipment_shop_list-100000000.json",
+      "20261227-105103.977-1220-quest_field-100000000.json",
+      "20261227-105104.542-1221-quest_get_quest_condition-100000000.json",
+      "20261227-105118.722-1222-friend_supporters-100000000.json",
+      "20261227-105139.529-1223-quest_quest_start-100000000.json",
+      "20261227-105714.036-1224-quest_quest_end-100000000.json",
+      "20261227-105724.542-1225-util_save_client_data-100000000.json",
+      "20261227-105949.673-1226-quest_world-100000000.json",
+      "20261227-105952.794-1227-coop_get_list-100000000.json",
+      "20261227-105953.151-1228-quest_field-100000000.json",
+      "20261227-105953.551-1229-quest_get_quest_condition-100000000.json",
+      "20261227-110001.969-1230-friend_supporters-100000000.json",
+      "20261227-110014.729-1231-quest_quest_start-100000000.json"
+    ]
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20261227-020249-b44ed4"
+}
