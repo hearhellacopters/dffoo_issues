@@ -1,0 +1,1276 @@
+{
+  "v": 1,
+  "sent_at": 1798496896497,
+  "title": "Eiko crash",
+  "description": "I used double holy on Eiko in where it allowed her to select a character on the same hit that the enemy died. Upon the the spawn of the next wave it went to the selected character and the game crashed.",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "crash",
+  "frequency": "once",
+  "error_code": 0,
+  "field": {
+    "id": 990,
+    "name": "Finis est Initium"
+  },
+  "quest_id": 53918,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 803,
+    "party": [
+      {
+        "id": 90,
+        "name": "Gilgamesh"
+      },
+      {
+        "id": 43,
+        "name": "Eiko Carol"
+      },
+      {
+        "id": 86,
+        "name": "Cait Sith"
+      }
+    ],
+    "open_quest": {
+      "quest_id": 53918,
+      "field_id": 990,
+      "difficulty_mode": 1
+    }
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Firefox",
+    "version": "162.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.4"
+    },
+    "server_version": "0.1.4",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.17"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 158,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [5.42.57] JSON API data did NOT pass validation.",
+      "[warn] [5.42.57] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [5.42.57] must have required property 'ins_id'"
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798495240971,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070040.971-378-useritem_get_character-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 313
+    },
+    {
+      "t": 1798495242940,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070042.940-379-user_get_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798495243041,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070043.041-380-util_load_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798495243124,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070043.124-381-useritem_get_stamp-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798495243207,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070043.207-382-useritem_get_saying-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798495243307,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070043.307-383-useritem_get_status_icon-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798495243391,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070043.391-384-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 343,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798495243845,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070043.845-385-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 764
+    },
+    {
+      "t": 1798495244708,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070044.708-386-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 707
+    },
+    {
+      "t": 1798495246287,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070046.287-387-login_login_check-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 81
+    },
+    {
+      "t": 1798495249153,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070049.153-388-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1798495249247,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261229-070049.247-389-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36,
+      "routine": true
+    },
+    {
+      "t": 1798495249347,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070049.347-390-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 301
+    },
+    {
+      "t": 1798495250041,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070050.041-391-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798495250091,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070050.091-392-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1798495255300,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070055.300-393-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 730
+    },
+    {
+      "t": 1798495261730,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070101.730-394-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 649
+    },
+    {
+      "t": 1798495262514,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070102.515-395-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1798495265655,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070105.655-396-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1798495269667,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070109.667-397-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1733,
+        "difficulty_mode": 1
+      },
+      "ms": 370,
+      "field": {
+        "id": 1733,
+        "name": "Token Challenge Frog Song"
+      }
+    },
+    {
+      "t": 1798495270077,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070110.077-398-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1733,
+        "difficulty_mode": 1
+      },
+      "ms": 255,
+      "field": {
+        "id": 1733,
+        "name": "Token Challenge Frog Song"
+      }
+    },
+    {
+      "t": 1798495280663,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070120.663-399-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1798495282668,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070122.668-400-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 661
+    },
+    {
+      "t": 1798495283428,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070123.428-401-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798495310982,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070150.982-402-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 70
+    },
+    {
+      "t": 1798495344243,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070224.243-403-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 240
+    },
+    {
+      "t": 1798495347586,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070227.586-404-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 67114,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 356,
+      "field": {
+        "id": 1733,
+        "name": "Token Challenge Frog Song"
+      }
+    },
+    {
+      "t": 1798495398663,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070318.663-405-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 959
+    },
+    {
+      "t": 1798495409199,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070329.199-406-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1798495454811,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070414.811-407-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 617
+    },
+    {
+      "t": 1798495457697,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070417.697-408-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1798495464276,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070424.277-409-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 196
+    },
+    {
+      "t": 1798495483309,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070443.309-410-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 67115,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 354,
+      "field": {
+        "id": 1733,
+        "name": "Token Challenge Frog Song"
+      }
+    },
+    {
+      "t": 1798495507620,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070507.621-411-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 984
+    },
+    {
+      "t": 1798495518164,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070518.164-412-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798495528288,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070528.288-413-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 736
+    },
+    {
+      "t": 1798495531068,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070531.068-414-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1798495537049,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070537.049-415-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 169
+    },
+    {
+      "t": 1798495540693,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070540.693-416-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 67116,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 351,
+      "field": {
+        "id": 1733,
+        "name": "Token Challenge Frog Song"
+      }
+    },
+    {
+      "t": 1798495573674,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070613.674-417-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 967
+    },
+    {
+      "t": 1798495584210,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070624.210-418-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798495593942,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070633.942-419-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 606
+    },
+    {
+      "t": 1798495596431,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070636.431-420-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798495596818,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070636.819-421-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1733,
+        "difficulty_mode": 1
+      },
+      "ms": 330,
+      "field": {
+        "id": 1733,
+        "name": "Token Challenge Frog Song"
+      }
+    },
+    {
+      "t": 1798495597185,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070637.185-422-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1733,
+        "difficulty_mode": 1
+      },
+      "ms": 258,
+      "field": {
+        "id": 1733,
+        "name": "Token Challenge Frog Song"
+      }
+    },
+    {
+      "t": 1798495626770,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070706.770-423-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 158
+    },
+    {
+      "t": 1798495629676,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070709.676-424-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 67117,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 352,
+      "field": {
+        "id": 1733,
+        "name": "Token Challenge Frog Song"
+      }
+    },
+    {
+      "t": 1798495717433,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070837.433-425-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 957
+    },
+    {
+      "t": 1798495727944,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070847.944-426-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1798495741505,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070901.505-427-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 601
+    },
+    {
+      "t": 1798495744331,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070904.331-428-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798495751934,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070911.935-429-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 155
+    },
+    {
+      "t": 1798495777160,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-070937.160-430-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 67118,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 349,
+      "field": {
+        "id": 1733,
+        "name": "Token Challenge Frog Song"
+      }
+    },
+    {
+      "t": 1798495883123,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071123.123-431-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 999
+    },
+    {
+      "t": 1798495893632,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071133.632-432-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1798495956763,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071236.763-433-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 619
+    },
+    {
+      "t": 1798495959569,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071239.569-434-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1798495959917,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071239.917-435-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1733,
+        "difficulty_mode": 1
+      },
+      "ms": 360,
+      "field": {
+        "id": 1733,
+        "name": "Token Challenge Frog Song"
+      }
+    },
+    {
+      "t": 1798495960320,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071240.320-436-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1733,
+        "difficulty_mode": 1
+      },
+      "ms": 255,
+      "field": {
+        "id": 1733,
+        "name": "Token Challenge Frog Song"
+      }
+    },
+    {
+      "t": 1798495970274,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071250.274-437-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 629
+    },
+    {
+      "t": 1798495970300,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071250.904-438-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1357
+    },
+    {
+      "t": 1798495974182,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071254.182-439-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 520
+    },
+    {
+      "t": 1798495985362,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071305.362-440-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 638
+    },
+    {
+      "t": 1798495986123,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071306.124-441-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798495991799,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071311.799-442-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 990,
+        "difficulty_mode": 1
+      },
+      "ms": 357,
+      "field": {
+        "id": 990,
+        "name": "Finis est Initium"
+      }
+    },
+    {
+      "t": 1798495992200,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071312.200-443-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 990,
+        "difficulty_mode": 1
+      },
+      "ms": 252,
+      "field": {
+        "id": 990,
+        "name": "Finis est Initium"
+      }
+    },
+    {
+      "t": 1798496072159,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071432.160-444-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 75
+    },
+    {
+      "t": 1798496074815,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071434.815-445-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53916,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 343,
+      "field": {
+        "id": 990,
+        "name": "Finis est Initium"
+      }
+    },
+    {
+      "t": 1798496188985,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071628.986-446-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1020
+    },
+    {
+      "t": 1798496199513,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071639.513-447-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798496221228,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071701.228-448-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 769
+    },
+    {
+      "t": 1798496224459,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071704.459-449-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1798496234780,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-071714.780-450-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53917,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 337,
+      "field": {
+        "id": 990,
+        "name": "Finis est Initium"
+      }
+    },
+    {
+      "t": 1798496433999,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-072033.999-451-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1038
+    },
+    {
+      "t": 1798496444541,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-072044.542-452-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 81
+    },
+    {
+      "t": 1798496483480,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-072123.480-453-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 875
+    },
+    {
+      "t": 1798496486820,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-072126.820-454-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1798496487193,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-072127.193-455-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 990,
+        "difficulty_mode": 1
+      },
+      "ms": 506,
+      "field": {
+        "id": 990,
+        "name": "Finis est Initium"
+      }
+    },
+    {
+      "t": 1798496487744,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-072127.744-456-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 990,
+        "difficulty_mode": 1
+      },
+      "ms": 345,
+      "field": {
+        "id": 990,
+        "name": "Finis est Initium"
+      }
+    },
+    {
+      "t": 1798496504074,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-072144.074-457-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 53918,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 444,
+      "field": {
+        "id": 990,
+        "name": "Finis est Initium"
+      }
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.29-4.50.36AM-debug.log",
+    "bytes": 155762,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 604355,
+    "raw_bytes": 9909620,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261229-070040.971-378-useritem_get_character-100000000.json",
+      "20261229-070042.940-379-user_get_party_info-100000000.json",
+      "20261229-070043.041-380-util_load_client_data-100000000.json",
+      "20261229-070043.124-381-useritem_get_stamp-100000000.json",
+      "20261229-070043.207-382-useritem_get_saying-100000000.json",
+      "20261229-070043.307-383-useritem_get_status_icon-100000000.json",
+      "20261229-070043.391-384-quest_field-100000000.json",
+      "20261229-070043.845-385-quest_world-100000000.json",
+      "20261229-070044.708-386-mission_get_mission-100000000.json",
+      "20261229-070046.287-387-login_login_check-100000000.json",
+      "20261229-070049.153-388-quest_get_quest_schedule-100000000.json",
+      "20261229-070049.247-389-payment_get_products-100000000.json",
+      "20261229-070049.347-390-presentbox_get_list-100000000.json",
+      "20261229-070050.041-391-coop_get_list-100000000.json",
+      "20261229-070050.091-392-info_get_information_list-100000000.json",
+      "20261229-070055.300-393-quest_world-100000000.json",
+      "20261229-070101.730-394-quest_get_event_list-100000000.json",
+      "20261229-070102.515-395-shop_get_equipment_shop_list-100000000.json",
+      "20261229-070105.655-396-coop_get_list-100000000.json",
+      "20261229-070109.667-397-quest_field-100000000.json",
+      "20261229-070110.077-398-quest_get_quest_condition-100000000.json",
+      "20261229-070120.663-399-coop_get_list-100000000.json",
+      "20261229-070122.668-400-quest_get_event_list-100000000.json",
+      "20261229-070123.428-401-shop_get_equipment_shop_list-100000000.json",
+      "20261229-070150.982-402-user_set_party_info-100000000.json",
+      "20261229-070224.243-403-friend_supporters-100000000.json",
+      "20261229-070227.586-404-quest_quest_start-100000000.json",
+      "20261229-070318.663-405-quest_quest_end-100000000.json",
+      "20261229-070329.199-406-util_save_client_data-100000000.json",
+      "20261229-070414.811-407-quest_world-100000000.json",
+      "20261229-070417.697-408-coop_get_list-100000000.json",
+      "20261229-070424.277-409-friend_supporters-100000000.json",
+      "20261229-070443.309-410-quest_quest_start-100000000.json",
+      "20261229-070507.621-411-quest_quest_end-100000000.json",
+      "20261229-070518.164-412-util_save_client_data-100000000.json",
+      "20261229-070528.288-413-quest_world-100000000.json",
+      "20261229-070531.068-414-coop_get_list-100000000.json",
+      "20261229-070537.049-415-friend_supporters-100000000.json",
+      "20261229-070540.693-416-quest_quest_start-100000000.json",
+      "20261229-070613.674-417-quest_quest_end-100000000.json",
+      "20261229-070624.210-418-util_save_client_data-100000000.json",
+      "20261229-070633.942-419-quest_world-100000000.json",
+      "20261229-070636.431-420-coop_get_list-100000000.json",
+      "20261229-070636.819-421-quest_field-100000000.json",
+      "20261229-070637.185-422-quest_get_quest_condition-100000000.json",
+      "20261229-070706.770-423-friend_supporters-100000000.json",
+      "20261229-070709.676-424-quest_quest_start-100000000.json",
+      "20261229-070837.433-425-quest_quest_end-100000000.json",
+      "20261229-070847.944-426-util_save_client_data-100000000.json",
+      "20261229-070901.505-427-quest_world-100000000.json",
+      "20261229-070904.331-428-coop_get_list-100000000.json",
+      "20261229-070911.935-429-friend_supporters-100000000.json",
+      "20261229-070937.160-430-quest_quest_start-100000000.json",
+      "20261229-071123.123-431-quest_quest_end-100000000.json",
+      "20261229-071133.632-432-util_save_client_data-100000000.json",
+      "20261229-071236.763-433-quest_world-100000000.json",
+      "20261229-071239.569-434-coop_get_list-100000000.json",
+      "20261229-071239.917-435-quest_field-100000000.json",
+      "20261229-071240.320-436-quest_get_quest_condition-100000000.json",
+      "20261229-071250.274-437-quest_get_event_list-100000000.json",
+      "20261229-071250.904-438-mission_get_mission-100000000.json",
+      "20261229-071254.182-439-mission_get_mission_rewards-100000000.json",
+      "20261229-071305.362-440-quest_get_event_list-100000000.json",
+      "20261229-071306.124-441-shop_get_equipment_shop_list-100000000.json",
+      "20261229-071311.799-442-quest_field-100000000.json",
+      "20261229-071312.200-443-quest_get_quest_condition-100000000.json",
+      "20261229-071432.160-444-user_set_party_info-100000000.json",
+      "20261229-071434.815-445-quest_quest_start-100000000.json",
+      "20261229-071628.986-446-quest_quest_end-100000000.json",
+      "20261229-071639.513-447-util_save_client_data-100000000.json",
+      "20261229-071701.228-448-quest_world-100000000.json",
+      "20261229-071704.459-449-coop_get_list-100000000.json",
+      "20261229-071714.780-450-quest_quest_start-100000000.json",
+      "20261229-072033.999-451-quest_quest_end-100000000.json",
+      "20261229-072044.542-452-util_save_client_data-100000000.json",
+      "20261229-072123.480-453-quest_world-100000000.json",
+      "20261229-072126.820-454-coop_get_list-100000000.json",
+      "20261229-072127.193-455-quest_field-100000000.json",
+      "20261229-072127.744-456-quest_get_quest_condition-100000000.json",
+      "20261229-072144.074-457-quest_quest_start-100000000.json"
+    ]
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20261228-222816-ba659a"
+}
