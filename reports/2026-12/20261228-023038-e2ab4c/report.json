@@ -1,0 +1,1226 @@
+{
+  "v": 1,
+  "sent_at": 1798425037161,
+  "title": "no audio when beating a final boss",
+  "description": "did testing with 3 teams, solo wol, solo hope, and solo cecil. cecil and wol when beating the boss had it audibly groan and do a shing soundeffect. when hope was there there was no groan or sound effect. if hope is on the team there is no death audio.",
+  "expected": "death audio",
+  "steps": "use hope and kill a final boss of an stage",
+  "area": "battle",
+  "problem": "other",
+  "frequency": "always",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [
+    {
+      "id": 8,
+      "name": "Hope Estheim"
+    }
+  ],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "D4C",
+    "rank": 46,
+    "party": [
+      {
+        "id": 10,
+        "name": "Warrior of Light"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "110.0.5481.154",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "ZhqfLexD",
+    "tester": "zeck1422",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 10 Pro",
+      "os_release": "10.0.19045",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i5-3570K CPU @ 3.40GHz",
+      "cores": 4,
+      "memory_gb": 32,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.4"
+    },
+    "server_version": "0.1.4",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.17"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 16,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798424263076,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181743.076-16-useritem_get_saying-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1798424263177,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181743.177-17-useritem_get_status_icon-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798424263276,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181743.276-18-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 254,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798424263593,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181743.593-19-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1002
+    },
+    {
+      "t": 1798424264748,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181744.748-20-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 482
+    },
+    {
+      "t": 1798424265848,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181745.848-21-login_login_check-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 110
+    },
+    {
+      "t": 1798424266991,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181746.991-22-user_get_summonboard_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 47
+    },
+    {
+      "t": 1798424268235,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181748.235-23-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798424268311,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-181748.311-24-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37,
+      "routine": true
+    },
+    {
+      "t": 1798424268395,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181748.395-25-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 49
+    },
+    {
+      "t": 1798424268501,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181748.501-26-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798424268551,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181748.553-27-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1798424339961,
+      "kind": "api",
+      "endpoint": "login_login_bonus_check",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181859.961-28-login_login_bonus_check-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 108
+    },
+    {
+      "t": 1798424340107,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181900.108-29-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 70
+    },
+    {
+      "t": 1798424341257,
+      "kind": "api",
+      "endpoint": "presentbox_receive",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181901.257-30-presentbox_receive-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 62
+    },
+    {
+      "t": 1798424342272,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181902.272-31-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 47
+    },
+    {
+      "t": 1798424345846,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181905.846-32-useritem_get_stamp-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798424345930,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181905.930-33-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 308
+    },
+    {
+      "t": 1798424348827,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181908.827-34-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 92
+    },
+    {
+      "t": 1798424361965,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181921.965-35-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 429
+    },
+    {
+      "t": 1798424364308,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181924.308-36-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 190
+    },
+    {
+      "t": 1798424367929,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181927.929-37-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 601
+    },
+    {
+      "t": 1798424368647,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181928.647-38-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798424371014,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181931.014-39-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2037,
+        "difficulty_mode": 1
+      },
+      "ms": 185,
+      "field": {
+        "id": 2037,
+        "name": "Memorial Battle"
+      }
+    },
+    {
+      "t": 1798424371245,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-181931.245-40-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2037,
+        "difficulty_mode": 1
+      },
+      "ms": 74,
+      "field": {
+        "id": 2037,
+        "name": "Memorial Battle"
+      }
+    },
+    {
+      "t": 1798424403942,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182003.943-41-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 251
+    },
+    {
+      "t": 1798424411348,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182011.348-42-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1798424411699,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182011.699-43-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 636
+    },
+    {
+      "t": 1798424412377,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182012.377-44-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798424416722,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182016.722-45-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 656
+    },
+    {
+      "t": 1798424417449,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182017.449-46-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798424420453,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182020.453-47-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 204,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798424420686,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182020.686-48-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 71,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798424431770,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182031.770-49-gacha_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 188
+    },
+    {
+      "t": 1798424440491,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182040.491-50-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 58
+    },
+    {
+      "t": 1798424442872,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182042.872-51-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 547
+    },
+    {
+      "t": 1798424443533,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182043.533-52-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 71
+    },
+    {
+      "t": 1798424445902,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182045.902-53-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 550
+    },
+    {
+      "t": 1798424455836,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182055.836-54-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 388,
+        "difficulty_mode": 1
+      },
+      "ms": 242,
+      "field": {
+        "id": 388,
+        "name": "World of Illusions Ultimate: Ifrit"
+      }
+    },
+    {
+      "t": 1798424456069,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182056.078-55-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 388,
+        "difficulty_mode": 1
+      },
+      "ms": 150,
+      "field": {
+        "id": 388,
+        "name": "World of Illusions Ultimate: Ifrit"
+      }
+    },
+    {
+      "t": 1798424456075,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182056.219-56-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 223
+    },
+    {
+      "t": 1798424461277,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182101.277-57-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 121
+    },
+    {
+      "t": 1798424464269,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182104.269-58-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 35007,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 219,
+      "field": {
+        "id": 388,
+        "name": "World of Illusions Ultimate: Ifrit"
+      }
+    },
+    {
+      "t": 1798424527505,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182207.505-59-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 693
+    },
+    {
+      "t": 1798424538018,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182218.019-60-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 163
+    },
+    {
+      "t": 1798424552525,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182232.525-61-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 525
+    },
+    {
+      "t": 1798424552681,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182233.050-62-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 427
+    },
+    {
+      "t": 1798424558362,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182238.363-63-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 35069,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 239,
+      "field": {
+        "id": 388,
+        "name": "World of Illusions Ultimate: Ifrit"
+      }
+    },
+    {
+      "t": 1798424559496,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182239.496-64-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 547
+    },
+    {
+      "t": 1798424563182,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182243.182-65-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 433
+    },
+    {
+      "t": 1798424563220,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182243.615-66-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 878
+    },
+    {
+      "t": 1798424565292,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182245.293-67-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 160
+    },
+    {
+      "t": 1798424575838,
+      "kind": "api",
+      "endpoint": "useritem_summonbeast_composite",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182255.838-68-useritem_summonbeast_composite-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "item_id": 1
+      },
+      "ms": 101
+    },
+    {
+      "t": 1798424582684,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182302.684-69-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 416
+    },
+    {
+      "t": 1798424582832,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182303.100-70-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 349
+    },
+    {
+      "t": 1798424599328,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182319.328-71-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 2,
+        "current_six_party_num": 0
+      },
+      "ms": 100
+    },
+    {
+      "t": 1798424600659,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182320.659-72-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 107
+    },
+    {
+      "t": 1798424602830,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182322.830-73-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 35007,
+        "party_num": 2,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 161,
+      "field": {
+        "id": 388,
+        "name": "World of Illusions Ultimate: Ifrit"
+      }
+    },
+    {
+      "t": 1798424662722,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182422.722-74-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 549
+    },
+    {
+      "t": 1798424673256,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182433.256-75-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 105
+    },
+    {
+      "t": 1798424685939,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182445.939-76-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 457
+    },
+    {
+      "t": 1798424686073,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182446.396-77-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 397
+    },
+    {
+      "t": 1798424696981,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182456.981-78-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 3,
+        "current_six_party_num": 0
+      },
+      "ms": 149
+    },
+    {
+      "t": 1798424698821,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182458.821-79-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 111
+    },
+    {
+      "t": 1798424701532,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182501.532-80-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 35007,
+        "party_num": 3,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 222,
+      "field": {
+        "id": 388,
+        "name": "World of Illusions Ultimate: Ifrit"
+      }
+    },
+    {
+      "t": 1798424769478,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182609.478-81-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 640
+    },
+    {
+      "t": 1798424780013,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182620.013-82-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 72
+    },
+    {
+      "t": 1798424853403,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182733.403-83-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 473
+    },
+    {
+      "t": 1798424853649,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182733.876-84-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 288
+    },
+    {
+      "t": 1798424853935,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182733.937-85-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 388,
+        "difficulty_mode": 1
+      },
+      "ms": 187,
+      "field": {
+        "id": 388,
+        "name": "World of Illusions Ultimate: Ifrit"
+      }
+    },
+    {
+      "t": 1798424854161,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182734.161-86-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 388,
+        "difficulty_mode": 1
+      },
+      "ms": 69,
+      "field": {
+        "id": 388,
+        "name": "World of Illusions Ultimate: Ifrit"
+      }
+    },
+    {
+      "t": 1798424863945,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182743.945-87-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 404
+    },
+    {
+      "t": 1798424869197,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182749.197-88-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 94
+    },
+    {
+      "t": 1798424869311,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-182749.311-89-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54,
+      "routine": true
+    },
+    {
+      "t": 1798424869412,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182749.412-90-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798424869515,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182749.515-91-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 51
+    },
+    {
+      "t": 1798424869564,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182749.566-92-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 51
+    },
+    {
+      "t": 1798424874961,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182754.961-93-util_user_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 139
+    },
+    {
+      "t": 1798424880793,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182800.793-94-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798424881851,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-182801.851-95-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 41
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.27-6.14.44PM-debug.log",
+    "bytes": 31186,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 494636,
+    "raw_bytes": 7742667,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261227-181743.076-16-useritem_get_saying-100000000.json",
+      "20261227-181743.177-17-useritem_get_status_icon-100000000.json",
+      "20261227-181743.276-18-quest_field-100000000.json",
+      "20261227-181743.593-19-quest_world-100000000.json",
+      "20261227-181744.748-20-mission_get_mission-100000000.json",
+      "20261227-181745.848-21-login_login_check-100000000.json",
+      "20261227-181746.991-22-user_get_summonboard_condition-100000000.json",
+      "20261227-181748.235-23-quest_get_quest_schedule-100000000.json",
+      "20261227-181748.311-24-payment_get_products-100000000.json",
+      "20261227-181748.395-25-presentbox_get_list-100000000.json",
+      "20261227-181748.501-26-coop_get_list-100000000.json",
+      "20261227-181748.553-27-info_get_information_list-100000000.json",
+      "20261227-181859.961-28-login_login_bonus_check-100000000.json",
+      "20261227-181900.108-29-presentbox_get_list-100000000.json",
+      "20261227-181901.257-30-presentbox_receive-100000000.json",
+      "20261227-181902.272-31-presentbox_get_list-100000000.json",
+      "20261227-181905.846-32-useritem_get_stamp-100000000.json",
+      "20261227-181905.930-33-shop_get_equipment_shop_products-100000000.json",
+      "20261227-181908.827-34-util_save_client_data-100000000.json",
+      "20261227-181921.965-35-quest_world-100000000.json",
+      "20261227-181924.308-36-coop_get_list-100000000.json",
+      "20261227-181927.929-37-quest_get_event_list-100000000.json",
+      "20261227-181928.647-38-shop_get_equipment_shop_list-100000000.json",
+      "20261227-181931.014-39-quest_field-100000000.json",
+      "20261227-181931.245-40-quest_get_quest_condition-100000000.json",
+      "20261227-182003.943-41-mission_get_mission-100000000.json",
+      "20261227-182011.348-42-coop_get_list-100000000.json",
+      "20261227-182011.699-43-quest_get_event_list-100000000.json",
+      "20261227-182012.377-44-shop_get_equipment_shop_list-100000000.json",
+      "20261227-182016.722-45-quest_get_event_list-100000000.json",
+      "20261227-182017.449-46-shop_get_equipment_shop_list-100000000.json",
+      "20261227-182020.453-47-quest_field-100000000.json",
+      "20261227-182020.686-48-quest_get_quest_condition-100000000.json",
+      "20261227-182031.770-49-gacha_get_list-100000000.json",
+      "20261227-182040.491-50-coop_get_list-100000000.json",
+      "20261227-182042.872-51-quest_get_event_list-100000000.json",
+      "20261227-182043.533-52-shop_get_equipment_shop_list-100000000.json",
+      "20261227-182045.902-53-quest_get_event_list-100000000.json",
+      "20261227-182055.836-54-quest_field-100000000.json",
+      "20261227-182056.078-55-quest_get_quest_condition-100000000.json",
+      "20261227-182056.219-56-coop_get_list-100000000.json",
+      "20261227-182101.277-57-friend_supporters-100000000.json",
+      "20261227-182104.269-58-quest_quest_start-100000000.json",
+      "20261227-182207.505-59-quest_quest_end-100000000.json",
+      "20261227-182218.019-60-util_save_client_data-100000000.json",
+      "20261227-182232.525-61-quest_world-100000000.json",
+      "20261227-182233.050-62-coop_get_list-100000000.json",
+      "20261227-182238.363-63-quest_quest_start-100000000.json",
+      "20261227-182239.496-64-quest_quest_end-100000000.json",
+      "20261227-182243.182-65-quest_get_event_list-100000000.json",
+      "20261227-182243.615-66-mission_get_mission-100000000.json",
+      "20261227-182245.293-67-mission_get_mission_rewards-100000000.json",
+      "20261227-182255.838-68-useritem_summonbeast_composite-100000000.json",
+      "20261227-182302.684-69-quest_world-100000000.json",
+      "20261227-182303.100-70-coop_get_list-100000000.json",
+      "20261227-182319.328-71-user_set_party_info-100000000.json",
+      "20261227-182320.659-72-friend_supporters-100000000.json",
+      "20261227-182322.830-73-quest_quest_start-100000000.json",
+      "20261227-182422.722-74-quest_quest_end-100000000.json",
+      "20261227-182433.256-75-util_save_client_data-100000000.json",
+      "20261227-182445.939-76-quest_world-100000000.json",
+      "20261227-182446.396-77-coop_get_list-100000000.json",
+      "20261227-182456.981-78-user_set_party_info-100000000.json",
+      "20261227-182458.821-79-friend_supporters-100000000.json",
+      "20261227-182501.532-80-quest_quest_start-100000000.json",
+      "20261227-182609.478-81-quest_quest_end-100000000.json",
+      "20261227-182620.013-82-util_save_client_data-100000000.json",
+      "20261227-182733.403-83-quest_world-100000000.json",
+      "20261227-182733.876-84-coop_get_list-100000000.json",
+      "20261227-182733.937-85-quest_field-100000000.json",
+      "20261227-182734.161-86-quest_get_quest_condition-100000000.json",
+      "20261227-182743.945-87-quest_get_event_list-100000000.json",
+      "20261227-182749.197-88-quest_get_quest_schedule-100000000.json",
+      "20261227-182749.311-89-payment_get_products-100000000.json",
+      "20261227-182749.412-90-presentbox_get_list-100000000.json",
+      "20261227-182749.515-91-coop_get_list-100000000.json",
+      "20261227-182749.566-92-info_get_information_list-100000000.json",
+      "20261227-182754.961-93-util_user_data-100000000.json",
+      "20261227-182800.793-94-info_get_information_list-100000000.json",
+      "20261227-182801.851-95-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "zeck1422",
+  "install_id": "ZhqfLexD",
+  "report_id": "20261228-023038-e2ab4c"
+}
