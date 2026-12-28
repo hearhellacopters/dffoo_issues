@@ -1,0 +1,1235 @@
+{
+  "v": 1,
+  "sent_at": 1798468350838,
+  "title": "Skip tickets display inconsistency",
+  "description": "Using batches of 10 skip tickets on event 224 (Single challenge Memorial battle stage 4) LUFENIA, when dropping a skip ticket as a mission reward, a display inconsistency seems to occur.\n\nThe following events happened: I started with 220 tickets, used 10 of them and dropped 1. On being brought back to the event screen, the count was shown as 211. On clicking the skip tickets, the counter was incremented again to 212. I used 10 more tickets, and dropped another one. When taken back to the event screen, the count showed 202, and was incremented back to 203 on click. I used 10 tickets again and dropped none: when I was taken back to the event screen, the count showed 192 tickets.\n\nUnfortunately, I was not capturing game footage when it happened, and was not able to reproduce the behaviour further after blowing my remaining 192 tickets due to RNG deciding not to drop a single other skip ticket, and the logs for the \"when did it happen\" section does not span far back enough for me to link the problematic occurrence (I think it is located between 2.53.00 and 2.57.08 in the logs)\n\nI noticed a similar weird occurrence yesterday on another event (event 219: Single challenge memorial battle stage 3) and pinned it to me miscounting my tickets, but having it occur again makes me think there is an actual bug in the skip tickets count.",
+  "expected": "Having the count stay consistent between runs regardless of drops.",
+  "steps": "Use 10x skip tickets consecutively on event quests while dropping skip tickets as rewards.",
+  "area": "events",
+  "problem": "wrong_reward",
+  "frequency": "sometimes",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "cecceccu",
+    "rank": 82,
+    "party": [
+      {
+        "id": 61,
+        "name": "Sabin Rene Figaro"
+      },
+      {
+        "id": 88,
+        "name": "Relm Arrowny"
+      },
+      {
+        "id": 66,
+        "name": "Lion"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Chrome",
+    "version": "159.0.0.0",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "DImXcMYu",
+    "tester": "cecceccu",
+    "system": {
+      "platform": "linux",
+      "os": "#1 SMP PREEMPT_DYNAMIC Fri, 08 Aug 2025 00:20:07 +0000",
+      "os_release": "6.11.11-valve24-2-neptune-611-gfd0dd251480d",
+      "arch": "x64",
+      "cpu": "AMD Custom APU 0932",
+      "cores": 8,
+      "memory_gb": 14,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.4"
+    },
+    "server_version": "0.1.4",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.17"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 360,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [3.01.11] Connection from 192.168.1.114 failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout).",
+      "[warn] [3.11.41] Connection from 192.168.1.114 failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout)."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798466822176,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150702.176-1799-quest_quest_skip-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81870,
+        "difficulty_mode": 1,
+        "party_num": 1
+      },
+      "ms": 172,
+      "field": {
+        "id": 1937,
+        "name": "Single Challenge Memorial Battle ~ Stage 4 ~"
+      }
+    },
+    {
+      "t": 1798466831915,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150711.915-1800-quest_quest_skip-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81870,
+        "difficulty_mode": 1,
+        "party_num": 1
+      },
+      "ms": 181,
+      "field": {
+        "id": 1937,
+        "name": "Single Challenge Memorial Battle ~ Stage 4 ~"
+      }
+    },
+    {
+      "t": 1798466841437,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150721.437-1801-quest_quest_skip-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81870,
+        "difficulty_mode": 1,
+        "party_num": 1
+      },
+      "ms": 204,
+      "field": {
+        "id": 1937,
+        "name": "Single Challenge Memorial Battle ~ Stage 4 ~"
+      }
+    },
+    {
+      "t": 1798466859471,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150739.471-1802-quest_quest_skip-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81870,
+        "difficulty_mode": 1,
+        "party_num": 1
+      },
+      "ms": 183,
+      "field": {
+        "id": 1937,
+        "name": "Single Challenge Memorial Battle ~ Stage 4 ~"
+      }
+    },
+    {
+      "t": 1798466869572,
+      "kind": "api",
+      "endpoint": "quest_quest_skip",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150749.572-1803-quest_quest_skip-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81870,
+        "difficulty_mode": 1,
+        "party_num": 1
+      },
+      "ms": 178,
+      "field": {
+        "id": 1937,
+        "name": "Single Challenge Memorial Battle ~ Stage 4 ~"
+      }
+    },
+    {
+      "t": 1798466876856,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150756.856-1804-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1937,
+        "difficulty_mode": 1
+      },
+      "ms": 115,
+      "field": {
+        "id": 1937,
+        "name": "Single Challenge Memorial Battle ~ Stage 4 ~"
+      }
+    },
+    {
+      "t": 1798466877032,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150757.032-1805-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1937,
+        "difficulty_mode": 1
+      },
+      "ms": 41,
+      "field": {
+        "id": 1937,
+        "name": "Single Challenge Memorial Battle ~ Stage 4 ~"
+      }
+    },
+    {
+      "t": 1798466881554,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150801.554-1806-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798466887144,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150807.144-1807-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798466887252,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261228-150807.252-1808-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28,
+      "routine": true
+    },
+    {
+      "t": 1798466887355,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150807.355-1809-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798466887511,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150807.511-1810-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798466889550,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150809.550-1811-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798466890371,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150810.371-1812-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 29
+    },
+    {
+      "t": 1798466892373,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150812.373-1813-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 29
+    },
+    {
+      "t": 1798466896826,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150816.826-1814-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798466906884,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-150826.885-1815-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798467033135,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151033.135-1816-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798467038751,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151038.751-1817-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798467105031,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151145.031-1818-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798467107888,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151147.888-1819-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 27
+    },
+    {
+      "t": 1798467112925,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151152.925-1820-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 33
+    },
+    {
+      "t": 1798467206950,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151326.950-1821-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 206
+    },
+    {
+      "t": 1798467209199,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151329.199-1822-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798467210266,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151330.266-1823-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 222
+    },
+    {
+      "t": 1798467210585,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151330.586-1824-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798467223220,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151343.220-1825-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1937,
+        "difficulty_mode": 1
+      },
+      "ms": 120,
+      "field": {
+        "id": 1937,
+        "name": "Single Challenge Memorial Battle ~ Stage 4 ~"
+      }
+    },
+    {
+      "t": 1798467223403,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151343.403-1826-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1937,
+        "difficulty_mode": 1
+      },
+      "ms": 53,
+      "field": {
+        "id": 1937,
+        "name": "Single Challenge Memorial Battle ~ Stage 4 ~"
+      }
+    },
+    {
+      "t": 1798467585981,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151945.981-1827-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798467586085,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261228-151946.085-1828-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34,
+      "routine": true
+    },
+    {
+      "t": 1798467586180,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151946.180-1829-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798467586285,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151946.285-1830-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798467586332,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151946.333-1831-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798467586960,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151946.960-1832-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798467587983,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-151947.983-1833-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 29
+    },
+    {
+      "t": 1798467614777,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152014.777-1834-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798467615011,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152015.012-1835-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798467615276,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152015.276-1836-master_check_update_cdn-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798467628212,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152028.212-1837-util_user_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 97
+    },
+    {
+      "t": 1798467628374,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152028.374-1838-useritem_get_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1798467628523,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152028.524-1839-useritem_get_consume_item-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798467628622,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152028.622-1840-useritem_get_summon_beast-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798467628709,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152028.709-1841-useritem_get_passive_ability-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798467628826,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152028.826-1842-useritem_get_character-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1798467629833,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152029.833-1843-user_get_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798467629920,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152029.920-1844-util_load_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798467630021,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152030.021-1845-useritem_get_stamp-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798467630136,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152030.136-1846-useritem_get_saying-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798467630236,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152030.236-1847-useritem_get_status_icon-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798467630339,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152030.339-1848-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 123,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798467630554,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152030.554-1849-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 206
+    },
+    {
+      "t": 1798467630857,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152030.857-1850-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 305
+    },
+    {
+      "t": 1798467632982,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152032.982-1851-login_login_check-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1798467636081,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152036.081-1852-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798467636187,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261228-152036.187-1853-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29,
+      "routine": true
+    },
+    {
+      "t": 1798467636284,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152036.284-1854-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 29
+    },
+    {
+      "t": 1798467636382,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152036.382-1855-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798467636431,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152036.431-1856-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798467639560,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152039.560-1857-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 314
+    },
+    {
+      "t": 1798467639577,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152039.874-1858-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 605
+    },
+    {
+      "t": 1798467642161,
+      "kind": "api",
+      "endpoint": "mission_get_mission_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152042.161-1859-mission_get_mission_reward-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "mission_id": 1034,
+        "day_id": 0
+      },
+      "ms": 45
+    },
+    {
+      "t": 1798467644167,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152044.167-1860-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 184
+    },
+    {
+      "t": 1798467648261,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152048.261-1861-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 201
+    },
+    {
+      "t": 1798467648558,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152048.559-1862-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798467651139,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152051.139-1863-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1935,
+        "difficulty_mode": 1
+      },
+      "ms": 104,
+      "field": {
+        "id": 1935,
+        "name": "Single Challenge Memorial Battle ~ Stage 3 ~"
+      }
+    },
+    {
+      "t": 1798467651300,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152051.300-1864-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1935,
+        "difficulty_mode": 1
+      },
+      "ms": 43,
+      "field": {
+        "id": 1935,
+        "name": "Single Challenge Memorial Battle ~ Stage 3 ~"
+      }
+    },
+    {
+      "t": 1798467651818,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152051.818-1865-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798467656136,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152056.136-1866-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798467656222,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261228-152056.222-1867-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27,
+      "routine": true
+    },
+    {
+      "t": 1798467656317,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152056.317-1868-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 29
+    },
+    {
+      "t": 1798467656475,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152056.475-1869-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798467657294,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152057.294-1870-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798467658308,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152058.309-1871-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 27
+    },
+    {
+      "t": 1798467679606,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152119.606-1872-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798467682725,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152122.725-1873-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798467685026,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152125.026-1874-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798467689478,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152129.478-1875-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 32
+    },
+    {
+      "t": 1798467790556,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152310.556-1876-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798467791381,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152311.381-1877-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 226
+    },
+    {
+      "t": 1798467791702,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-152311.702-1878-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.28-9.32.02AM-debug.log",
+    "bytes": 651339,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 346414,
+    "raw_bytes": 5530521,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261228-150702.176-1799-quest_quest_skip-100000000.json",
+      "20261228-150711.915-1800-quest_quest_skip-100000000.json",
+      "20261228-150721.437-1801-quest_quest_skip-100000000.json",
+      "20261228-150739.471-1802-quest_quest_skip-100000000.json",
+      "20261228-150749.572-1803-quest_quest_skip-100000000.json",
+      "20261228-150756.856-1804-quest_field-100000000.json",
+      "20261228-150757.032-1805-quest_get_quest_condition-100000000.json",
+      "20261228-150801.554-1806-coop_get_list-100000000.json",
+      "20261228-150807.144-1807-quest_get_quest_schedule-100000000.json",
+      "20261228-150807.252-1808-payment_get_products-100000000.json",
+      "20261228-150807.355-1809-presentbox_get_list-100000000.json",
+      "20261228-150807.511-1810-info_get_information_list-100000000.json",
+      "20261228-150809.550-1811-info_get_information_list-100000000.json",
+      "20261228-150810.371-1812-info_get_information_detail-100000000.json",
+      "20261228-150812.373-1813-info_get_information_detail-100000000.json",
+      "20261228-150816.826-1814-coop_get_list-100000000.json",
+      "20261228-150826.885-1815-info_get_information_detail-100000000.json",
+      "20261228-151033.135-1816-info_get_information_detail-100000000.json",
+      "20261228-151038.751-1817-info_get_information_detail-100000000.json",
+      "20261228-151145.031-1818-info_get_information_detail-100000000.json",
+      "20261228-151147.888-1819-info_get_information_detail-100000000.json",
+      "20261228-151152.925-1820-info_get_information_detail-100000000.json",
+      "20261228-151326.950-1821-quest_world-100000000.json",
+      "20261228-151329.199-1822-coop_get_list-100000000.json",
+      "20261228-151330.266-1823-quest_get_event_list-100000000.json",
+      "20261228-151330.586-1824-shop_get_equipment_shop_list-100000000.json",
+      "20261228-151343.220-1825-quest_field-100000000.json",
+      "20261228-151343.403-1826-quest_get_quest_condition-100000000.json",
+      "20261228-151945.981-1827-quest_get_quest_schedule-100000000.json",
+      "20261228-151946.085-1828-payment_get_products-100000000.json",
+      "20261228-151946.180-1829-presentbox_get_list-100000000.json",
+      "20261228-151946.285-1830-coop_get_list-100000000.json",
+      "20261228-151946.333-1831-info_get_information_list-100000000.json",
+      "20261228-151946.960-1832-info_get_information_list-100000000.json",
+      "20261228-151947.983-1833-info_get_information_detail-100000000.json",
+      "20261228-152014.777-1834-master_get_master-100000000.json",
+      "20261228-152015.012-1835-master_get_master-100000000.json",
+      "20261228-152015.276-1836-master_check_update_cdn-100000000.json",
+      "20261228-152028.212-1837-util_user_data-100000000.json",
+      "20261228-152028.374-1838-useritem_get_equipment-100000000.json",
+      "20261228-152028.524-1839-useritem_get_consume_item-100000000.json",
+      "20261228-152028.622-1840-useritem_get_summon_beast-100000000.json",
+      "20261228-152028.709-1841-useritem_get_passive_ability-100000000.json",
+      "20261228-152028.826-1842-useritem_get_character-100000000.json",
+      "20261228-152029.833-1843-user_get_party_info-100000000.json",
+      "20261228-152029.920-1844-util_load_client_data-100000000.json",
+      "20261228-152030.021-1845-useritem_get_stamp-100000000.json",
+      "20261228-152030.136-1846-useritem_get_saying-100000000.json",
+      "20261228-152030.236-1847-useritem_get_status_icon-100000000.json",
+      "20261228-152030.339-1848-quest_field-100000000.json",
+      "20261228-152030.554-1849-quest_world-100000000.json",
+      "20261228-152030.857-1850-mission_get_mission-100000000.json",
+      "20261228-152032.982-1851-login_login_check-100000000.json",
+      "20261228-152036.081-1852-quest_get_quest_schedule-100000000.json",
+      "20261228-152036.187-1853-payment_get_products-100000000.json",
+      "20261228-152036.284-1854-presentbox_get_list-100000000.json",
+      "20261228-152036.382-1855-coop_get_list-100000000.json",
+      "20261228-152036.431-1856-info_get_information_list-100000000.json",
+      "20261228-152039.560-1857-quest_get_event_list-100000000.json",
+      "20261228-152039.874-1858-mission_get_mission-100000000.json",
+      "20261228-152042.161-1859-mission_get_mission_reward-100000000.json",
+      "20261228-152044.167-1860-quest_world-100000000.json",
+      "20261228-152048.261-1861-quest_get_event_list-100000000.json",
+      "20261228-152048.559-1862-shop_get_equipment_shop_list-100000000.json",
+      "20261228-152051.139-1863-quest_field-100000000.json",
+      "20261228-152051.300-1864-quest_get_quest_condition-100000000.json",
+      "20261228-152051.818-1865-coop_get_list-100000000.json",
+      "20261228-152056.136-1866-quest_get_quest_schedule-100000000.json",
+      "20261228-152056.222-1867-payment_get_products-100000000.json",
+      "20261228-152056.317-1868-presentbox_get_list-100000000.json",
+      "20261228-152056.475-1869-info_get_information_list-100000000.json",
+      "20261228-152057.294-1870-info_get_information_list-100000000.json",
+      "20261228-152058.309-1871-info_get_information_detail-100000000.json",
+      "20261228-152119.606-1872-coop_get_list-100000000.json",
+      "20261228-152122.725-1873-info_get_information_list-100000000.json",
+      "20261228-152125.026-1874-info_get_information_detail-100000000.json",
+      "20261228-152129.478-1875-info_get_information_detail-100000000.json",
+      "20261228-152310.556-1876-coop_get_list-100000000.json",
+      "20261228-152311.381-1877-quest_get_event_list-100000000.json",
+      "20261228-152311.702-1878-shop_get_equipment_shop_list-100000000.json"
+    ]
+  },
+  "reported_by": "cecceccu",
+  "install_id": "DImXcMYu",
+  "report_id": "20261228-143231-477df1"
+}
