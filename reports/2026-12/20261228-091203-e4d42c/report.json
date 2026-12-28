@@ -1,0 +1,1347 @@
+{
+  "v": 1,
+  "sent_at": 1798449121863,
+  "title": "Boosted characters restricted after finishing quest",
+  "description": "Boosted characters are being restricted after quest completion",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "wrong_data",
+  "frequency": "sometimes",
+  "error_code": 0,
+  "field": {
+    "id": 363,
+    "name": "Power & Magic's Chasm: Rising"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1798448618034,
+    "kind": "api",
+    "endpoint": "quest_quest_start",
+    "player_id": "100000000",
+    "status": 0,
+    "trace": "20261228-040338.034-2397-quest_quest_start-100000000.json",
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "quest_id": 2347,
+      "party_num": 3,
+      "support_user_id": 1000000,
+      "difficulty_mode": 1,
+      "use_skip_ticket_id": 0,
+      "instance_id": 0
+    },
+    "ms": 62,
+    "field": {
+      "id": 363,
+      "name": "Power & Magic's Chasm: Rising"
+    }
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Warrior",
+    "rank": 275,
+    "party": [
+      {
+        "id": 1,
+        "name": "Cloud Strife"
+      },
+      {
+        "id": 46,
+        "name": "Ramza Beoulve"
+      },
+      {
+        "id": 2,
+        "name": "Vivi Ornitier"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Chrome",
+    "version": "159.0.0.0",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "sfHFNNLe",
+    "tester": "noobtree87",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "AMD Ryzen 7 5700X 8-Core Processor",
+      "cores": 16,
+      "memory_gb": 32,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.4"
+    },
+    "server_version": "0.1.4",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.17"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 928,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798447727203,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-034847.203-2336-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798447731456,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-034851.456-2337-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798447736218,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-034856.218-2338-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 29953,
+        "party_num": 4,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 66,
+      "field": {
+        "id": 361,
+        "name": "Power & Magic's Chasm: Catalyst"
+      }
+    },
+    {
+      "t": 1798447794225,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-034954.225-2339-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 257
+    },
+    {
+      "t": 1798447804776,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035004.776-2340-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798447826446,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035026.446-2341-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 163
+    },
+    {
+      "t": 1798447829269,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035029.269-2342-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798447835267,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035035.267-2343-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798447838571,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035038.571-2344-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 29954,
+        "party_num": 4,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 63,
+      "field": {
+        "id": 361,
+        "name": "Power & Magic's Chasm: Catalyst"
+      }
+    },
+    {
+      "t": 1798447892463,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035132.463-2345-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 226
+    },
+    {
+      "t": 1798447902978,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035142.978-2346-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798447918966,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035158.966-2347-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 164
+    },
+    {
+      "t": 1798447921626,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035201.626-2348-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798447921949,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035201.950-2349-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 361,
+        "difficulty_mode": 1
+      },
+      "ms": 77,
+      "field": {
+        "id": 361,
+        "name": "Power & Magic's Chasm: Catalyst"
+      }
+    },
+    {
+      "t": 1798447922092,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035202.092-2350-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 361,
+        "difficulty_mode": 1
+      },
+      "ms": 38,
+      "field": {
+        "id": 361,
+        "name": "Power & Magic's Chasm: Catalyst"
+      }
+    },
+    {
+      "t": 1798447980163,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035300.163-2351-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 28,
+        "ins_weapon_id": 100002333,
+        "ins_guard_id": 0,
+        "ins_skin_id": 100003511,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798447983208,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035303.208-2352-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 28,
+        "ins_weapon_id": 100002333,
+        "ins_guard_id": 0,
+        "ins_skin_id": 100003511,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 19
+    },
+    {
+      "t": 1798447985841,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035305.841-2353-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 152,
+        "ins_weapon_id": 100004486,
+        "ins_guard_id": 100001729,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 27
+    },
+    {
+      "t": 1798447993660,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035313.660-2354-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 152,
+        "ins_weapon_id": 100004486,
+        "ins_guard_id": 100001729,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 19
+    },
+    {
+      "t": 1798448005397,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035325.397-2355-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 152,
+        "ins_weapon_id": 100004486,
+        "ins_guard_id": 100001729,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798448009130,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035329.130-2356-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 68,
+        "ins_weapon_id": 100004491,
+        "ins_guard_id": 100003565,
+        "ins_skin_id": 100003510,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798448017110,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035337.110-2357-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 68,
+        "ins_weapon_id": 100004491,
+        "ins_guard_id": 100003565,
+        "ins_skin_id": 100003510,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798448022829,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035342.829-2358-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 3,
+        "current_six_party_num": 0
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798448024573,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035344.573-2359-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798448036059,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035356.059-2360-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 29955,
+        "party_num": 3,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 72,
+      "field": {
+        "id": 361,
+        "name": "Power & Magic's Chasm: Catalyst"
+      }
+    },
+    {
+      "t": 1798448106703,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035506.703-2361-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 216
+    },
+    {
+      "t": 1798448117240,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035517.240-2362-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798448132356,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035532.356-2363-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 167
+    },
+    {
+      "t": 1798448135107,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035535.107-2364-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798448148408,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035548.408-2365-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798448151425,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035551.425-2366-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 29956,
+        "party_num": 3,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 70,
+      "field": {
+        "id": 361,
+        "name": "Power & Magic's Chasm: Catalyst"
+      }
+    },
+    {
+      "t": 1798448217639,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035657.639-2367-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 265
+    },
+    {
+      "t": 1798448228173,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035708.173-2368-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798448258401,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035738.401-2369-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 161
+    },
+    {
+      "t": 1798448261085,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035741.085-2370-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798448261462,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035741.463-2371-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 361,
+        "difficulty_mode": 1
+      },
+      "ms": 68,
+      "field": {
+        "id": 361,
+        "name": "Power & Magic's Chasm: Catalyst"
+      }
+    },
+    {
+      "t": 1798448261595,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035741.595-2372-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 361,
+        "difficulty_mode": 1
+      },
+      "ms": 43,
+      "field": {
+        "id": 361,
+        "name": "Power & Magic's Chasm: Catalyst"
+      }
+    },
+    {
+      "t": 1798448268007,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035748.007-2373-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 190
+    },
+    {
+      "t": 1798448268017,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035748.197-2374-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 407
+    },
+    {
+      "t": 1798448271192,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035751.192-2375-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1798448283755,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035803.755-2376-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 166
+    },
+    {
+      "t": 1798448284043,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035804.043-2377-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798448287325,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035807.325-2378-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 363,
+        "difficulty_mode": 1
+      },
+      "ms": 117,
+      "field": {
+        "id": 363,
+        "name": "Power & Magic's Chasm: Rising"
+      }
+    },
+    {
+      "t": 1798448287500,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035807.500-2379-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 363,
+        "difficulty_mode": 1
+      },
+      "ms": 39,
+      "field": {
+        "id": 363,
+        "name": "Power & Magic's Chasm: Rising"
+      }
+    },
+    {
+      "t": 1798448297161,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035817.161-2380-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 4,
+        "current_six_party_num": 0
+      },
+      "ms": 21
+    },
+    {
+      "t": 1798448297382,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035817.382-2381-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798448300513,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035820.513-2382-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 2345,
+        "party_num": 4,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 60,
+      "field": {
+        "id": 363,
+        "name": "Power & Magic's Chasm: Rising"
+      }
+    },
+    {
+      "t": 1798448392612,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-035952.612-2383-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 228
+    },
+    {
+      "t": 1798448403124,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040003.124-2384-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798448433956,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040033.956-2385-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 162
+    },
+    {
+      "t": 1798448436673,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040036.673-2386-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798448444418,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040044.418-2387-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798448447414,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040047.414-2388-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 2346,
+        "party_num": 4,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 66,
+      "field": {
+        "id": 363,
+        "name": "Power & Magic's Chasm: Rising"
+      }
+    },
+    {
+      "t": 1798448552918,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040232.918-2389-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 243
+    },
+    {
+      "t": 1798448563456,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040243.456-2390-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798448590736,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040310.736-2391-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 166
+    },
+    {
+      "t": 1798448593414,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040313.414-2392-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798448593776,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040313.776-2393-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 363,
+        "difficulty_mode": 1
+      },
+      "ms": 67,
+      "field": {
+        "id": 363,
+        "name": "Power & Magic's Chasm: Rising"
+      }
+    },
+    {
+      "t": 1798448593900,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040313.900-2394-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 363,
+        "difficulty_mode": 1
+      },
+      "ms": 37,
+      "field": {
+        "id": 363,
+        "name": "Power & Magic's Chasm: Rising"
+      }
+    },
+    {
+      "t": 1798448609576,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040329.576-2395-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 3,
+        "current_six_party_num": 0
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798448609851,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040329.851-2396-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798448618034,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040338.034-2397-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 2347,
+        "party_num": 3,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 62,
+      "field": {
+        "id": 363,
+        "name": "Power & Magic's Chasm: Rising"
+      }
+    },
+    {
+      "t": 1798448689480,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040449.480-2398-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 231
+    },
+    {
+      "t": 1798448700014,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040500.014-2399-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798448734226,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040534.226-2400-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 167
+    },
+    {
+      "t": 1798448736887,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040536.887-2401-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798448762251,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040602.251-2402-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 4,
+        "current_six_party_num": 0
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798448793859,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040633.859-2403-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 193
+    },
+    {
+      "t": 1798448794149,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040634.150-2404-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798448799362,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040639.362-2405-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 361,
+        "difficulty_mode": 1
+      },
+      "ms": 71,
+      "field": {
+        "id": 361,
+        "name": "Power & Magic's Chasm: Catalyst"
+      }
+    },
+    {
+      "t": 1798448799488,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040639.489-2406-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 361,
+        "difficulty_mode": 1
+      },
+      "ms": 39,
+      "field": {
+        "id": 361,
+        "name": "Power & Magic's Chasm: Catalyst"
+      }
+    },
+    {
+      "t": 1798448820820,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040700.820-2407-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 169
+    },
+    {
+      "t": 1798448821127,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040701.127-2408-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798448826782,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040706.782-2409-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798448826864,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261228-040706.864-2410-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14,
+      "routine": true
+    },
+    {
+      "t": 1798448826935,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040706.935-2411-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 15
+    },
+    {
+      "t": 1798448827014,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040707.014-2412-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798448827068,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040707.068-2413-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798448828584,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040708.584-2414-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798448830249,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261228-040710.249-2415-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 13
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg",
+    "screenshot-2.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.27-12.44.17PM-debug.log",
+    "bytes": 723841,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 387415,
+    "raw_bytes": 5351457,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261228-034847.203-2336-coop_get_list-100000000.json",
+      "20261228-034851.456-2337-friend_supporters-100000000.json",
+      "20261228-034856.218-2338-quest_quest_start-100000000.json",
+      "20261228-034954.225-2339-quest_quest_end-100000000.json",
+      "20261228-035004.776-2340-util_save_client_data-100000000.json",
+      "20261228-035026.446-2341-quest_world-100000000.json",
+      "20261228-035029.269-2342-coop_get_list-100000000.json",
+      "20261228-035035.267-2343-friend_supporters-100000000.json",
+      "20261228-035038.571-2344-quest_quest_start-100000000.json",
+      "20261228-035132.463-2345-quest_quest_end-100000000.json",
+      "20261228-035142.978-2346-util_save_client_data-100000000.json",
+      "20261228-035158.966-2347-quest_world-100000000.json",
+      "20261228-035201.626-2348-coop_get_list-100000000.json",
+      "20261228-035201.950-2349-quest_field-100000000.json",
+      "20261228-035202.092-2350-quest_get_quest_condition-100000000.json",
+      "20261228-035300.163-2351-useritem_set_equipment-100000000.json",
+      "20261228-035303.208-2352-useritem_set_equipment-100000000.json",
+      "20261228-035305.841-2353-useritem_set_equipment-100000000.json",
+      "20261228-035313.660-2354-useritem_set_equipment-100000000.json",
+      "20261228-035325.397-2355-useritem_set_equipment-100000000.json",
+      "20261228-035329.130-2356-useritem_set_equipment-100000000.json",
+      "20261228-035337.110-2357-useritem_set_equipment-100000000.json",
+      "20261228-035342.829-2358-user_set_party_info-100000000.json",
+      "20261228-035344.573-2359-friend_supporters-100000000.json",
+      "20261228-035356.059-2360-quest_quest_start-100000000.json",
+      "20261228-035506.703-2361-quest_quest_end-100000000.json",
+      "20261228-035517.240-2362-util_save_client_data-100000000.json",
+      "20261228-035532.356-2363-quest_world-100000000.json",
+      "20261228-035535.107-2364-coop_get_list-100000000.json",
+      "20261228-035548.408-2365-friend_supporters-100000000.json",
+      "20261228-035551.425-2366-quest_quest_start-100000000.json",
+      "20261228-035657.639-2367-quest_quest_end-100000000.json",
+      "20261228-035708.173-2368-util_save_client_data-100000000.json",
+      "20261228-035738.401-2369-quest_world-100000000.json",
+      "20261228-035741.085-2370-coop_get_list-100000000.json",
+      "20261228-035741.463-2371-quest_field-100000000.json",
+      "20261228-035741.595-2372-quest_get_quest_condition-100000000.json",
+      "20261228-035748.007-2373-quest_get_event_list-100000000.json",
+      "20261228-035748.197-2374-mission_get_mission-100000000.json",
+      "20261228-035751.192-2375-mission_get_mission_rewards-100000000.json",
+      "20261228-035803.755-2376-quest_get_event_list-100000000.json",
+      "20261228-035804.043-2377-shop_get_equipment_shop_list-100000000.json",
+      "20261228-035807.325-2378-quest_field-100000000.json",
+      "20261228-035807.500-2379-quest_get_quest_condition-100000000.json",
+      "20261228-035817.161-2380-user_set_party_info-100000000.json",
+      "20261228-035817.382-2381-friend_supporters-100000000.json",
+      "20261228-035820.513-2382-quest_quest_start-100000000.json",
+      "20261228-035952.612-2383-quest_quest_end-100000000.json",
+      "20261228-040003.124-2384-util_save_client_data-100000000.json",
+      "20261228-040033.956-2385-quest_world-100000000.json",
+      "20261228-040036.673-2386-coop_get_list-100000000.json",
+      "20261228-040044.418-2387-friend_supporters-100000000.json",
+      "20261228-040047.414-2388-quest_quest_start-100000000.json",
+      "20261228-040232.918-2389-quest_quest_end-100000000.json",
+      "20261228-040243.456-2390-util_save_client_data-100000000.json",
+      "20261228-040310.736-2391-quest_world-100000000.json",
+      "20261228-040313.414-2392-coop_get_list-100000000.json",
+      "20261228-040313.776-2393-quest_field-100000000.json",
+      "20261228-040313.900-2394-quest_get_quest_condition-100000000.json",
+      "20261228-040329.576-2395-user_set_party_info-100000000.json",
+      "20261228-040329.851-2396-friend_supporters-100000000.json",
+      "20261228-040338.034-2397-quest_quest_start-100000000.json",
+      "20261228-040449.480-2398-quest_quest_end-100000000.json",
+      "20261228-040500.014-2399-util_save_client_data-100000000.json",
+      "20261228-040534.226-2400-quest_world-100000000.json",
+      "20261228-040536.887-2401-coop_get_list-100000000.json",
+      "20261228-040602.251-2402-user_set_party_info-100000000.json",
+      "20261228-040633.859-2403-quest_get_event_list-100000000.json",
+      "20261228-040634.150-2404-shop_get_equipment_shop_list-100000000.json",
+      "20261228-040639.362-2405-quest_field-100000000.json",
+      "20261228-040639.489-2406-quest_get_quest_condition-100000000.json",
+      "20261228-040700.820-2407-quest_get_event_list-100000000.json",
+      "20261228-040701.127-2408-shop_get_equipment_shop_list-100000000.json",
+      "20261228-040706.782-2409-quest_get_quest_schedule-100000000.json",
+      "20261228-040706.864-2410-payment_get_products-100000000.json",
+      "20261228-040706.935-2411-presentbox_get_list-100000000.json",
+      "20261228-040707.014-2412-coop_get_list-100000000.json",
+      "20261228-040707.068-2413-info_get_information_list-100000000.json",
+      "20261228-040708.584-2414-info_get_information_list-100000000.json",
+      "20261228-040710.249-2415-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "noobtree87",
+  "install_id": "sfHFNNLe",
+  "report_id": "20261228-091203-e4d42c"
+}
