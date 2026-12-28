@@ -1,0 +1,1361 @@
+{
+  "v": 1,
+  "sent_at": 1798416671807,
+  "title": "Wrong Blue Dragons (Too Much Health)",
+  "description": "The dragons on wave 2 have around 600k hp which is far too high for a low level mission given the final wave has less than 200k",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "wrong_data",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 441,
+    "name": "World of Illusions Ultimate: Shiva"
+  },
+  "quest_id": 2,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Seth Strife",
+    "rank": 158,
+    "party": [
+      {
+        "id": 35,
+        "name": "Squall Leonhart"
+      },
+      {
+        "id": 16,
+        "name": "Guy"
+      },
+      {
+        "id": 172,
+        "name": "Minwu"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "iOS",
+    "ver": 1035001,
+    "build": "GL 1.35.1 iOS client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "",
+    "os": "iOS"
+  },
+  "server": {
+    "install_id": "f6bnmNkE",
+    "tester": "sethstrife",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "AMD Ryzen 5 7600X 6-Core Processor",
+      "cores": 12,
+      "memory_gb": 32,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.4"
+    },
+    "server_version": "0.1.4",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.17"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": true
+    },
+    "coop": true,
+    "log_level": "debug",
+    "uptime_minutes": 28,
+    "builds": [
+      {
+        "os": "iOS",
+        "label": "GL 1.35.1 iOS client, update 8",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[error][7.43.08] common.js:3302:20 - Invalid Scheduler time string: Dec 27, 2026, 2:31:48 AM AST",
+      "[error][7.43.08] common.js:3302:20 - Invalid Scheduler time string: Dec 27, 2026, 2:31:48 AM AST",
+      "[error][7.43.08] common.js:3302:20 - Invalid Scheduler time string: Dec 27, 2026, 2:31:48 AM AST",
+      "[warn] [7.43.08] No check for a newer server: the online server version list could not be read (getaddrinfo ENOTFOUND raw.githubusercontent.com). The server runs without the internet."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798413874010,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-192434.010-1168-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798413889503,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-192449.503-1169-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 70,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798413964827,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-192604.827-1170-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 226
+    },
+    {
+      "t": 1798413975279,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-192615.279-1171-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798413989612,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-192629.612-1172-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 71,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798414064961,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-192744.961-1173-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 238
+    },
+    {
+      "t": 1798414075402,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-192755.402-1174-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798414083378,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-192803.378-1175-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 66,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798414162079,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-192922.079-1176-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 217
+    },
+    {
+      "t": 1798414172536,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-192932.536-1177-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798414196663,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-192956.663-1178-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 76,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798414275888,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-193115.889-1179-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 208
+    },
+    {
+      "t": 1798414286332,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-193126.332-1180-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798414297455,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-193137.455-1181-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 80,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798414373833,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-193253.833-1182-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 224
+    },
+    {
+      "t": 1798414384270,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-193304.271-1183-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798414398676,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-193318.676-1184-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 77,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798414474120,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-193434.120-1185-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 224
+    },
+    {
+      "t": 1798414484554,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-193444.554-1186-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798414516893,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-193516.893-1187-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 66,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798414736341,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-193856.341-1188-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 248
+    },
+    {
+      "t": 1798414746815,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-193906.815-1189-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798414764147,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-193924.147-1190-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 71,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798414839892,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-194039.892-1191-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 202
+    },
+    {
+      "t": 1798414850324,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-194050.324-1192-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798414884849,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-194124.849-1193-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 58,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798414992468,
+      "kind": "start",
+      "data": {
+        "version": "GL",
+        "server_version": "0.1.4"
+      }
+    },
+    {
+      "t": 1798414993188,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-194313.188-1-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 765
+    },
+    {
+      "t": 1798414994054,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-194314.055-2-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798415144856,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-194544.856-3-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 96,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798415215564,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-194655.564-4-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 229
+    },
+    {
+      "t": 1798415226016,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-194706.016-5-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798415339308,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-194859.308-6-quest_world-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 1497
+    },
+    {
+      "t": 1798415340910,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-194900.910-7-coop_get_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798415340970,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-194900.970-8-quest_field-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 441,
+        "difficulty_mode": 1
+      },
+      "ms": 84,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798415341089,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-194901.089-9-quest_get_quest_condition-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 441,
+        "difficulty_mode": 1
+      },
+      "ms": 35,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798415438458,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195038.458-10-user_set_party_info-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798415439576,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195039.576-11-friend_supporters-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 73
+    },
+    {
+      "t": 1798415441635,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195041.635-12-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 70,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798415523018,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195203.018-13-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 262
+    },
+    {
+      "t": 1798415533485,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195213.485-14-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798415554209,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195234.209-15-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 90,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798415639903,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195359.903-16-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 231
+    },
+    {
+      "t": 1798415650369,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195410.369-17-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798415694573,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195454.573-18-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 84,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798415780268,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195620.268-19-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 1256
+    },
+    {
+      "t": 1798415790731,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195630.731-20-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 211
+    },
+    {
+      "t": 1798415801808,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195641.808-21-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 3433,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798415878559,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195758.559-22-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 336
+    },
+    {
+      "t": 1798415889025,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195809.025-23-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798415902416,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195822.416-24-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 101,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798415984293,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195944.293-25-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 321
+    },
+    {
+      "t": 1798415994761,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-195954.761-26-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798416016824,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200016.824-27-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 83,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798416099711,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200139.711-28-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 316
+    },
+    {
+      "t": 1798416110169,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200150.169-29-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798416127971,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200207.971-30-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 84,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798416213637,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200333.637-31-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 250
+    },
+    {
+      "t": 1798416224085,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200344.085-32-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798416235219,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200355.219-33-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 76,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798416320117,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200520.117-34-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 202
+    },
+    {
+      "t": 1798416330561,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200530.561-35-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798416340643,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200540.644-36-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 65,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798416423272,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200703.272-37-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 203
+    },
+    {
+      "t": 1798416433742,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200713.742-38-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798416441201,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200721.201-39-quest_quest_start-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11099,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 59,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798416532794,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200852.794-40-quest_quest_end-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 200
+    },
+    {
+      "t": 1798416543251,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200903.251-41-util_save_client_data-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798416551444,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200911.444-42-quest_world-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 151
+    },
+    {
+      "t": 1798416551614,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200911.614-43-coop_get_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798416551655,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200911.655-44-quest_field-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 441,
+        "difficulty_mode": 1
+      },
+      "ms": 70,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798416551758,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200911.758-45-quest_get_quest_condition-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 441,
+        "difficulty_mode": 1
+      },
+      "ms": 36,
+      "field": {
+        "id": 441,
+        "name": "World of Illusions Ultimate: Shiva"
+      }
+    },
+    {
+      "t": 1798416558254,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200918.254-46-quest_get_event_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 357
+    },
+    {
+      "t": 1798416563313,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200923.313-47-quest_get_quest_schedule-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 12
+    },
+    {
+      "t": 1798416563379,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261227-200923.379-48-payment_get_products-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 12,
+      "routine": true
+    },
+    {
+      "t": 1798416563445,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200923.445-49-presentbox_get_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798416563580,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200923.580-50-info_get_information_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798416564372,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200924.372-51-info_get_information_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 12
+    },
+    {
+      "t": 1798416565601,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200925.601-52-info_get_information_detail-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 13
+    },
+    {
+      "t": 1798416567384,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261227-200927.384-53-coop_get_list-100000000.json",
+      "device_type": 1,
+      "ver": 1035001,
+      "ms": 15
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.27-7.43.08PM-debug.log",
+    "bytes": 17827,
+    "cut": false
+  },
+  "traces": {
+    "count": 79,
+    "bytes": 245371,
+    "raw_bytes": 2282195,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261227-192434.010-1168-util_save_client_data-100000000.json",
+      "20261227-192449.503-1169-quest_quest_start-100000000.json",
+      "20261227-192604.827-1170-quest_quest_end-100000000.json",
+      "20261227-192615.279-1171-util_save_client_data-100000000.json",
+      "20261227-192629.612-1172-quest_quest_start-100000000.json",
+      "20261227-192744.961-1173-quest_quest_end-100000000.json",
+      "20261227-192755.402-1174-util_save_client_data-100000000.json",
+      "20261227-192803.378-1175-quest_quest_start-100000000.json",
+      "20261227-192922.079-1176-quest_quest_end-100000000.json",
+      "20261227-192932.536-1177-util_save_client_data-100000000.json",
+      "20261227-192956.663-1178-quest_quest_start-100000000.json",
+      "20261227-193115.889-1179-quest_quest_end-100000000.json",
+      "20261227-193126.332-1180-util_save_client_data-100000000.json",
+      "20261227-193137.455-1181-quest_quest_start-100000000.json",
+      "20261227-193253.833-1182-quest_quest_end-100000000.json",
+      "20261227-193304.271-1183-util_save_client_data-100000000.json",
+      "20261227-193318.676-1184-quest_quest_start-100000000.json",
+      "20261227-193434.120-1185-quest_quest_end-100000000.json",
+      "20261227-193444.554-1186-util_save_client_data-100000000.json",
+      "20261227-193516.893-1187-quest_quest_start-100000000.json",
+      "20261227-193856.341-1188-quest_quest_end-100000000.json",
+      "20261227-193906.815-1189-util_save_client_data-100000000.json",
+      "20261227-193924.147-1190-quest_quest_start-100000000.json",
+      "20261227-194039.892-1191-quest_quest_end-100000000.json",
+      "20261227-194050.324-1192-util_save_client_data-100000000.json",
+      "20261227-194124.849-1193-quest_quest_start-100000000.json",
+      "20261227-194313.188-1-quest_quest_end-100000000.json",
+      "20261227-194314.055-2-util_save_client_data-100000000.json",
+      "20261227-194544.856-3-quest_quest_start-100000000.json",
+      "20261227-194655.564-4-quest_quest_end-100000000.json",
+      "20261227-194706.016-5-util_save_client_data-100000000.json",
+      "20261227-194859.308-6-quest_world-100000000.json",
+      "20261227-194900.910-7-coop_get_list-100000000.json",
+      "20261227-194900.970-8-quest_field-100000000.json",
+      "20261227-194901.089-9-quest_get_quest_condition-100000000.json",
+      "20261227-195038.458-10-user_set_party_info-100000000.json",
+      "20261227-195039.576-11-friend_supporters-100000000.json",
+      "20261227-195041.635-12-quest_quest_start-100000000.json",
+      "20261227-195203.018-13-quest_quest_end-100000000.json",
+      "20261227-195213.485-14-util_save_client_data-100000000.json",
+      "20261227-195234.209-15-quest_quest_start-100000000.json",
+      "20261227-195359.903-16-quest_quest_end-100000000.json",
+      "20261227-195410.369-17-util_save_client_data-100000000.json",
+      "20261227-195454.573-18-quest_quest_start-100000000.json",
+      "20261227-195620.268-19-quest_quest_end-100000000.json",
+      "20261227-195630.731-20-util_save_client_data-100000000.json",
+      "20261227-195641.808-21-quest_quest_start-100000000.json",
+      "20261227-195758.559-22-quest_quest_end-100000000.json",
+      "20261227-195809.025-23-util_save_client_data-100000000.json",
+      "20261227-195822.416-24-quest_quest_start-100000000.json",
+      "20261227-195944.293-25-quest_quest_end-100000000.json",
+      "20261227-195954.761-26-util_save_client_data-100000000.json",
+      "20261227-200016.824-27-quest_quest_start-100000000.json",
+      "20261227-200139.711-28-quest_quest_end-100000000.json",
+      "20261227-200150.169-29-util_save_client_data-100000000.json",
+      "20261227-200207.971-30-quest_quest_start-100000000.json",
+      "20261227-200333.637-31-quest_quest_end-100000000.json",
+      "20261227-200344.085-32-util_save_client_data-100000000.json",
+      "20261227-200355.219-33-quest_quest_start-100000000.json",
+      "20261227-200520.117-34-quest_quest_end-100000000.json",
+      "20261227-200530.561-35-util_save_client_data-100000000.json",
+      "20261227-200540.644-36-quest_quest_start-100000000.json",
+      "20261227-200703.272-37-quest_quest_end-100000000.json",
+      "20261227-200713.742-38-util_save_client_data-100000000.json",
+      "20261227-200721.201-39-quest_quest_start-100000000.json",
+      "20261227-200852.794-40-quest_quest_end-100000000.json",
+      "20261227-200903.251-41-util_save_client_data-100000000.json",
+      "20261227-200911.444-42-quest_world-100000000.json",
+      "20261227-200911.614-43-coop_get_list-100000000.json",
+      "20261227-200911.655-44-quest_field-100000000.json",
+      "20261227-200911.758-45-quest_get_quest_condition-100000000.json",
+      "20261227-200918.254-46-quest_get_event_list-100000000.json",
+      "20261227-200923.313-47-quest_get_quest_schedule-100000000.json",
+      "20261227-200923.379-48-payment_get_products-100000000.json",
+      "20261227-200923.445-49-presentbox_get_list-100000000.json",
+      "20261227-200923.580-50-info_get_information_list-100000000.json",
+      "20261227-200924.372-51-info_get_information_list-100000000.json",
+      "20261227-200925.601-52-info_get_information_detail-100000000.json",
+      "20261227-200927.384-53-coop_get_list-100000000.json"
+    ]
+  },
+  "reported_by": "sethstrife",
+  "install_id": "f6bnmNkE",
+  "report_id": "20261228-001113-3205eb"
+}
