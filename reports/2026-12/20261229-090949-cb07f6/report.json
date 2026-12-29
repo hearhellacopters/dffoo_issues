@@ -1,0 +1,1393 @@
+{
+  "v": 1,
+  "sent_at": 1798535388706,
+  "title": "Thin, Sharp, and Slithering co-op silver rewards set incorrectly",
+  "description": "Appears to reward too few silver tokens compared to gold in both difficulties (~30 silver vs ~300 gold)",
+  "expected": "",
+  "steps": "",
+  "area": "coop",
+  "problem": "wrong_reward",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 1083,
+    "name": "Thin、 Sharp、 and Slithering"
+  },
+  "quest_id": 0,
+  "characters": [
+    {
+      "id": 4,
+      "name": "Snow Villiers"
+    },
+    {
+      "id": 67,
+      "name": "Garland"
+    }
+  ],
+  "moment": {
+    "t": 1798535026982,
+    "kind": "api",
+    "endpoint": "quest_quest_end",
+    "player_id": "100000000",
+    "status": 0,
+    "trace": "20261229-010346.982-704-quest_quest_end-100000000.json",
+    "device_type": 2,
+    "ver": 1035001,
+    "ms": 305
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "NeraMor",
+    "rank": 43,
+    "party": [
+      {
+        "id": 4,
+        "name": "Snow Villiers"
+      },
+      {
+        "id": 67,
+        "name": "Garland"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 9"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "124.0.6367.82",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "V98bFW1l",
+    "tester": "neramor",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "13th Gen Intel(R) Core(TM) i5-13400F",
+      "cores": 16,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.5"
+    },
+    "server_version": "0.1.5",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.18"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 185,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 9",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798533862941,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004422.941-660-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51264,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 111,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798533895221,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004455.222-661-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 284
+    },
+    {
+      "t": 1798533910707,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004510.707-662-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51264,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 105,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798533942871,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004542.871-663-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 287
+    },
+    {
+      "t": 1798533957977,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004557.977-664-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51264,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 124,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798533984534,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004624.534-665-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 314
+    },
+    {
+      "t": 1798534000912,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004640.912-666-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51264,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 82,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798534033255,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004713.256-667-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 355
+    },
+    {
+      "t": 1798534052727,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004732.727-668-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 220
+    },
+    {
+      "t": 1798534054268,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004734.268-669-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798534054618,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004734.618-670-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1083,
+        "difficulty_mode": 1
+      },
+      "ms": 101,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798534054751,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004734.751-671-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1083,
+        "difficulty_mode": 1
+      },
+      "ms": 48,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798534057724,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004737.724-672-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 350
+    },
+    {
+      "t": 1798534058124,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004738.124-673-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798534060427,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004740.427-674-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1073,
+        "difficulty_mode": 1
+      },
+      "ms": 90,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1798534060544,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004740.544-675-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1073,
+        "difficulty_mode": 1
+      },
+      "ms": 53,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1798534062886,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004742.886-676-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51259,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 139,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1798534169650,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004929.650-677-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 286
+    },
+    {
+      "t": 1798534193326,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004953.327-678-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 246
+    },
+    {
+      "t": 1798534194876,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004954.876-679-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798534197716,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-004957.716-680-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51260,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 115,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1798534332606,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005212.606-681-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 326
+    },
+    {
+      "t": 1798534358893,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005238.893-682-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 223
+    },
+    {
+      "t": 1798534360476,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005240.476-683-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798534366458,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005246.458-684-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51261,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 102,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1798534676878,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005756.878-685-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 284
+    },
+    {
+      "t": 1798534703743,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005823.743-686-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 223
+    },
+    {
+      "t": 1798534705380,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005825.380-687-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798534705729,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005825.729-688-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1073,
+        "difficulty_mode": 1
+      },
+      "ms": 116,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1798534705885,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005825.885-689-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1073,
+        "difficulty_mode": 1
+      },
+      "ms": 67,
+      "field": {
+        "id": 1073,
+        "name": "From the Forest's Depths"
+      }
+    },
+    {
+      "t": 1798534707993,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005827.993-690-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 237
+    },
+    {
+      "t": 1798534708294,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005828.294-691-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798534710343,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005830.343-692-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1083,
+        "difficulty_mode": 1
+      },
+      "ms": 106,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798534710477,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005830.477-693-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1083,
+        "difficulty_mode": 1
+      },
+      "ms": 60,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798534713130,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005833.130-694-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1798534714893,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005834.893-695-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51265,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 109,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798534765573,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005925.573-696-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 305
+    },
+    {
+      "t": 1798534786540,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-005946.540-697-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51265,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 101,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798534837091,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010037.091-698-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 304
+    },
+    {
+      "t": 1798534852296,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010052.296-699-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51265,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 105,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798534897648,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010137.648-700-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 281
+    },
+    {
+      "t": 1798534915894,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010155.894-701-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51265,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 94,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798534961308,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010241.308-702-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 319
+    },
+    {
+      "t": 1798534976550,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010256.550-703-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51265,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 88,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798535026982,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010346.982-704-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 305
+    },
+    {
+      "t": 1798535048074,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010408.074-705-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 197
+    },
+    {
+      "t": 1798535049794,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010409.794-706-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798535050159,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010410.159-707-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1083,
+        "difficulty_mode": 1
+      },
+      "ms": 109,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798535050308,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010410.308-708-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1083,
+        "difficulty_mode": 1
+      },
+      "ms": 85,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798535054885,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010414.885-709-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798535055013,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010415.013-710-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 31
+    },
+    {
+      "t": 1798535057197,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010417.197-711-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 209,
+        "eqsi_id": 839447,
+        "count": 1
+      },
+      "ms": 49
+    },
+    {
+      "t": 1798535059897,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010419.897-712-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 209,
+        "eqsi_id": 839448,
+        "count": 2
+      },
+      "ms": 54
+    },
+    {
+      "t": 1798535062864,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010422.864-713-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 209,
+        "eqsi_id": 839449,
+        "count": 7
+      },
+      "ms": 56
+    },
+    {
+      "t": 1798535065965,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010425.965-714-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 209,
+        "eqsi_id": 839450,
+        "count": 12
+      },
+      "ms": 51
+    },
+    {
+      "t": 1798535083281,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010443.281-715-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 209,
+        "eqsi_id": 839452,
+        "count": 3
+      },
+      "ms": 76
+    },
+    {
+      "t": 1798535088008,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010448.008-716-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 71
+    },
+    {
+      "t": 1798535089896,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010449.896-717-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 51264,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 102,
+      "field": {
+        "id": 1083,
+        "name": "Thin、 Sharp、 and Slithering"
+      }
+    },
+    {
+      "t": 1798535122274,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010522.275-718-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 316
+    },
+    {
+      "t": 1798535182998,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010622.999-719-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 232
+    },
+    {
+      "t": 1798535184545,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010624.545-720-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798535190558,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010630.558-721-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1798535190660,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261229-010630.660-722-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15,
+      "routine": true
+    },
+    {
+      "t": 1798535190725,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010630.725-723-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 27
+    },
+    {
+      "t": 1798535190841,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010630.841-724-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798535193096,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010633.097-725-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798535197085,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010637.085-726-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798535197160,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010637.160-727-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 90
+    },
+    {
+      "t": 1798535200352,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010640.352-728-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798535221148,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010701.148-729-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 32
+    },
+    {
+      "t": 1798535249680,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010729.680-730-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798535249746,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010729.746-731-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 266
+    },
+    {
+      "t": 1798535259686,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010739.686-732-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798535259772,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010739.772-733-friend_friends-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 0
+      },
+      "ms": 73
+    },
+    {
+      "t": 1798535259817,
+      "kind": "api",
+      "endpoint": "friend_following_users",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010739.845-734-friend_following_users-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0
+      },
+      "ms": 79
+    },
+    {
+      "t": 1798535259820,
+      "kind": "api",
+      "endpoint": "friend_followers",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010739.896-735-friend_followers-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0
+      },
+      "ms": 114
+    },
+    {
+      "t": 1798535271512,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010751.512-736-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798535273179,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010753.179-737-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798535319801,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010839.802-738-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798535333378,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-010853.378-739-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 34
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.28-10.05.09PM-debug.log",
+    "bytes": 264633,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 327958,
+    "raw_bytes": 4337696,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261229-004422.941-660-quest_quest_start-100000000.json",
+      "20261229-004455.222-661-quest_quest_end-100000000.json",
+      "20261229-004510.707-662-quest_quest_start-100000000.json",
+      "20261229-004542.871-663-quest_quest_end-100000000.json",
+      "20261229-004557.977-664-quest_quest_start-100000000.json",
+      "20261229-004624.534-665-quest_quest_end-100000000.json",
+      "20261229-004640.912-666-quest_quest_start-100000000.json",
+      "20261229-004713.256-667-quest_quest_end-100000000.json",
+      "20261229-004732.727-668-quest_world-100000000.json",
+      "20261229-004734.268-669-coop_get_list-100000000.json",
+      "20261229-004734.618-670-quest_field-100000000.json",
+      "20261229-004734.751-671-quest_get_quest_condition-100000000.json",
+      "20261229-004737.724-672-quest_get_event_list-100000000.json",
+      "20261229-004738.124-673-shop_get_equipment_shop_list-100000000.json",
+      "20261229-004740.427-674-quest_field-100000000.json",
+      "20261229-004740.544-675-quest_get_quest_condition-100000000.json",
+      "20261229-004742.886-676-quest_quest_start-100000000.json",
+      "20261229-004929.650-677-quest_quest_end-100000000.json",
+      "20261229-004953.327-678-quest_world-100000000.json",
+      "20261229-004954.876-679-coop_get_list-100000000.json",
+      "20261229-004957.716-680-quest_quest_start-100000000.json",
+      "20261229-005212.606-681-quest_quest_end-100000000.json",
+      "20261229-005238.893-682-quest_world-100000000.json",
+      "20261229-005240.476-683-coop_get_list-100000000.json",
+      "20261229-005246.458-684-quest_quest_start-100000000.json",
+      "20261229-005756.878-685-quest_quest_end-100000000.json",
+      "20261229-005823.743-686-quest_world-100000000.json",
+      "20261229-005825.380-687-coop_get_list-100000000.json",
+      "20261229-005825.729-688-quest_field-100000000.json",
+      "20261229-005825.885-689-quest_get_quest_condition-100000000.json",
+      "20261229-005827.993-690-quest_get_event_list-100000000.json",
+      "20261229-005828.294-691-shop_get_equipment_shop_list-100000000.json",
+      "20261229-005830.343-692-quest_field-100000000.json",
+      "20261229-005830.477-693-quest_get_quest_condition-100000000.json",
+      "20261229-005833.130-694-friend_supporters-100000000.json",
+      "20261229-005834.893-695-quest_quest_start-100000000.json",
+      "20261229-005925.573-696-quest_quest_end-100000000.json",
+      "20261229-005946.540-697-quest_quest_start-100000000.json",
+      "20261229-010037.091-698-quest_quest_end-100000000.json",
+      "20261229-010052.296-699-quest_quest_start-100000000.json",
+      "20261229-010137.648-700-quest_quest_end-100000000.json",
+      "20261229-010155.894-701-quest_quest_start-100000000.json",
+      "20261229-010241.308-702-quest_quest_end-100000000.json",
+      "20261229-010256.550-703-quest_quest_start-100000000.json",
+      "20261229-010346.982-704-quest_quest_end-100000000.json",
+      "20261229-010408.074-705-quest_world-100000000.json",
+      "20261229-010409.794-706-coop_get_list-100000000.json",
+      "20261229-010410.159-707-quest_field-100000000.json",
+      "20261229-010410.308-708-quest_get_quest_condition-100000000.json",
+      "20261229-010414.885-709-shop_get_equipment_shop_list-100000000.json",
+      "20261229-010415.013-710-shop_get_equipment_shop_products-100000000.json",
+      "20261229-010417.197-711-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-010419.897-712-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-010422.864-713-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-010425.965-714-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-010443.281-715-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-010448.008-716-friend_supporters-100000000.json",
+      "20261229-010449.896-717-quest_quest_start-100000000.json",
+      "20261229-010522.275-718-quest_quest_end-100000000.json",
+      "20261229-010622.999-719-quest_world-100000000.json",
+      "20261229-010624.545-720-coop_get_list-100000000.json",
+      "20261229-010630.558-721-quest_get_quest_schedule-100000000.json",
+      "20261229-010630.660-722-payment_get_products-100000000.json",
+      "20261229-010630.725-723-presentbox_get_list-100000000.json",
+      "20261229-010630.841-724-info_get_information_list-100000000.json",
+      "20261229-010633.097-725-info_get_information_list-100000000.json",
+      "20261229-010637.085-726-shop_get_equipment_shop_list-100000000.json",
+      "20261229-010637.160-727-shop_get_equipment_shop_products-100000000.json",
+      "20261229-010640.352-728-coop_get_list-100000000.json",
+      "20261229-010701.148-729-shop_get_equipment_shop_products-100000000.json",
+      "20261229-010729.680-730-shop_get_equipment_shop_list-100000000.json",
+      "20261229-010729.746-731-shop_get_equipment_shop_products-100000000.json",
+      "20261229-010739.686-732-coop_get_list-100000000.json",
+      "20261229-010739.772-733-friend_friends-100000000.json",
+      "20261229-010739.845-734-friend_following_users-100000000.json",
+      "20261229-010739.896-735-friend_followers-100000000.json",
+      "20261229-010751.512-736-info_get_information_list-100000000.json",
+      "20261229-010753.179-737-info_get_information_detail-100000000.json",
+      "20261229-010839.802-738-info_get_information_detail-100000000.json",
+      "20261229-010853.378-739-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "neramor",
+  "install_id": "V98bFW1l",
+  "report_id": "20261229-090949-cb07f6"
+}
