@@ -1,0 +1,1262 @@
+{
+  "v": 1,
+  "sent_at": 1798507984303,
+  "title": "Bought but receive nothing",
+  "description": "I bought four 4-star armors for Yuffie, but I didn't receive any of them. I tried doing this three times, and the shop counter still shows that I have 0 in my inventory.",
+  "expected": "",
+  "steps": "",
+  "area": "shop",
+  "problem": "wrong_reward",
+  "frequency": "always",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1798507575186,
+    "kind": "api",
+    "endpoint": "shop_purchase_equipment_shop_product",
+    "player_id": "100000003",
+    "status": 0,
+    "trace": "20261229-092615.186-315-shop_purchase_equipment_shop_product-100000003.json",
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "shop_type": 560,
+      "eqsi_id": 209845,
+      "count": 4
+    },
+    "ms": 101
+  },
+  "player": {
+    "player_id": "100000003",
+    "nickname": "Den",
+    "rank": 67,
+    "party": [
+      {
+        "id": 17,
+        "name": "Yda"
+      },
+      {
+        "id": 34,
+        "name": "Cecil Harvey (Dark Knight)"
+      },
+      {
+        "id": 19,
+        "name": "Vaan"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "unlisted"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "110.0.5481.154",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "7vLQpaCk",
+    "tester": "amuroray5814",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 10 Pro",
+      "os_release": "10.0.19045",
+      "arch": "x64",
+      "cpu": "AMD Ryzen 3 2200G with Radeon Vega Graphics",
+      "cores": 4,
+      "memory_gb": 24,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.3"
+    },
+    "server_version": "0.1.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.16"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 59,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [9.11.37] Req 192.168.1.5: /resource/Android/0000/EventTitle0386.g1t closed before the answer was sent (status 200, 524431 bytes sent of a 524332 byte body, after 112 ms). The client stopped waiting or the connection dropped."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798506968554,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091608.554-245-quest_quest_end-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 439
+    },
+    {
+      "t": 1798506969336,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091609.336-246-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 271
+    },
+    {
+      "t": 1798506969409,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091609.607-247-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 233
+    },
+    {
+      "t": 1798506985291,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091625.291-248-friend_supporters-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 79
+    },
+    {
+      "t": 1798506988160,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091628.160-249-quest_quest_start-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 2859,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 107,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798507011227,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091651.228-250-quest_quest_end-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 460
+    },
+    {
+      "t": 1798507015745,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091655.745-251-util_save_client_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798507026772,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091706.772-252-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 232
+    },
+    {
+      "t": 1798507026829,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091707.004-253-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 219
+    },
+    {
+      "t": 1798507036128,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091716.128-254-friend_supporters-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 81
+    },
+    {
+      "t": 1798507038484,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091718.484-255-quest_quest_start-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 3009,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 102,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798507053421,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091733.421-256-quest_quest_end-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 354
+    },
+    {
+      "t": 1798507057938,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091737.938-257-util_save_client_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798507068930,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091748.930-258-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 231
+    },
+    {
+      "t": 1798507068987,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091749.162-259-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 211
+    },
+    {
+      "t": 1798507080354,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091800.355-260-friend_supporters-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 67
+    },
+    {
+      "t": 1798507083101,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091803.101-261-quest_quest_start-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 2860,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 92,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798507097209,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091817.209-262-quest_quest_end-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 455
+    },
+    {
+      "t": 1798507101725,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091821.725-263-util_save_client_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798507112079,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091832.079-264-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 303
+    },
+    {
+      "t": 1798507112141,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091832.382-265-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 276
+    },
+    {
+      "t": 1798507127888,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091847.888-266-friend_supporters-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 67
+    },
+    {
+      "t": 1798507130706,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091850.706-267-quest_quest_start-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 2861,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 102,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798507144905,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091904.905-268-quest_quest_end-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 324
+    },
+    {
+      "t": 1798507149423,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091909.423-269-util_save_client_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798507160536,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091920.536-270-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 257
+    },
+    {
+      "t": 1798507160689,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091920.793-271-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 142
+    },
+    {
+      "t": 1798507168286,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-091928.286-272-quest_quest_start-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 2959,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 106,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798507220876,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092020.876-273-quest_quest_end-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 328
+    },
+    {
+      "t": 1798507221468,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092021.469-274-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 231
+    },
+    {
+      "t": 1798507221607,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092021.699-275-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 134
+    },
+    {
+      "t": 1798507228774,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092028.774-276-friend_supporters-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 64
+    },
+    {
+      "t": 1798507231148,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092031.148-277-quest_quest_start-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 2984,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 93,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798507259694,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092059.694-278-quest_quest_end-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 390
+    },
+    {
+      "t": 1798507264210,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092104.210-279-util_save_client_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798507279227,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092119.227-280-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 351
+    },
+    {
+      "t": 1798507279373,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092119.578-281-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 243
+    },
+    {
+      "t": 1798507279640,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092119.640-282-quest_field-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 3,
+        "difficulty_mode": 2
+      },
+      "ms": 140,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798507279848,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092119.848-283-quest_get_quest_condition-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 3,
+        "difficulty_mode": 2
+      },
+      "ms": 59,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798507284525,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092124.525-284-quest_quest_start-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 2960,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 98,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798507337528,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092217.528-285-quest_quest_end-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 332
+    },
+    {
+      "t": 1798507338199,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092218.199-286-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 332
+    },
+    {
+      "t": 1798507338293,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092218.531-287-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 275
+    },
+    {
+      "t": 1798507345156,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092225.156-288-friend_supporters-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 76
+    },
+    {
+      "t": 1798507347565,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092227.565-289-quest_quest_start-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 2985,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 109,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798507362097,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092242.097-290-quest_quest_end-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 443
+    },
+    {
+      "t": 1798507366614,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092246.614-291-util_save_client_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798507377070,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092257.070-292-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 223
+    },
+    {
+      "t": 1798507377134,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092257.293-293-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 200
+    },
+    {
+      "t": 1798507381782,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092301.782-294-quest_quest_start-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 2961,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 106,
+      "field": {
+        "id": 3,
+        "name": "Act 1 Ch. 3: Lost Kingdom of Thronus"
+      }
+    },
+    {
+      "t": 1798507444870,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092404.870-295-quest_quest_end-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 344
+    },
+    {
+      "t": 1798507445492,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092405.492-296-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 386
+    },
+    {
+      "t": 1798507445662,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092405.879-297-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 256
+    },
+    {
+      "t": 1798507463252,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092423.252-298-shop_get_equipment_shop_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798507463327,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092423.327-299-shop_get_equipment_shop_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 118
+    },
+    {
+      "t": 1798507468695,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092428.695-300-shop_get_equipment_shop_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 42
+    },
+    {
+      "t": 1798507475391,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092435.391-301-shop_purchase_equipment_shop_product-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 560,
+        "eqsi_id": 209845,
+        "count": 4
+      },
+      "ms": 88
+    },
+    {
+      "t": 1798507485101,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092445.101-302-shop_purchase_equipment_shop_product-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 560,
+        "eqsi_id": 209845,
+        "count": 1
+      },
+      "ms": 74
+    },
+    {
+      "t": 1798507491757,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092451.757-303-shop_get_equipment_shop_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798507491825,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092451.825-304-shop_get_equipment_shop_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 117
+    },
+    {
+      "t": 1798507497580,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092457.580-305-shop_get_equipment_shop_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798507502934,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092502.934-306-shop_get_equipment_shop_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798507503017,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092503.017-307-shop_get_equipment_shop_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 133
+    },
+    {
+      "t": 1798507511209,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "trace": "20261229-092511.209-308-payment_get_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35,
+      "routine": true
+    },
+    {
+      "t": 1798507541639,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092541.639-309-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798507555377,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092555.377-310-shop_get_equipment_shop_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798507555446,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092555.446-311-shop_get_equipment_shop_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 125
+    },
+    {
+      "t": 1798507557840,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092557.840-312-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798507559318,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092559.318-313-shop_get_equipment_shop_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 43
+    },
+    {
+      "t": 1798507567950,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092607.951-314-shop_purchase_equipment_shop_product-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 560,
+        "eqsi_id": 209845,
+        "count": 1
+      },
+      "ms": 103
+    },
+    {
+      "t": 1798507575186,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092615.186-315-shop_purchase_equipment_shop_product-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 560,
+        "eqsi_id": 209845,
+        "count": 4
+      },
+      "ms": 101
+    },
+    {
+      "t": 1798507586225,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092626.225-316-shop_get_equipment_shop_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798507586297,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092626.297-317-shop_get_equipment_shop_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 142
+    },
+    {
+      "t": 1798507591870,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092631.870-318-quest_get_quest_schedule-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798507591953,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "trace": "20261229-092631.954-319-payment_get_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26,
+      "routine": true
+    },
+    {
+      "t": 1798507592039,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092632.039-320-presentbox_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 31
+    },
+    {
+      "t": 1798507592119,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092632.119-321-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798507592171,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092632.171-322-info_get_information_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798507593520,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092633.520-323-info_get_information_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798507595423,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261229-092635.423-324-info_get_information_detail-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 29
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.29-8.34.19AM-debug.log",
+    "bytes": 130794,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 363270,
+    "raw_bytes": 6483068,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261229-091608.554-245-quest_quest_end-100000003.json",
+      "20261229-091609.336-246-quest_world-100000003.json",
+      "20261229-091609.607-247-coop_get_list-100000003.json",
+      "20261229-091625.291-248-friend_supporters-100000003.json",
+      "20261229-091628.160-249-quest_quest_start-100000003.json",
+      "20261229-091651.228-250-quest_quest_end-100000003.json",
+      "20261229-091655.745-251-util_save_client_data-100000003.json",
+      "20261229-091706.772-252-quest_world-100000003.json",
+      "20261229-091707.004-253-coop_get_list-100000003.json",
+      "20261229-091716.128-254-friend_supporters-100000003.json",
+      "20261229-091718.484-255-quest_quest_start-100000003.json",
+      "20261229-091733.421-256-quest_quest_end-100000003.json",
+      "20261229-091737.938-257-util_save_client_data-100000003.json",
+      "20261229-091748.930-258-quest_world-100000003.json",
+      "20261229-091749.162-259-coop_get_list-100000003.json",
+      "20261229-091800.355-260-friend_supporters-100000003.json",
+      "20261229-091803.101-261-quest_quest_start-100000003.json",
+      "20261229-091817.209-262-quest_quest_end-100000003.json",
+      "20261229-091821.725-263-util_save_client_data-100000003.json",
+      "20261229-091832.079-264-quest_world-100000003.json",
+      "20261229-091832.382-265-coop_get_list-100000003.json",
+      "20261229-091847.888-266-friend_supporters-100000003.json",
+      "20261229-091850.706-267-quest_quest_start-100000003.json",
+      "20261229-091904.905-268-quest_quest_end-100000003.json",
+      "20261229-091909.423-269-util_save_client_data-100000003.json",
+      "20261229-091920.536-270-quest_world-100000003.json",
+      "20261229-091920.793-271-coop_get_list-100000003.json",
+      "20261229-091928.286-272-quest_quest_start-100000003.json",
+      "20261229-092020.876-273-quest_quest_end-100000003.json",
+      "20261229-092021.469-274-quest_world-100000003.json",
+      "20261229-092021.699-275-coop_get_list-100000003.json",
+      "20261229-092028.774-276-friend_supporters-100000003.json",
+      "20261229-092031.148-277-quest_quest_start-100000003.json",
+      "20261229-092059.694-278-quest_quest_end-100000003.json",
+      "20261229-092104.210-279-util_save_client_data-100000003.json",
+      "20261229-092119.227-280-quest_world-100000003.json",
+      "20261229-092119.578-281-coop_get_list-100000003.json",
+      "20261229-092119.640-282-quest_field-100000003.json",
+      "20261229-092119.848-283-quest_get_quest_condition-100000003.json",
+      "20261229-092124.525-284-quest_quest_start-100000003.json",
+      "20261229-092217.528-285-quest_quest_end-100000003.json",
+      "20261229-092218.199-286-quest_world-100000003.json",
+      "20261229-092218.531-287-coop_get_list-100000003.json",
+      "20261229-092225.156-288-friend_supporters-100000003.json",
+      "20261229-092227.565-289-quest_quest_start-100000003.json",
+      "20261229-092242.097-290-quest_quest_end-100000003.json",
+      "20261229-092246.614-291-util_save_client_data-100000003.json",
+      "20261229-092257.070-292-quest_world-100000003.json",
+      "20261229-092257.293-293-coop_get_list-100000003.json",
+      "20261229-092301.782-294-quest_quest_start-100000003.json",
+      "20261229-092404.870-295-quest_quest_end-100000003.json",
+      "20261229-092405.492-296-quest_world-100000003.json",
+      "20261229-092405.879-297-coop_get_list-100000003.json",
+      "20261229-092423.252-298-shop_get_equipment_shop_list-100000003.json",
+      "20261229-092423.327-299-shop_get_equipment_shop_products-100000003.json",
+      "20261229-092428.695-300-shop_get_equipment_shop_products-100000003.json",
+      "20261229-092435.391-301-shop_purchase_equipment_shop_product-100000003.json",
+      "20261229-092445.101-302-shop_purchase_equipment_shop_product-100000003.json",
+      "20261229-092451.757-303-shop_get_equipment_shop_list-100000003.json",
+      "20261229-092451.825-304-shop_get_equipment_shop_products-100000003.json",
+      "20261229-092457.580-305-shop_get_equipment_shop_products-100000003.json",
+      "20261229-092502.934-306-shop_get_equipment_shop_list-100000003.json",
+      "20261229-092503.017-307-shop_get_equipment_shop_products-100000003.json",
+      "20261229-092511.209-308-payment_get_products-100000003.json",
+      "20261229-092541.639-309-coop_get_list-100000003.json",
+      "20261229-092555.377-310-shop_get_equipment_shop_list-100000003.json",
+      "20261229-092555.446-311-shop_get_equipment_shop_products-100000003.json",
+      "20261229-092557.840-312-coop_get_list-100000003.json",
+      "20261229-092559.318-313-shop_get_equipment_shop_products-100000003.json",
+      "20261229-092607.951-314-shop_purchase_equipment_shop_product-100000003.json",
+      "20261229-092615.186-315-shop_purchase_equipment_shop_product-100000003.json",
+      "20261229-092626.225-316-shop_get_equipment_shop_list-100000003.json",
+      "20261229-092626.297-317-shop_get_equipment_shop_products-100000003.json",
+      "20261229-092631.870-318-quest_get_quest_schedule-100000003.json",
+      "20261229-092631.954-319-payment_get_products-100000003.json",
+      "20261229-092632.039-320-presentbox_get_list-100000003.json",
+      "20261229-092632.119-321-coop_get_list-100000003.json",
+      "20261229-092632.171-322-info_get_information_list-100000003.json",
+      "20261229-092633.520-323-info_get_information_list-100000003.json",
+      "20261229-092635.423-324-info_get_information_detail-100000003.json"
+    ]
+  },
+  "reported_by": "amuroray5814",
+  "install_id": "7vLQpaCk",
+  "report_id": "20261229-013306-ad6d40"
+}
