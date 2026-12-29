@@ -1,0 +1,1291 @@
+{
+  "v": 1,
+  "sent_at": 1798526316298,
+  "title": "Wrong shop item amount",
+  "description": "The shop for this event (101) only shows you redeem 1 dissidia point at a time. I imagine its meant to be 100",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "wrong_reward",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 1017,
+    "name": "Queen of Charm: Pitch"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Lizfrost",
+    "rank": 134,
+    "party": [
+      {
+        "id": 176,
+        "name": "Jessie"
+      },
+      {
+        "id": 15,
+        "name": "Zidane Tribal"
+      },
+      {
+        "id": 161,
+        "name": "Shelke Rui"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 9"
+  },
+  "browser": {
+    "name": "Chrome",
+    "version": "159.0.0.0",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "ZwGCOpbF",
+    "tester": "lizfrost.",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+      "cores": 24,
+      "memory_gb": 31,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.5"
+    },
+    "server_version": "0.1.5",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.18"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 34,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 9",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [1.35.28] Connection from 10.0.0.28 failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout)."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798525174671,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-011934.671-101-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 12
+    },
+    {
+      "t": 1798525178661,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-011938.661-102-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 124
+    },
+    {
+      "t": 1798525181893,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-011941.893-103-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 103
+    },
+    {
+      "t": 1798525182119,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-011942.119-104-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798525184499,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-011944.499-105-quest_get_field_reward-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 2029
+      },
+      "ms": 93
+    },
+    {
+      "t": 1798525186531,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-011946.531-106-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 69,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798525186646,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-011946.646-107-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 31,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798525190660,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-011950.660-108-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798525193850,
+      "kind": "api",
+      "endpoint": "quest_quest_change_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-011953.850-109-quest_quest_change_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029
+      },
+      "ms": 74,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798525198125,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-011958.125-110-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 144
+    },
+    {
+      "t": 1798525198390,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-011958.390-111-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798525202182,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012002.182-112-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 455
+    },
+    {
+      "t": 1798525202199,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012002.637-113-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 617
+    },
+    {
+      "t": 1798525231793,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012031.793-114-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1017,
+        "difficulty_mode": 1
+      },
+      "ms": 64,
+      "field": {
+        "id": 1017,
+        "name": "Queen of Charm: Pitch"
+      }
+    },
+    {
+      "t": 1798525231964,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012031.964-115-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1017,
+        "difficulty_mode": 1
+      },
+      "ms": 25,
+      "field": {
+        "id": 1017,
+        "name": "Queen of Charm: Pitch"
+      }
+    },
+    {
+      "t": 1798525235303,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012035.304-116-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 132
+    },
+    {
+      "t": 1798525235655,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012035.655-117-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798525237183,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012037.183-118-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 808,
+        "difficulty_mode": 1
+      },
+      "ms": 60,
+      "field": {
+        "id": 808,
+        "name": "Queen of Charm: Rising"
+      }
+    },
+    {
+      "t": 1798525237285,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012037.285-119-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 808,
+        "difficulty_mode": 1
+      },
+      "ms": 44,
+      "field": {
+        "id": 808,
+        "name": "Queen of Charm: Rising"
+      }
+    },
+    {
+      "t": 1798525238664,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012038.664-120-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 174
+    },
+    {
+      "t": 1798525239121,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012039.121-121-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798525241016,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012041.016-122-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1017,
+        "difficulty_mode": 1
+      },
+      "ms": 65,
+      "field": {
+        "id": 1017,
+        "name": "Queen of Charm: Pitch"
+      }
+    },
+    {
+      "t": 1798525241159,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012041.159-123-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1017,
+        "difficulty_mode": 1
+      },
+      "ms": 23,
+      "field": {
+        "id": 1017,
+        "name": "Queen of Charm: Pitch"
+      }
+    },
+    {
+      "t": 1798525247323,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012047.323-124-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1798525250097,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012050.097-125-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63232,
+        "party_num": 9,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 76,
+      "field": {
+        "id": 1017,
+        "name": "Queen of Charm: Pitch"
+      }
+    },
+    {
+      "t": 1798525323298,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012203.298-126-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 3
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798525327199,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012207.199-127-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798525335281,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012215.282-128-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798525335475,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012215.475-129-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798525337679,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012217.679-130-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63232,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 58,
+      "field": {
+        "id": 1017,
+        "name": "Queen of Charm: Pitch"
+      }
+    },
+    {
+      "t": 1798525435340,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012355.340-131-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 180
+    },
+    {
+      "t": 1798525461092,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012421.092-132-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 147
+    },
+    {
+      "t": 1798525462812,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012422.812-133-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798525475407,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012435.407-134-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 2,
+        "current_six_party_num": 0
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798525476812,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012436.812-135-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798525479059,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012439.059-136-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63233,
+        "party_num": 2,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 71,
+      "field": {
+        "id": 1017,
+        "name": "Queen of Charm: Pitch"
+      }
+    },
+    {
+      "t": 1798525584944,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012624.944-137-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 206
+    },
+    {
+      "t": 1798525610733,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012650.733-138-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 153
+    },
+    {
+      "t": 1798525612493,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012652.493-139-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798525612849,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012652.849-140-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1017,
+        "difficulty_mode": 1
+      },
+      "ms": 79,
+      "field": {
+        "id": 1017,
+        "name": "Queen of Charm: Pitch"
+      }
+    },
+    {
+      "t": 1798525612980,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012652.980-141-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1017,
+        "difficulty_mode": 1
+      },
+      "ms": 31,
+      "field": {
+        "id": 1017,
+        "name": "Queen of Charm: Pitch"
+      }
+    },
+    {
+      "t": 1798525618645,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012658.645-142-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 138
+    },
+    {
+      "t": 1798525618661,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012658.783-143-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 255
+    },
+    {
+      "t": 1798525631607,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012711.607-144-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 4,
+        "current_six_party_num": 0
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798525631823,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012711.823-145-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798525634561,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012714.561-146-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63234,
+        "party_num": 4,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 82,
+      "field": {
+        "id": 1017,
+        "name": "Queen of Charm: Pitch"
+      }
+    },
+    {
+      "t": 1798525791956,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-012951.956-147-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 196
+    },
+    {
+      "t": 1798525816761,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013016.761-148-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 152
+    },
+    {
+      "t": 1798525818512,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013018.512-149-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798525839810,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013039.810-150-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 35
+    },
+    {
+      "t": 1798525843466,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013043.467-151-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798525848344,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013048.344-152-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 63235,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 75,
+      "field": {
+        "id": 1017,
+        "name": "Queen of Charm: Pitch"
+      }
+    },
+    {
+      "t": 1798525913069,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013153.069-153-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 171
+    },
+    {
+      "t": 1798525933314,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013213.315-154-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 167
+    },
+    {
+      "t": 1798525935121,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013215.122-155-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798525935487,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013215.487-156-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1017,
+        "difficulty_mode": 1
+      },
+      "ms": 72,
+      "field": {
+        "id": 1017,
+        "name": "Queen of Charm: Pitch"
+      }
+    },
+    {
+      "t": 1798525935627,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013215.627-157-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1017,
+        "difficulty_mode": 1
+      },
+      "ms": 28,
+      "field": {
+        "id": 1017,
+        "name": "Queen of Charm: Pitch"
+      }
+    },
+    {
+      "t": 1798525938768,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013218.768-158-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798525939107,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013219.107-159-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798525978350,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013258.351-160-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798525978467,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261229-013258.467-161-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30,
+      "routine": true
+    },
+    {
+      "t": 1798525978552,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013258.552-162-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 27
+    },
+    {
+      "t": 1798525978661,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013258.661-163-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798525978702,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013258.702-164-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798525982655,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013302.655-165-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798525984587,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013304.587-166-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 18
+    },
+    {
+      "t": 1798525994508,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013314.508-167-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798525996405,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013316.405-168-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798526018294,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013338.294-169-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798526019199,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013339.199-170-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 174
+    },
+    {
+      "t": 1798526019465,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013339.466-171-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798526024137,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013344.137-172-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798526024228,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013344.228-173-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 27
+    },
+    {
+      "t": 1798526047351,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013407.351-174-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798526047432,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261229-013407.432-175-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16,
+      "routine": true
+    },
+    {
+      "t": 1798526047508,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013407.508-176-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 16
+    },
+    {
+      "t": 1798526047598,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013407.598-177-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798526047641,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013407.641-178-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798526052524,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013412.524-179-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798526053856,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-013413.856-180-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 23
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.29-1.08.27AM-debug.log",
+    "bytes": 69198,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 487297,
+    "raw_bytes": 7494334,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261229-011934.671-101-info_get_information_list-100000000.json",
+      "20261229-011938.661-102-quest_world-100000000.json",
+      "20261229-011941.893-103-quest_get_event_list-100000000.json",
+      "20261229-011942.119-104-shop_get_equipment_shop_list-100000000.json",
+      "20261229-011944.499-105-quest_get_field_reward-100000000.json",
+      "20261229-011946.531-106-quest_field-100000000.json",
+      "20261229-011946.646-107-quest_get_quest_condition-100000000.json",
+      "20261229-011950.660-108-coop_get_list-100000000.json",
+      "20261229-011953.850-109-quest_quest_change_list-100000000.json",
+      "20261229-011958.125-110-quest_get_event_list-100000000.json",
+      "20261229-011958.390-111-shop_get_equipment_shop_list-100000000.json",
+      "20261229-012002.182-112-mission_get_mission-100000000.json",
+      "20261229-012002.637-113-quest_get_event_list-100000000.json",
+      "20261229-012031.793-114-quest_field-100000000.json",
+      "20261229-012031.964-115-quest_get_quest_condition-100000000.json",
+      "20261229-012035.304-116-quest_get_event_list-100000000.json",
+      "20261229-012035.655-117-shop_get_equipment_shop_list-100000000.json",
+      "20261229-012037.183-118-quest_field-100000000.json",
+      "20261229-012037.285-119-quest_get_quest_condition-100000000.json",
+      "20261229-012038.664-120-quest_get_event_list-100000000.json",
+      "20261229-012039.121-121-shop_get_equipment_shop_list-100000000.json",
+      "20261229-012041.016-122-quest_field-100000000.json",
+      "20261229-012041.159-123-quest_get_quest_condition-100000000.json",
+      "20261229-012047.323-124-friend_supporters-100000000.json",
+      "20261229-012050.097-125-quest_quest_start-100000000.json",
+      "20261229-012203.298-126-quest_quest_continue-100000000.json",
+      "20261229-012207.199-127-coop_get_list-100000000.json",
+      "20261229-012215.282-128-user_set_party_info-100000000.json",
+      "20261229-012215.475-129-friend_supporters-100000000.json",
+      "20261229-012217.679-130-quest_quest_start-100000000.json",
+      "20261229-012355.340-131-quest_quest_end-100000000.json",
+      "20261229-012421.092-132-quest_world-100000000.json",
+      "20261229-012422.812-133-coop_get_list-100000000.json",
+      "20261229-012435.407-134-user_set_party_info-100000000.json",
+      "20261229-012436.812-135-friend_supporters-100000000.json",
+      "20261229-012439.059-136-quest_quest_start-100000000.json",
+      "20261229-012624.944-137-quest_quest_end-100000000.json",
+      "20261229-012650.733-138-quest_world-100000000.json",
+      "20261229-012652.493-139-coop_get_list-100000000.json",
+      "20261229-012652.849-140-quest_field-100000000.json",
+      "20261229-012652.980-141-quest_get_quest_condition-100000000.json",
+      "20261229-012658.645-142-mission_get_mission-100000000.json",
+      "20261229-012658.783-143-quest_get_event_list-100000000.json",
+      "20261229-012711.607-144-user_set_party_info-100000000.json",
+      "20261229-012711.823-145-friend_supporters-100000000.json",
+      "20261229-012714.561-146-quest_quest_start-100000000.json",
+      "20261229-012951.956-147-quest_quest_end-100000000.json",
+      "20261229-013016.761-148-quest_world-100000000.json",
+      "20261229-013018.512-149-coop_get_list-100000000.json",
+      "20261229-013039.810-150-user_set_party_info-100000000.json",
+      "20261229-013043.467-151-friend_supporters-100000000.json",
+      "20261229-013048.344-152-quest_quest_start-100000000.json",
+      "20261229-013153.069-153-quest_quest_end-100000000.json",
+      "20261229-013213.315-154-quest_world-100000000.json",
+      "20261229-013215.122-155-coop_get_list-100000000.json",
+      "20261229-013215.487-156-quest_field-100000000.json",
+      "20261229-013215.627-157-quest_get_quest_condition-100000000.json",
+      "20261229-013218.768-158-shop_get_equipment_shop_list-100000000.json",
+      "20261229-013219.107-159-shop_get_equipment_shop_products-100000000.json",
+      "20261229-013258.351-160-quest_get_quest_schedule-100000000.json",
+      "20261229-013258.467-161-payment_get_products-100000000.json",
+      "20261229-013258.552-162-presentbox_get_list-100000000.json",
+      "20261229-013258.661-163-coop_get_list-100000000.json",
+      "20261229-013258.702-164-info_get_information_list-100000000.json",
+      "20261229-013302.655-165-info_get_information_list-100000000.json",
+      "20261229-013304.587-166-info_get_information_detail-100000000.json",
+      "20261229-013314.508-167-info_get_information_list-100000000.json",
+      "20261229-013316.405-168-info_get_information_detail-100000000.json",
+      "20261229-013338.294-169-coop_get_list-100000000.json",
+      "20261229-013339.199-170-quest_get_event_list-100000000.json",
+      "20261229-013339.466-171-shop_get_equipment_shop_list-100000000.json",
+      "20261229-013344.137-172-shop_get_equipment_shop_list-100000000.json",
+      "20261229-013344.228-173-shop_get_equipment_shop_products-100000000.json",
+      "20261229-013407.351-174-quest_get_quest_schedule-100000000.json",
+      "20261229-013407.432-175-payment_get_products-100000000.json",
+      "20261229-013407.508-176-presentbox_get_list-100000000.json",
+      "20261229-013407.598-177-coop_get_list-100000000.json",
+      "20261229-013407.641-178-info_get_information_list-100000000.json",
+      "20261229-013412.524-179-info_get_information_list-100000000.json",
+      "20261229-013413.856-180-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "lizfrost.",
+  "install_id": "ZwGCOpbF",
+  "report_id": "20261229-063838-a7a4e4"
+}
