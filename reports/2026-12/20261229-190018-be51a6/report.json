@@ -1,0 +1,1206 @@
+{
+  "v": 1,
+  "sent_at": 1798570816462,
+  "title": "Angeals LD Passive minor text issue",
+  "description": "Minor text display issue on the passive ability \"Angel's Wings Power\" (Angeal's LD 2 Passive). There is an extra bullet point before the line \"When using Angel's Wings:\" that shouldn't be there.",
+  "expected": "",
+  "steps": "",
+  "area": "party",
+  "problem": "text",
+  "frequency": "always",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [
+    {
+      "id": 126,
+      "name": "Angeal Hewley"
+    }
+  ],
+  "moment": null,
+  "player": {
+    "player_id": "100000001",
+    "nickname": "Ago",
+    "rank": 105,
+    "party": [
+      {
+        "id": 35,
+        "name": "Squall Leonhart"
+      },
+      {
+        "id": 46,
+        "name": "Ramza Beoulve"
+      },
+      {
+        "id": 11,
+        "name": "Y'shtola"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "110.0.5481.154",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "9PHGEVyn",
+    "tester": "thiagotomazr",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor",
+      "cores": 16,
+      "memory_gb": 15,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.5"
+    },
+    "server_version": "0.1.5",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.15"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 65,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [3.51.19] Account with player_id 100000003 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.51.19] Read of user_data on player_id #100000003 which has no account.",
+      "[warn] [3.54.29] Connection from 192.168.0.23 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [3.54.29] Connection from 192.168.0.23 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [3.54.29] Connection from 192.168.0.23 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [3.54.29] Connection from 192.168.0.23 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [3.58.45] Account with player_id 100000003 has no basic info. Account wasn't created correctly.",
+      "[warn] [3.58.45] Read of user_data on player_id #100000003 which has no account."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798569954628,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-154554.628-484-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14,
+      "routine": true
+    },
+    {
+      "t": 1798569959594,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154559.594-485-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798569977361,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154617.361-486-quest_get_event_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 195
+    },
+    {
+      "t": 1798569977369,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154617.556-487-mission_get_mission-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 354
+    },
+    {
+      "t": 1798569980918,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154620.918-488-mission_get_mission-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 90
+    },
+    {
+      "t": 1798569981962,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154621.962-489-mission_get_mission_rewards-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798569984121,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154624.121-490-mission_get_mission-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 74
+    },
+    {
+      "t": 1798569986170,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154626.170-491-mission_get_mission_rewards-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798569995044,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154635.044-492-mission_get_mission-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 97
+    },
+    {
+      "t": 1798570011367,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154651.367-493-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798570011409,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154651.409-494-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798570014529,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154654.530-495-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 41,
+        "eqsi_id": 1000009,
+        "count": 8
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798570019785,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154659.785-496-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798570019835,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154659.835-497-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 50
+    },
+    {
+      "t": 1798570026657,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154706.657-498-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798570048440,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154728.440-499-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1,
+        "eqsi_id": 100467,
+        "count": 1
+      },
+      "ms": 39
+    },
+    {
+      "t": 1798570058024,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154738.025-500-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798570058074,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154738.074-501-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 56
+    },
+    {
+      "t": 1798570065630,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154745.630-502-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798570075624,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154755.624-503-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1168,
+        "eqsi_id": 400159,
+        "count": 1
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798570079825,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154759.825-504-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1168,
+        "eqsi_id": 400334,
+        "count": 1
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798570082108,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154802.108-505-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1168,
+        "eqsi_id": 400228,
+        "count": 1
+      },
+      "ms": 45
+    },
+    {
+      "t": 1798570092198,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154812.198-506-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798570092264,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154812.264-507-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 70
+    },
+    {
+      "t": 1798570094568,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154814.568-508-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798570113084,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154833.084-509-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 778,
+        "eqsi_id": 1300757,
+        "count": 1
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798570129013,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154849.013-510-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 778,
+        "eqsi_id": 1300796,
+        "count": 1
+      },
+      "ms": 42
+    },
+    {
+      "t": 1798570134729,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154854.729-511-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798570134780,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154854.780-512-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 52
+    },
+    {
+      "t": 1798570138434,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154858.434-513-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798570148589,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154908.590-514-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1168,
+        "eqsi_id": 400246,
+        "count": 1
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798570150823,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154910.823-515-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798570150872,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154910.872-516-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 53
+    },
+    {
+      "t": 1798570154693,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154914.693-517-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798570163476,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154923.476-518-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1170,
+        "eqsi_id": 700139,
+        "count": 1
+      },
+      "ms": 39
+    },
+    {
+      "t": 1798570168992,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154928.992-519-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798570169041,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154929.041-520-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 52
+    },
+    {
+      "t": 1798570171624,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154931.624-521-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798570171690,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154931.690-522-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 48
+    },
+    {
+      "t": 1798570174736,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154934.736-523-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798570179786,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154939.786-524-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1675,
+        "eqsi_id": 504972,
+        "count": 10
+      },
+      "ms": 31
+    },
+    {
+      "t": 1798570181386,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154941.386-525-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798570181435,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-154941.435-526-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 49
+    },
+    {
+      "t": 1798570184424,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-154944.424-527-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15,
+      "routine": true
+    },
+    {
+      "t": 1798570205350,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155005.350-528-useritem_equipment_composite-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798570208863,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-155008.863-529-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13,
+      "routine": true
+    },
+    {
+      "t": 1798570228408,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155028.408-530-useritem_equipment_composite-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798570272195,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-155112.195-531-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15,
+      "routine": true
+    },
+    {
+      "t": 1798570275265,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155115.265-532-quest_get_quest_schedule-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13
+    },
+    {
+      "t": 1798570275329,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-155115.329-533-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 11,
+      "routine": true
+    },
+    {
+      "t": 1798570275396,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155115.396-534-presentbox_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 14
+    },
+    {
+      "t": 1798570275462,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155115.462-535-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798570275513,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155115.513-536-info_get_information_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798570277679,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155117.679-537-info_get_information_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798570278757,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155118.757-538-info_get_information_detail-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 13
+    },
+    {
+      "t": 1798570511081,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155511.081-539-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 154
+    },
+    {
+      "t": 1798570512566,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155512.566-540-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798570518750,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-155518.750-541-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14,
+      "routine": true
+    },
+    {
+      "t": 1798570534035,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155534.035-542-useritem_equipment_composite-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798570547133,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-155547.133-543-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14,
+      "routine": true
+    },
+    {
+      "t": 1798570555465,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155555.465-544-useritem_equipment_composite-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798570559828,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-155559.828-545-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15,
+      "routine": true
+    },
+    {
+      "t": 1798570565850,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155605.850-546-useritem_equipment_composite-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798570600745,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-155640.745-547-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16,
+      "routine": true
+    },
+    {
+      "t": 1798570607717,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155647.717-548-useritem_equipment_composite-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798570614255,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-155654.255-549-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14,
+      "routine": true
+    },
+    {
+      "t": 1798570621238,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155701.238-550-useritem_equipment_composite-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798570625592,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-155705.593-551-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15,
+      "routine": true
+    },
+    {
+      "t": 1798570630564,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155710.564-552-useritem_equipment_composite-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798570644484,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-155724.485-553-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14,
+      "routine": true
+    },
+    {
+      "t": 1798570658165,
+      "kind": "api",
+      "endpoint": "useritem_equipment_composite",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155738.165-554-useritem_equipment_composite-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798570716043,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-155836.043-555-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16,
+      "routine": true
+    },
+    {
+      "t": 1798570720584,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155840.584-556-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798570723512,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155843.512-557-quest_get_quest_schedule-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798570723577,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261229-155843.577-558-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 12,
+      "routine": true
+    },
+    {
+      "t": 1798570723644,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155843.644-559-presentbox_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 15
+    },
+    {
+      "t": 1798570723761,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155843.761-560-info_get_information_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13
+    },
+    {
+      "t": 1798570724745,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155844.745-561-info_get_information_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 12
+    },
+    {
+      "t": 1798570725589,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155845.589-562-info_get_information_detail-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 13
+    },
+    {
+      "t": 1798570735858,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261229-155855.858-563-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.29-2.55.06PM-debug.log",
+    "bytes": 172681,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 347724,
+    "raw_bytes": 7969996,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261229-154554.628-484-payment_get_products-100000001.json",
+      "20261229-154559.594-485-util_save_client_data-100000001.json",
+      "20261229-154617.361-486-quest_get_event_list-100000001.json",
+      "20261229-154617.556-487-mission_get_mission-100000001.json",
+      "20261229-154620.918-488-mission_get_mission-100000001.json",
+      "20261229-154621.962-489-mission_get_mission_rewards-100000001.json",
+      "20261229-154624.121-490-mission_get_mission-100000001.json",
+      "20261229-154626.170-491-mission_get_mission_rewards-100000001.json",
+      "20261229-154635.044-492-mission_get_mission-100000001.json",
+      "20261229-154651.367-493-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154651.409-494-shop_get_equipment_shop_list-100000001.json",
+      "20261229-154654.530-495-shop_purchase_equipment_shop_product-100000001.json",
+      "20261229-154659.785-496-shop_get_equipment_shop_list-100000001.json",
+      "20261229-154659.835-497-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154706.657-498-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154728.440-499-shop_purchase_equipment_shop_product-100000001.json",
+      "20261229-154738.025-500-shop_get_equipment_shop_list-100000001.json",
+      "20261229-154738.074-501-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154745.630-502-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154755.624-503-shop_purchase_equipment_shop_product-100000001.json",
+      "20261229-154759.825-504-shop_purchase_equipment_shop_product-100000001.json",
+      "20261229-154802.108-505-shop_purchase_equipment_shop_product-100000001.json",
+      "20261229-154812.198-506-shop_get_equipment_shop_list-100000001.json",
+      "20261229-154812.264-507-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154814.568-508-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154833.084-509-shop_purchase_equipment_shop_product-100000001.json",
+      "20261229-154849.013-510-shop_purchase_equipment_shop_product-100000001.json",
+      "20261229-154854.729-511-shop_get_equipment_shop_list-100000001.json",
+      "20261229-154854.780-512-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154858.434-513-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154908.590-514-shop_purchase_equipment_shop_product-100000001.json",
+      "20261229-154910.823-515-shop_get_equipment_shop_list-100000001.json",
+      "20261229-154910.872-516-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154914.693-517-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154923.476-518-shop_purchase_equipment_shop_product-100000001.json",
+      "20261229-154928.992-519-shop_get_equipment_shop_list-100000001.json",
+      "20261229-154929.041-520-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154931.624-521-shop_get_equipment_shop_list-100000001.json",
+      "20261229-154931.690-522-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154934.736-523-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154939.786-524-shop_purchase_equipment_shop_product-100000001.json",
+      "20261229-154941.386-525-shop_get_equipment_shop_list-100000001.json",
+      "20261229-154941.435-526-shop_get_equipment_shop_products-100000001.json",
+      "20261229-154944.424-527-payment_get_products-100000001.json",
+      "20261229-155005.350-528-useritem_equipment_composite-100000001.json",
+      "20261229-155008.863-529-payment_get_products-100000001.json",
+      "20261229-155028.408-530-useritem_equipment_composite-100000001.json",
+      "20261229-155112.195-531-payment_get_products-100000001.json",
+      "20261229-155115.265-532-quest_get_quest_schedule-100000001.json",
+      "20261229-155115.329-533-payment_get_products-100000001.json",
+      "20261229-155115.396-534-presentbox_get_list-100000001.json",
+      "20261229-155115.462-535-coop_get_list-100000001.json",
+      "20261229-155115.513-536-info_get_information_list-100000001.json",
+      "20261229-155117.679-537-info_get_information_list-100000001.json",
+      "20261229-155118.757-538-info_get_information_detail-100000001.json",
+      "20261229-155511.081-539-quest_world-100000001.json",
+      "20261229-155512.566-540-coop_get_list-100000001.json",
+      "20261229-155518.750-541-payment_get_products-100000001.json",
+      "20261229-155534.035-542-useritem_equipment_composite-100000001.json",
+      "20261229-155547.133-543-payment_get_products-100000001.json",
+      "20261229-155555.465-544-useritem_equipment_composite-100000001.json",
+      "20261229-155559.828-545-payment_get_products-100000001.json",
+      "20261229-155605.850-546-useritem_equipment_composite-100000001.json",
+      "20261229-155640.745-547-payment_get_products-100000001.json",
+      "20261229-155647.717-548-useritem_equipment_composite-100000001.json",
+      "20261229-155654.255-549-payment_get_products-100000001.json",
+      "20261229-155701.238-550-useritem_equipment_composite-100000001.json",
+      "20261229-155705.593-551-payment_get_products-100000001.json",
+      "20261229-155710.564-552-useritem_equipment_composite-100000001.json",
+      "20261229-155724.485-553-payment_get_products-100000001.json",
+      "20261229-155738.165-554-useritem_equipment_composite-100000001.json",
+      "20261229-155836.043-555-payment_get_products-100000001.json",
+      "20261229-155840.584-556-coop_get_list-100000001.json",
+      "20261229-155843.512-557-quest_get_quest_schedule-100000001.json",
+      "20261229-155843.577-558-payment_get_products-100000001.json",
+      "20261229-155843.644-559-presentbox_get_list-100000001.json",
+      "20261229-155843.761-560-info_get_information_list-100000001.json",
+      "20261229-155844.745-561-info_get_information_list-100000001.json",
+      "20261229-155845.589-562-info_get_information_detail-100000001.json",
+      "20261229-155855.858-563-coop_get_list-100000001.json"
+    ]
+  },
+  "reported_by": "thiagotomazr",
+  "install_id": "9PHGEVyn",
+  "report_id": "20261229-190018-be51a6"
+}
