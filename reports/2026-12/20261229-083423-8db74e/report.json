@@ -1,0 +1,1288 @@
+{
+  "v": 1,
+  "sent_at": 1798533261046,
+  "title": "Text string when trying to purchase without resources",
+  "description": "When attempting to purchase shop items without the appropriate resource/currency, a text string is erroneously produced.\nThe following displays:\n\"To obtain Black Shard x 60, you need Mythril Token (execute.neutralize_opposition) x 27.\"",
+  "expected": "The following displays:\n\"To obtain Black Shard x 60, you need Mythril Token x 27.\"",
+  "steps": "Attempt to make any purchase in the shop without sufficient tokens to purchase one unit of said item.",
+  "area": "shop",
+  "problem": "text",
+  "frequency": "always",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Khydas",
+    "rank": 22,
+    "party": [
+      {
+        "id": 67,
+        "name": "Garland"
+      },
+      {
+        "id": 2,
+        "name": "Vivi Ornitier"
+      },
+      {
+        "id": 11,
+        "name": "Y'shtola"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 8"
+  },
+  "browser": {
+    "name": "Chrome",
+    "version": "159.0.0.0",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "zVMbcqKg",
+    "tester": "khydas",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Pro",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-14700K",
+      "cores": 28,
+      "memory_gb": 64,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.4"
+    },
+    "server_version": "0.1.4",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.17"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 201,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [5.28.03] Account with player_id 100000001 has no basic info. Account wasn't created correctly.",
+      "[warn] [5.28.03] Read of user_data on player_id #100000001 which has no account.",
+      "[warn] [5.29.03] Connection from <address> failed before a request was read: ERR_HTTP_REQUEST_TIMEOUT (Request timeout).",
+      "[warn] [5.33.54] Account with player_id 100000001 has no basic info. Account wasn't created correctly.",
+      "[warn] [5.33.54] Read of user_data on player_id #100000001 which has no account."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798531822154,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171022.154-646-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221210,
+        "count": 5
+      },
+      "ms": 21
+    },
+    {
+      "t": 1798531833499,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171033.499-647-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221216,
+        "count": 1
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798531860520,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171100.520-648-user_crystal_awakening-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 67
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798531875650,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171115.650-649-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798531877470,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171117.471-650-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 115
+    },
+    {
+      "t": 1798531878341,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171118.341-651-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13
+    },
+    {
+      "t": 1798531883889,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171123.889-652-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1798,
+        "difficulty_mode": 1
+      },
+      "ms": 40,
+      "field": {
+        "id": 1798,
+        "name": "Token Challenge Final Chapter - Part 2 - To Those of You Who Were Warriors of Light"
+      }
+    },
+    {
+      "t": 1798531884197,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171124.197-653-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1798,
+        "difficulty_mode": 1
+      },
+      "ms": 17,
+      "field": {
+        "id": 1798,
+        "name": "Token Challenge Final Chapter - Part 2 - To Those of You Who Were Warriors of Light"
+      }
+    },
+    {
+      "t": 1798531890731,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171130.731-654-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 67,
+        "ins_weapon_id": 100000977,
+        "ins_guard_id": 100000992,
+        "ins_skin_id": 0,
+        "favorite_num": 1,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 16
+    },
+    {
+      "t": 1798531891502,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171131.502-655-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798531905570,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171145.570-656-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798531914444,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171154.444-657-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82910,
+        "party_num": 0,
+        "support_user_id": 1000000,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 33,
+      "field": {
+        "id": 1798,
+        "name": "Token Challenge Final Chapter - Part 2 - To Those of You Who Were Warriors of Light"
+      }
+    },
+    {
+      "t": 1798532023057,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171343.057-658-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 134
+    },
+    {
+      "t": 1798532032383,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171352.383-659-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798532047544,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171407.544-660-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 78
+    },
+    {
+      "t": 1798532051004,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171411.004-661-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798532053023,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171413.024-662-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798532058294,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171418.294-663-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82910,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 75,
+      "field": {
+        "id": 1798,
+        "name": "Token Challenge Final Chapter - Part 2 - To Those of You Who Were Warriors of Light"
+      }
+    },
+    {
+      "t": 1798532167092,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171607.092-664-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 112
+    },
+    {
+      "t": 1798532176573,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171616.573-665-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13
+    },
+    {
+      "t": 1798532188142,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171628.142-666-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82910,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 40,
+      "field": {
+        "id": 1798,
+        "name": "Token Challenge Final Chapter - Part 2 - To Those of You Who Were Warriors of Light"
+      }
+    },
+    {
+      "t": 1798532297459,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171817.459-667-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 126
+    },
+    {
+      "t": 1798532306852,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171826.852-668-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798532313420,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-171833.420-669-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 82910,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 34,
+      "field": {
+        "id": 1798,
+        "name": "Token Challenge Final Chapter - Part 2 - To Those of You Who Were Warriors of Light"
+      }
+    },
+    {
+      "t": 1798532422419,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172022.419-670-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 107
+    },
+    {
+      "t": 1798532434777,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172034.777-671-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13
+    },
+    {
+      "t": 1798532452415,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172052.415-672-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 69
+    },
+    {
+      "t": 1798532454637,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172054.637-673-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798532455035,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172055.035-674-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1798,
+        "difficulty_mode": 1
+      },
+      "ms": 38,
+      "field": {
+        "id": 1798,
+        "name": "Token Challenge Final Chapter - Part 2 - To Those of You Who Were Warriors of Light"
+      }
+    },
+    {
+      "t": 1798532455119,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172055.119-675-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1798,
+        "difficulty_mode": 1
+      },
+      "ms": 62,
+      "field": {
+        "id": 1798,
+        "name": "Token Challenge Final Chapter - Part 2 - To Those of You Who Were Warriors of Light"
+      }
+    },
+    {
+      "t": 1798532458042,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172058.042-676-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 12
+    },
+    {
+      "t": 1798532458184,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172058.184-677-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 19
+    },
+    {
+      "t": 1798532487844,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172127.844-678-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221206,
+        "count": 4
+      },
+      "ms": 21
+    },
+    {
+      "t": 1798532496896,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172136.896-679-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221206,
+        "count": 2
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798532524227,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172204.228-680-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221209,
+        "count": 4
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798532535975,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172215.976-681-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221209,
+        "count": 2
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798532545817,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172225.817-682-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221212,
+        "count": 2
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798532565409,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172245.409-683-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221218,
+        "count": 1
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798532577524,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172257.524-684-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221222,
+        "count": 5
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798532595962,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172315.962-685-user_crystal_awakening-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 67
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798532620931,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172340.932-686-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798532627106,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172347.106-687-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 73
+    },
+    {
+      "t": 1798532627377,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172347.377-688-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 12
+    },
+    {
+      "t": 1798532637442,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172357.442-689-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798532639001,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172359.001-690-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13
+    },
+    {
+      "t": 1798532639127,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172359.127-691-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 17
+    },
+    {
+      "t": 1798532661432,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172421.432-692-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221207,
+        "count": 20
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798532677407,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172437.407-693-user_crystal_awakening-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 67
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798532703427,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172503.427-694-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798532705244,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172505.244-695-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 111
+    },
+    {
+      "t": 1798532705583,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172505.583-696-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13
+    },
+    {
+      "t": 1798532717222,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172517.222-697-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798532717380,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172517.380-698-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798532719403,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172519.403-699-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798532727979,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172527.979-700-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221115,
+        "count": 9
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798532735194,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172535.194-701-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221116,
+        "count": 99
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798532749633,
+      "kind": "api",
+      "endpoint": "user_crystal_awakening",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172549.633-702-user_crystal_awakening-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 67
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798532779606,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172619.606-703-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1798532782455,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172622.455-704-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798532791523,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172631.523-705-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 73
+    },
+    {
+      "t": 1798532791843,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172631.843-706-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 11
+    },
+    {
+      "t": 1798532798429,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172638.429-707-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798532805664,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172645.664-708-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1798,
+        "difficulty_mode": 1
+      },
+      "ms": 54,
+      "field": {
+        "id": 1798,
+        "name": "Token Challenge Final Chapter - Part 2 - To Those of You Who Were Warriors of Light"
+      }
+    },
+    {
+      "t": 1798532805822,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172645.822-709-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1798,
+        "difficulty_mode": 1
+      },
+      "ms": 16,
+      "field": {
+        "id": 1798,
+        "name": "Token Challenge Final Chapter - Part 2 - To Those of You Who Were Warriors of Light"
+      }
+    },
+    {
+      "t": 1798532814422,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172654.422-710-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798532818566,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172658.566-711-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 12
+    },
+    {
+      "t": 1798532818738,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172658.738-712-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 18
+    },
+    {
+      "t": 1798532831012,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172711.012-713-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221116,
+        "count": 99
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798532842345,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172722.345-714-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221219,
+        "count": 4
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798532851615,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172731.615-715-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 2145,
+        "eqsi_id": 221208,
+        "count": 1
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798532873159,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172753.159-716-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 76
+    },
+    {
+      "t": 1798532873479,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172753.479-717-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 12
+    },
+    {
+      "t": 1798532873689,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172753.689-718-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798532879197,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172759.197-719-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 11
+    },
+    {
+      "t": 1798532879271,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261229-172759.271-720-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 10,
+      "routine": true
+    },
+    {
+      "t": 1798532879368,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172759.368-721-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 11
+    },
+    {
+      "t": 1798532879508,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172759.508-722-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 11
+    },
+    {
+      "t": 1798532881543,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172801.543-723-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 12
+    },
+    {
+      "t": 1798532882708,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172802.708-724-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 11
+    },
+    {
+      "t": 1798532889420,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-172809.420-725-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.29-2.13.00PM-debug.log",
+    "bytes": 237687,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 306907,
+    "raw_bytes": 3389122,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261229-171022.154-646-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-171033.499-647-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-171100.520-648-user_crystal_awakening-100000000.json",
+      "20261229-171115.650-649-coop_get_list-100000000.json",
+      "20261229-171117.471-650-quest_get_event_list-100000000.json",
+      "20261229-171118.341-651-shop_get_equipment_shop_list-100000000.json",
+      "20261229-171123.889-652-quest_field-100000000.json",
+      "20261229-171124.197-653-quest_get_quest_condition-100000000.json",
+      "20261229-171130.731-654-useritem_set_equipment-100000000.json",
+      "20261229-171131.502-655-coop_get_list-100000000.json",
+      "20261229-171145.570-656-friend_supporters-100000000.json",
+      "20261229-171154.444-657-quest_quest_start-100000000.json",
+      "20261229-171343.057-658-quest_quest_end-100000000.json",
+      "20261229-171352.383-659-util_save_client_data-100000000.json",
+      "20261229-171407.544-660-quest_world-100000000.json",
+      "20261229-171411.004-661-coop_get_list-100000000.json",
+      "20261229-171413.024-662-friend_supporters-100000000.json",
+      "20261229-171418.294-663-quest_quest_start-100000000.json",
+      "20261229-171607.092-664-quest_quest_end-100000000.json",
+      "20261229-171616.573-665-util_save_client_data-100000000.json",
+      "20261229-171628.142-666-quest_quest_start-100000000.json",
+      "20261229-171817.459-667-quest_quest_end-100000000.json",
+      "20261229-171826.852-668-util_save_client_data-100000000.json",
+      "20261229-171833.420-669-quest_quest_start-100000000.json",
+      "20261229-172022.419-670-quest_quest_end-100000000.json",
+      "20261229-172034.777-671-util_save_client_data-100000000.json",
+      "20261229-172052.415-672-quest_world-100000000.json",
+      "20261229-172054.637-673-coop_get_list-100000000.json",
+      "20261229-172055.035-674-quest_field-100000000.json",
+      "20261229-172055.119-675-quest_get_quest_condition-100000000.json",
+      "20261229-172058.042-676-shop_get_equipment_shop_list-100000000.json",
+      "20261229-172058.184-677-shop_get_equipment_shop_products-100000000.json",
+      "20261229-172127.844-678-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-172136.896-679-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-172204.228-680-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-172215.976-681-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-172225.817-682-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-172245.409-683-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-172257.524-684-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-172315.962-685-user_crystal_awakening-100000000.json",
+      "20261229-172340.932-686-coop_get_list-100000000.json",
+      "20261229-172347.106-687-quest_get_event_list-100000000.json",
+      "20261229-172347.377-688-shop_get_equipment_shop_list-100000000.json",
+      "20261229-172357.442-689-coop_get_list-100000000.json",
+      "20261229-172359.001-690-shop_get_equipment_shop_list-100000000.json",
+      "20261229-172359.127-691-shop_get_equipment_shop_products-100000000.json",
+      "20261229-172421.432-692-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-172437.407-693-user_crystal_awakening-100000000.json",
+      "20261229-172503.427-694-coop_get_list-100000000.json",
+      "20261229-172505.244-695-quest_get_event_list-100000000.json",
+      "20261229-172505.583-696-shop_get_equipment_shop_list-100000000.json",
+      "20261229-172517.222-697-shop_get_equipment_shop_list-100000000.json",
+      "20261229-172517.380-698-shop_get_equipment_shop_products-100000000.json",
+      "20261229-172519.403-699-coop_get_list-100000000.json",
+      "20261229-172527.979-700-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-172535.194-701-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-172549.633-702-user_crystal_awakening-100000000.json",
+      "20261229-172619.606-703-quest_world-100000000.json",
+      "20261229-172622.455-704-coop_get_list-100000000.json",
+      "20261229-172631.523-705-quest_get_event_list-100000000.json",
+      "20261229-172631.843-706-shop_get_equipment_shop_list-100000000.json",
+      "20261229-172638.429-707-coop_get_list-100000000.json",
+      "20261229-172645.664-708-quest_field-100000000.json",
+      "20261229-172645.822-709-quest_get_quest_condition-100000000.json",
+      "20261229-172654.422-710-coop_get_list-100000000.json",
+      "20261229-172658.566-711-shop_get_equipment_shop_list-100000000.json",
+      "20261229-172658.738-712-shop_get_equipment_shop_products-100000000.json",
+      "20261229-172711.012-713-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-172722.345-714-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-172731.615-715-shop_purchase_equipment_shop_product-100000000.json",
+      "20261229-172753.159-716-quest_get_event_list-100000000.json",
+      "20261229-172753.479-717-shop_get_equipment_shop_list-100000000.json",
+      "20261229-172753.689-718-coop_get_list-100000000.json",
+      "20261229-172759.197-719-quest_get_quest_schedule-100000000.json",
+      "20261229-172759.271-720-payment_get_products-100000000.json",
+      "20261229-172759.368-721-presentbox_get_list-100000000.json",
+      "20261229-172759.508-722-info_get_information_list-100000000.json",
+      "20261229-172801.543-723-info_get_information_list-100000000.json",
+      "20261229-172802.708-724-info_get_information_detail-100000000.json",
+      "20261229-172809.420-725-coop_get_list-100000000.json"
+    ]
+  },
+  "reported_by": "khydas",
+  "install_id": "zVMbcqKg",
+  "report_id": "20261229-083423-8db74e"
+}
