@@ -1,0 +1,1224 @@
+{
+  "v": 1,
+  "sent_at": 1798624120089,
+  "title": "Special Death Animation when not supposed to",
+  "description": "1st wave Gizamaluke ends with the special death animation normally indicating the end of the fight which is really jarring as a 2nd wave spawns right after. Checked an old video and he's not meant to do that.",
+  "expected": "Regular death animation on Gizamaluke as seen in \nhttps://youtu.be/8h299eUWHVk?t=703",
+  "steps": "Kill Gizamaluke",
+  "area": "battle",
+  "problem": "visual",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 780,
+    "name": "Hall of Rivals"
+  },
+  "quest_id": 45698,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Garnet",
+    "rank": 46,
+    "party": [
+      {
+        "id": 68,
+        "name": "Garnet Til Alexandros XVII"
+      },
+      {
+        "id": 121,
+        "name": "Beatrix"
+      },
+      {
+        "id": 152,
+        "name": "Quina Quen"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 9"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "110.0.5481.154",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "06xMzDF9",
+    "tester": "garnet9",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Pro",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor",
+      "cores": 16,
+      "memory_gb": 31,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.5"
+    },
+    "server_version": "0.1.5",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.18"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 405,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 9",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [9.48.06] Connection from 192.168.0.32 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [9.48.06] Connection from 192.168.0.32 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [9.48.06] Connection from 192.168.0.32 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [9.48.06] Connection from 192.168.0.32 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [9.48.07] Connection from 192.168.0.32 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [9.48.07] Connection from 192.168.0.32 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [9.48.07] Connection from 192.168.0.32 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [9.48.07] Connection from 192.168.0.32 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [9.48.08] Connection from 192.168.0.32 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [9.48.08] Connection from 192.168.0.32 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [9.48.08] Connection from 192.168.0.32 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered).",
+      "[warn] [9.48.08] Connection from 192.168.0.32 failed before a request was read: HPE_INVALID_METHOD (Parse Error: Invalid method encountered)."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798622914550,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-092834.550-492-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 68,
+        "ins_weapon_id": 100001181,
+        "ins_guard_id": 100001221,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 5258,
+        "decoration_skin_id": -1
+      },
+      "ms": 17
+    },
+    {
+      "t": 1798622925683,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-092845.683-493-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 68,
+        "ins_weapon_id": 100001181,
+        "ins_guard_id": 100001221,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 5258,
+        "decoration_skin_id": -1
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798622931662,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-092851.662-494-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 68,
+        "ins_weapon_id": 100001181,
+        "ins_guard_id": 100001221,
+        "ins_skin_id": 0,
+        "favorite_num": 1,
+        "weapon_skin_id": 5258,
+        "decoration_skin_id": -1
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798623046147,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093046.147-495-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798623046214,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261230-093046.214-496-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16,
+      "routine": true
+    },
+    {
+      "t": 1798623046280,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093046.280-497-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 16
+    },
+    {
+      "t": 1798623046346,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093046.346-498-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798623046397,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093046.397-499-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798623050963,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093050.963-500-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 405
+    },
+    {
+      "t": 1798623050973,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093051.368-501-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 555
+    },
+    {
+      "t": 1798623054397,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093054.397-502-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 72
+    },
+    {
+      "t": 1798623055612,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093055.612-503-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798623057945,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093057.945-504-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 72
+    },
+    {
+      "t": 1798623067345,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093107.345-505-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 71
+    },
+    {
+      "t": 1798623068780,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093108.780-506-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798623071130,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093111.130-507-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 75
+    },
+    {
+      "t": 1798623071713,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093111.713-508-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798623073530,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093113.530-509-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 81
+    },
+    {
+      "t": 1798623074163,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093114.163-510-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798623075930,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093115.930-511-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 71
+    },
+    {
+      "t": 1798623076680,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093116.680-512-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798623080047,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093120.047-513-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 72
+    },
+    {
+      "t": 1798623086295,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093126.295-514-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 12
+    },
+    {
+      "t": 1798623086362,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261230-093126.362-515-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16,
+      "routine": true
+    },
+    {
+      "t": 1798623086429,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093126.429-516-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 12
+    },
+    {
+      "t": 1798623086495,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093126.495-517-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798623086546,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093126.546-518-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 12
+    },
+    {
+      "t": 1798623089446,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093129.446-519-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 392
+    },
+    {
+      "t": 1798623089453,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093129.838-520-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 521
+    },
+    {
+      "t": 1798623091178,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093131.178-521-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798623097506,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093137.506-522-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 148
+    },
+    {
+      "t": 1798623100889,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093140.889-523-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 133
+    },
+    {
+      "t": 1798623101055,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093141.055-524-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798623101922,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093141.922-525-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798623103555,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093143.555-526-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 134
+    },
+    {
+      "t": 1798623103722,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093143.722-527-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798623105606,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093145.606-528-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 189
+    },
+    {
+      "t": 1798623105839,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093145.839-529-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798623109172,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093149.172-530-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 780,
+        "difficulty_mode": 1
+      },
+      "ms": 59,
+      "field": {
+        "id": 780,
+        "name": "Hall of Rivals"
+      }
+    },
+    {
+      "t": 1798623109271,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093149.271-531-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 780,
+        "difficulty_mode": 1
+      },
+      "ms": 27,
+      "field": {
+        "id": 780,
+        "name": "Hall of Rivals"
+      }
+    },
+    {
+      "t": 1798623114193,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093154.193-532-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798623116744,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093156.744-533-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 45696,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 49,
+      "field": {
+        "id": 780,
+        "name": "Hall of Rivals"
+      }
+    },
+    {
+      "t": 1798623192384,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093312.384-534-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 205
+    },
+    {
+      "t": 1798623202915,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093322.915-535-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798623238884,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093358.884-536-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 143
+    },
+    {
+      "t": 1798623240117,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093400.117-537-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798623244778,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093404.778-538-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798623248033,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093408.033-539-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 45697,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 58,
+      "field": {
+        "id": 780,
+        "name": "Hall of Rivals"
+      }
+    },
+    {
+      "t": 1798623346214,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093546.214-540-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 187
+    },
+    {
+      "t": 1798623356747,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093556.747-541-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798623366077,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093606.077-542-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 130
+    },
+    {
+      "t": 1798623367272,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093607.272-543-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798623372494,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093612.494-544-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798623375106,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093615.106-545-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 45698,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 54,
+      "field": {
+        "id": 780,
+        "name": "Hall of Rivals"
+      }
+    },
+    {
+      "t": 1798623456283,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093736.283-546-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 201
+    },
+    {
+      "t": 1798623466814,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093746.814-547-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798623477604,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093757.604-548-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 136
+    },
+    {
+      "t": 1798623478821,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093758.821-549-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798623479170,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093759.170-550-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 780,
+        "difficulty_mode": 1
+      },
+      "ms": 64,
+      "field": {
+        "id": 780,
+        "name": "Hall of Rivals"
+      }
+    },
+    {
+      "t": 1798623479270,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093759.270-551-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 780,
+        "difficulty_mode": 1
+      },
+      "ms": 27,
+      "field": {
+        "id": 780,
+        "name": "Hall of Rivals"
+      }
+    },
+    {
+      "t": 1798623541533,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093901.533-552-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798623543908,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-093903.908-553-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 45698,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 53,
+      "field": {
+        "id": 780,
+        "name": "Hall of Rivals"
+      }
+    },
+    {
+      "t": 1798623650227,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094050.227-554-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 208
+    },
+    {
+      "t": 1798623660761,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094100.761-555-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798623667894,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094107.894-556-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 146
+    },
+    {
+      "t": 1798623669105,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094109.105-557-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798623670822,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094110.822-558-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798623670898,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094110.898-559-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798623682981,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094122.981-560-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 172
+    },
+    {
+      "t": 1798623682991,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094123.153-561-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 368
+    },
+    {
+      "t": 1798623685092,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094125.092-562-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798623689453,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094129.453-563-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 141
+    },
+    {
+      "t": 1798623689636,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094129.636-564-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798623692873,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094132.873-565-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798623692938,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261230-094132.938-566-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 11,
+      "routine": true
+    },
+    {
+      "t": 1798623693004,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094133.004-567-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 17
+    },
+    {
+      "t": 1798623693071,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094133.071-568-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798623693122,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094133.122-569-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13
+    },
+    {
+      "t": 1798623694372,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094134.372-570-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798623695616,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-094135.616-571-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 11
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.30-3.03.21AM-debug.log",
+    "bytes": 402248,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 526838,
+    "raw_bytes": 8537018,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261230-092834.550-492-useritem_set_equipment-100000000.json",
+      "20261230-092845.683-493-useritem_set_equipment-100000000.json",
+      "20261230-092851.662-494-useritem_set_equipment-100000000.json",
+      "20261230-093046.147-495-quest_get_quest_schedule-100000000.json",
+      "20261230-093046.214-496-payment_get_products-100000000.json",
+      "20261230-093046.280-497-presentbox_get_list-100000000.json",
+      "20261230-093046.346-498-coop_get_list-100000000.json",
+      "20261230-093046.397-499-info_get_information_list-100000000.json",
+      "20261230-093050.963-500-mission_get_mission-100000000.json",
+      "20261230-093051.368-501-quest_get_event_list-100000000.json",
+      "20261230-093054.397-502-mission_get_mission-100000000.json",
+      "20261230-093055.612-503-mission_get_mission_rewards-100000000.json",
+      "20261230-093057.945-504-mission_get_mission-100000000.json",
+      "20261230-093107.345-505-mission_get_mission-100000000.json",
+      "20261230-093108.780-506-mission_get_mission_rewards-100000000.json",
+      "20261230-093111.130-507-mission_get_mission-100000000.json",
+      "20261230-093111.713-508-mission_get_mission_rewards-100000000.json",
+      "20261230-093113.530-509-mission_get_mission-100000000.json",
+      "20261230-093114.163-510-mission_get_mission_rewards-100000000.json",
+      "20261230-093115.930-511-mission_get_mission-100000000.json",
+      "20261230-093116.680-512-mission_get_mission_rewards-100000000.json",
+      "20261230-093120.047-513-mission_get_mission-100000000.json",
+      "20261230-093126.295-514-quest_get_quest_schedule-100000000.json",
+      "20261230-093126.362-515-payment_get_products-100000000.json",
+      "20261230-093126.429-516-presentbox_get_list-100000000.json",
+      "20261230-093126.495-517-coop_get_list-100000000.json",
+      "20261230-093126.546-518-info_get_information_list-100000000.json",
+      "20261230-093129.446-519-mission_get_mission-100000000.json",
+      "20261230-093129.838-520-quest_get_event_list-100000000.json",
+      "20261230-093131.178-521-mission_get_mission_rewards-100000000.json",
+      "20261230-093137.506-522-quest_world-100000000.json",
+      "20261230-093140.889-523-quest_get_event_list-100000000.json",
+      "20261230-093141.055-524-shop_get_equipment_shop_list-100000000.json",
+      "20261230-093141.922-525-coop_get_list-100000000.json",
+      "20261230-093143.555-526-quest_get_event_list-100000000.json",
+      "20261230-093143.722-527-shop_get_equipment_shop_list-100000000.json",
+      "20261230-093145.606-528-quest_get_event_list-100000000.json",
+      "20261230-093145.839-529-shop_get_equipment_shop_list-100000000.json",
+      "20261230-093149.172-530-quest_field-100000000.json",
+      "20261230-093149.271-531-quest_get_quest_condition-100000000.json",
+      "20261230-093154.193-532-friend_supporters-100000000.json",
+      "20261230-093156.744-533-quest_quest_start-100000000.json",
+      "20261230-093312.384-534-quest_quest_end-100000000.json",
+      "20261230-093322.915-535-util_save_client_data-100000000.json",
+      "20261230-093358.884-536-quest_world-100000000.json",
+      "20261230-093400.117-537-coop_get_list-100000000.json",
+      "20261230-093404.778-538-friend_supporters-100000000.json",
+      "20261230-093408.033-539-quest_quest_start-100000000.json",
+      "20261230-093546.214-540-quest_quest_end-100000000.json",
+      "20261230-093556.747-541-util_save_client_data-100000000.json",
+      "20261230-093606.077-542-quest_world-100000000.json",
+      "20261230-093607.272-543-coop_get_list-100000000.json",
+      "20261230-093612.494-544-friend_supporters-100000000.json",
+      "20261230-093615.106-545-quest_quest_start-100000000.json",
+      "20261230-093736.283-546-quest_quest_end-100000000.json",
+      "20261230-093746.814-547-util_save_client_data-100000000.json",
+      "20261230-093757.604-548-quest_world-100000000.json",
+      "20261230-093758.821-549-coop_get_list-100000000.json",
+      "20261230-093759.170-550-quest_field-100000000.json",
+      "20261230-093759.270-551-quest_get_quest_condition-100000000.json",
+      "20261230-093901.533-552-friend_supporters-100000000.json",
+      "20261230-093903.908-553-quest_quest_start-100000000.json",
+      "20261230-094050.227-554-quest_quest_end-100000000.json",
+      "20261230-094100.761-555-util_save_client_data-100000000.json",
+      "20261230-094107.894-556-quest_world-100000000.json",
+      "20261230-094109.105-557-coop_get_list-100000000.json",
+      "20261230-094110.822-558-shop_get_equipment_shop_list-100000000.json",
+      "20261230-094110.898-559-shop_get_equipment_shop_products-100000000.json",
+      "20261230-094122.981-560-mission_get_mission-100000000.json",
+      "20261230-094123.153-561-quest_get_event_list-100000000.json",
+      "20261230-094125.092-562-mission_get_mission_rewards-100000000.json",
+      "20261230-094129.453-563-quest_get_event_list-100000000.json",
+      "20261230-094129.636-564-shop_get_equipment_shop_list-100000000.json",
+      "20261230-094132.873-565-quest_get_quest_schedule-100000000.json",
+      "20261230-094132.938-566-payment_get_products-100000000.json",
+      "20261230-094133.004-567-presentbox_get_list-100000000.json",
+      "20261230-094133.071-568-coop_get_list-100000000.json",
+      "20261230-094133.122-569-info_get_information_list-100000000.json",
+      "20261230-094134.372-570-info_get_information_list-100000000.json",
+      "20261230-094135.616-571-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "garnet9",
+  "install_id": "06xMzDF9",
+  "report_id": "20261230-094840-6aecfe"
+}
