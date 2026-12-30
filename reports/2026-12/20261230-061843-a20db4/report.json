@@ -1,0 +1,1341 @@
+{
+  "v": 1,
+  "sent_at": 1798611523755,
+  "title": "Bartz's BT weapon animation is misplaced",
+  "description": "When using his BT ability in Pt 14 (Lufenia and Shinryu), each of his weapons float to the left of his hands. This seems to only happen in this stage as far as I've tested.",
+  "expected": "",
+  "steps": "Bartz just needs his BT ability equipped and to use it in either of the two difficulties.",
+  "area": "battle",
+  "problem": "visual",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 1428,
+    "name": "Intersecting Wills: Look to the Sea"
+  },
+  "quest_id": 0,
+  "characters": [
+    {
+      "id": 20,
+      "name": "Bartz Klauser"
+    }
+  ],
+  "moment": {
+    "t": 1798610209127,
+    "kind": "api",
+    "endpoint": "quest_quest_start",
+    "player_id": "100000000",
+    "status": 0,
+    "trace": "20261229-235649.127-1921-quest_quest_start-100000000.json",
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "quest_id": 81085,
+      "party_num": 2,
+      "support_user_id": 0,
+      "difficulty_mode": 1,
+      "use_skip_ticket_id": 0,
+      "instance_id": 0
+    },
+    "ms": 86,
+    "field": {
+      "id": 1428,
+      "name": "Intersecting Wills: Look to the Sea"
+    }
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "BlueDrakon",
+    "rank": 92,
+    "party": [
+      {
+        "id": 20,
+        "name": "Bartz Klauser"
+      },
+      {
+        "id": 72,
+        "name": "Celes Chere"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 9"
+  },
+  "browser": {
+    "name": "Chrome",
+    "version": "159.0.0.0",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "hU279nHf",
+    "tester": "bluefiredrake",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "13th Gen Intel(R) Core(TM) i7-13700F",
+      "cores": 16,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.5"
+    },
+    "server_version": "0.1.5",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.18"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 1439,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 9",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [10.23.48] resource html: no page /resource/html/chara_total_power/chara_total_power.html, answered the placeholder.",
+      "[warn] [10.23.51] resource html: no page /resource/html/chara_total_power/chara_total_power.html, answered the placeholder."
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798610175706,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235615.706-1914-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798610177606,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235617.606-1915-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 203
+    },
+    {
+      "t": 1798610177953,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235617.953-1916-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798610180424,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235620.424-1917-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1428,
+        "difficulty_mode": 1
+      },
+      "ms": 101,
+      "field": {
+        "id": 1428,
+        "name": "Intersecting Wills: Look to the Sea"
+      }
+    },
+    {
+      "t": 1798610180434,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235620.525-1918-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 119
+    },
+    {
+      "t": 1798610180666,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235620.666-1919-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1428,
+        "difficulty_mode": 1
+      },
+      "ms": 47,
+      "field": {
+        "id": 1428,
+        "name": "Intersecting Wills: Look to the Sea"
+      }
+    },
+    {
+      "t": 1798610205890,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235645.890-1920-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1798610209127,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235649.127-1921-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81085,
+        "party_num": 2,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 86,
+      "field": {
+        "id": 1428,
+        "name": "Intersecting Wills: Look to the Sea"
+      }
+    },
+    {
+      "t": 1798610275330,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235755.330-1922-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 31
+    },
+    {
+      "t": 1798610278076,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235758.076-1923-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798610284058,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235804.058-1924-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 186
+    },
+    {
+      "t": 1798610284457,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235804.457-1925-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798610289325,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235809.325-1926-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798610289411,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261229-235809.411-1927-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24,
+      "routine": true
+    },
+    {
+      "t": 1798610289494,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235809.494-1928-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 19
+    },
+    {
+      "t": 1798610289625,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235809.625-1929-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798610294354,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235814.355-1930-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798610295865,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235815.865-1931-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798610296908,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261229-235816.908-1932-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 22
+    },
+    {
+      "t": 1798610723314,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000523.314-1933-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 180
+    },
+    {
+      "t": 1798610725413,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000525.413-1934-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798610728645,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000528.645-1935-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 198
+    },
+    {
+      "t": 1798610728991,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000528.991-1936-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798610731430,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000531.430-1937-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1428,
+        "difficulty_mode": 1
+      },
+      "ms": 104,
+      "field": {
+        "id": 1428,
+        "name": "Intersecting Wills: Look to the Sea"
+      }
+    },
+    {
+      "t": 1798610731667,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000531.667-1938-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1428,
+        "difficulty_mode": 1
+      },
+      "ms": 43,
+      "field": {
+        "id": 1428,
+        "name": "Intersecting Wills: Look to the Sea"
+      }
+    },
+    {
+      "t": 1798610741274,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000541.274-1939-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798610744874,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000544.874-1940-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 2,
+        "current_six_party_num": 0
+      },
+      "ms": 35
+    },
+    {
+      "t": 1798610889995,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000809.995-1941-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 20,
+        "ins_weapon_id": 100002462,
+        "ins_guard_id": 100002712,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 33
+    },
+    {
+      "t": 1798610895191,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000815.191-1942-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 20,
+        "ins_weapon_id": 100002462,
+        "ins_guard_id": 100002712,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798610900605,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000820.606-1943-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 20,
+        "ins_weapon_id": 100002462,
+        "ins_guard_id": 100002712,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798610902632,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000822.632-1944-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798610905485,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000825.485-1945-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81085,
+        "party_num": 2,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 88,
+      "field": {
+        "id": 1428,
+        "name": "Intersecting Wills: Look to the Sea"
+      }
+    },
+    {
+      "t": 1798610923479,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000843.480-1946-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 33
+    },
+    {
+      "t": 1798610926133,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000846.133-1947-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798610945461,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000905.461-1948-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 2,
+        "current_six_party_num": 0
+      },
+      "ms": 39
+    },
+    {
+      "t": 1798610946277,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000906.277-1949-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798610948390,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000908.391-1950-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81085,
+        "party_num": 2,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 110,
+      "field": {
+        "id": 1428,
+        "name": "Intersecting Wills: Look to the Sea"
+      }
+    },
+    {
+      "t": 1798610978755,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000938.755-1951-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798610981430,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000941.430-1952-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798610990072,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000950.072-1953-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 20,
+        "ins_weapon_id": 100003424,
+        "ins_guard_id": 100002712,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 43
+    },
+    {
+      "t": 1798610993237,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000953.237-1954-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 20,
+        "ins_weapon_id": 100003424,
+        "ins_guard_id": 100002712,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798610996630,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-000956.630-1955-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 20,
+        "ins_weapon_id": 100003424,
+        "ins_guard_id": 100002712,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798611016545,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001016.546-1956-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 20,
+        "ins_weapon_id": 100003424,
+        "ins_guard_id": 100002712,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 43
+    },
+    {
+      "t": 1798611018698,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001018.698-1957-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1798611020691,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001020.692-1958-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 81085,
+        "party_num": 2,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 84,
+      "field": {
+        "id": 1428,
+        "name": "Intersecting Wills: Look to the Sea"
+      }
+    },
+    {
+      "t": 1798611271614,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001431.614-1959-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798611274248,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001434.248-1960-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 175
+    },
+    {
+      "t": 1798611274340,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001434.423-1961-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 110
+    },
+    {
+      "t": 1798611274558,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001434.558-1962-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1428,
+        "difficulty_mode": 1
+      },
+      "ms": 102,
+      "field": {
+        "id": 1428,
+        "name": "Intersecting Wills: Look to the Sea"
+      }
+    },
+    {
+      "t": 1798611274752,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001434.752-1963-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1428,
+        "difficulty_mode": 1
+      },
+      "ms": 58,
+      "field": {
+        "id": 1428,
+        "name": "Intersecting Wills: Look to the Sea"
+      }
+    },
+    {
+      "t": 1798611280327,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001440.327-1964-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 193
+    },
+    {
+      "t": 1798611280580,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001440.580-1965-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798611289541,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001449.541-1966-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 184
+    },
+    {
+      "t": 1798611290042,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001450.042-1967-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798611290275,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001450.275-1968-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798611300391,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001500.391-1969-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 195
+    },
+    {
+      "t": 1798611300818,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001500.818-1970-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798611308586,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001508.586-1971-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798611308652,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001508.652-1972-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1745,
+        "difficulty_mode": 1
+      },
+      "ms": 104,
+      "field": {
+        "id": 1745,
+        "name": "Six-Warrior Quests"
+      }
+    },
+    {
+      "t": 1798611308801,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001508.801-1973-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1745,
+        "difficulty_mode": 1
+      },
+      "ms": 40,
+      "field": {
+        "id": 1745,
+        "name": "Six-Warrior Quests"
+      }
+    },
+    {
+      "t": 1798611313916,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001513.916-1974-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 105
+    },
+    {
+      "t": 1798611321965,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001521.965-1975-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798611322266,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001522.266-1976-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 188
+    },
+    {
+      "t": 1798611322617,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001522.617-1977-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798611324456,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001524.456-1978-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 261
+    },
+    {
+      "t": 1798611324860,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001524.860-1979-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798611326697,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001526.697-1980-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 901,
+        "difficulty_mode": 1
+      },
+      "ms": 103,
+      "field": {
+        "id": 901,
+        "name": "Abyss: Normalis"
+      }
+    },
+    {
+      "t": 1798611326857,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001526.857-1981-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 901,
+        "difficulty_mode": 1
+      },
+      "ms": 48,
+      "field": {
+        "id": 901,
+        "name": "Abyss: Normalis"
+      }
+    },
+    {
+      "t": 1798611334005,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001534.005-1982-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 263
+    },
+    {
+      "t": 1798611334478,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001534.478-1983-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798611335882,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001535.882-1984-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 181
+    },
+    {
+      "t": 1798611336220,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001536.220-1985-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798611337275,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001537.275-1986-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798611339415,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001539.415-1987-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 621,
+        "difficulty_mode": 1
+      },
+      "ms": 87,
+      "field": {
+        "id": 621,
+        "name": "Dimensions' End: Order"
+      }
+    },
+    {
+      "t": 1798611339701,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001539.701-1988-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 621,
+        "difficulty_mode": 1
+      },
+      "ms": 46,
+      "field": {
+        "id": 621,
+        "name": "Dimensions' End: Order"
+      }
+    },
+    {
+      "t": 1798611347188,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001547.188-1989-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 185
+    },
+    {
+      "t": 1798611347493,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001547.493-1990-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798611353297,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001553.297-1991-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798611353866,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001553.866-1992-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 184
+    },
+    {
+      "t": 1798611354265,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-001554.265-1993-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg",
+    "screenshot-2.jpg",
+    "screenshot-3.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.29-8.45.39PM-debug.log",
+    "bytes": 426159,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 464417,
+    "raw_bytes": 4987375,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261229-235615.706-1914-shop_get_equipment_shop_list-100000000.json",
+      "20261229-235617.606-1915-quest_get_event_list-100000000.json",
+      "20261229-235617.953-1916-shop_get_equipment_shop_list-100000000.json",
+      "20261229-235620.424-1917-quest_field-100000000.json",
+      "20261229-235620.525-1918-coop_get_list-100000000.json",
+      "20261229-235620.666-1919-quest_get_quest_condition-100000000.json",
+      "20261229-235645.890-1920-friend_supporters-100000000.json",
+      "20261229-235649.127-1921-quest_quest_start-100000000.json",
+      "20261229-235755.330-1922-quest_quest_continue-100000000.json",
+      "20261229-235758.076-1923-coop_get_list-100000000.json",
+      "20261229-235804.058-1924-quest_get_event_list-100000000.json",
+      "20261229-235804.457-1925-shop_get_equipment_shop_list-100000000.json",
+      "20261229-235809.325-1926-quest_get_quest_schedule-100000000.json",
+      "20261229-235809.411-1927-payment_get_products-100000000.json",
+      "20261229-235809.494-1928-presentbox_get_list-100000000.json",
+      "20261229-235809.625-1929-info_get_information_list-100000000.json",
+      "20261229-235814.355-1930-coop_get_list-100000000.json",
+      "20261229-235815.865-1931-info_get_information_list-100000000.json",
+      "20261229-235816.908-1932-info_get_information_detail-100000000.json",
+      "20261230-000523.314-1933-quest_world-100000000.json",
+      "20261230-000525.413-1934-coop_get_list-100000000.json",
+      "20261230-000528.645-1935-quest_get_event_list-100000000.json",
+      "20261230-000528.991-1936-shop_get_equipment_shop_list-100000000.json",
+      "20261230-000531.430-1937-quest_field-100000000.json",
+      "20261230-000531.667-1938-quest_get_quest_condition-100000000.json",
+      "20261230-000541.274-1939-coop_get_list-100000000.json",
+      "20261230-000544.874-1940-user_set_party_info-100000000.json",
+      "20261230-000809.995-1941-useritem_set_equipment-100000000.json",
+      "20261230-000815.191-1942-useritem_set_equipment-100000000.json",
+      "20261230-000820.606-1943-useritem_set_equipment-100000000.json",
+      "20261230-000822.632-1944-friend_supporters-100000000.json",
+      "20261230-000825.485-1945-quest_quest_start-100000000.json",
+      "20261230-000843.480-1946-quest_quest_continue-100000000.json",
+      "20261230-000846.133-1947-coop_get_list-100000000.json",
+      "20261230-000905.461-1948-user_set_party_info-100000000.json",
+      "20261230-000906.277-1949-friend_supporters-100000000.json",
+      "20261230-000908.391-1950-quest_quest_start-100000000.json",
+      "20261230-000938.755-1951-quest_quest_continue-100000000.json",
+      "20261230-000941.430-1952-coop_get_list-100000000.json",
+      "20261230-000950.072-1953-useritem_set_equipment-100000000.json",
+      "20261230-000953.237-1954-useritem_set_equipment-100000000.json",
+      "20261230-000956.630-1955-useritem_set_equipment-100000000.json",
+      "20261230-001016.546-1956-useritem_set_equipment-100000000.json",
+      "20261230-001018.698-1957-friend_supporters-100000000.json",
+      "20261230-001020.692-1958-quest_quest_start-100000000.json",
+      "20261230-001431.614-1959-quest_quest_continue-100000000.json",
+      "20261230-001434.248-1960-quest_world-100000000.json",
+      "20261230-001434.423-1961-coop_get_list-100000000.json",
+      "20261230-001434.558-1962-quest_field-100000000.json",
+      "20261230-001434.752-1963-quest_get_quest_condition-100000000.json",
+      "20261230-001440.327-1964-quest_get_event_list-100000000.json",
+      "20261230-001440.580-1965-shop_get_equipment_shop_list-100000000.json",
+      "20261230-001449.541-1966-quest_get_event_list-100000000.json",
+      "20261230-001450.042-1967-shop_get_equipment_shop_list-100000000.json",
+      "20261230-001450.275-1968-coop_get_list-100000000.json",
+      "20261230-001500.391-1969-quest_get_event_list-100000000.json",
+      "20261230-001500.818-1970-shop_get_equipment_shop_list-100000000.json",
+      "20261230-001508.586-1971-util_save_client_data-100000000.json",
+      "20261230-001508.652-1972-quest_field-100000000.json",
+      "20261230-001508.801-1973-quest_get_quest_condition-100000000.json",
+      "20261230-001513.916-1974-mission_get_mission-100000000.json",
+      "20261230-001521.965-1975-coop_get_list-100000000.json",
+      "20261230-001522.266-1976-quest_get_event_list-100000000.json",
+      "20261230-001522.617-1977-shop_get_equipment_shop_list-100000000.json",
+      "20261230-001524.456-1978-quest_get_event_list-100000000.json",
+      "20261230-001524.860-1979-shop_get_equipment_shop_list-100000000.json",
+      "20261230-001526.697-1980-quest_field-100000000.json",
+      "20261230-001526.857-1981-quest_get_quest_condition-100000000.json",
+      "20261230-001534.005-1982-quest_get_event_list-100000000.json",
+      "20261230-001534.478-1983-shop_get_equipment_shop_list-100000000.json",
+      "20261230-001535.882-1984-quest_get_event_list-100000000.json",
+      "20261230-001536.220-1985-shop_get_equipment_shop_list-100000000.json",
+      "20261230-001537.275-1986-coop_get_list-100000000.json",
+      "20261230-001539.415-1987-quest_field-100000000.json",
+      "20261230-001539.701-1988-quest_get_quest_condition-100000000.json",
+      "20261230-001547.188-1989-quest_get_event_list-100000000.json",
+      "20261230-001547.493-1990-shop_get_equipment_shop_list-100000000.json",
+      "20261230-001553.297-1991-coop_get_list-100000000.json",
+      "20261230-001553.866-1992-quest_get_event_list-100000000.json",
+      "20261230-001554.265-1993-shop_get_equipment_shop_list-100000000.json"
+    ]
+  },
+  "reported_by": "bluefiredrake",
+  "install_id": "hU279nHf",
+  "report_id": "20261230-061843-a20db4"
+}
