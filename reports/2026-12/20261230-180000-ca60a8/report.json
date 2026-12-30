@@ -1,0 +1,1272 @@
+{
+  "v": 1,
+  "sent_at": 1798653598366,
+  "title": "Animation error",
+  "description": "Using this party: Angeal, Selphie, Keiss, When killing Azure Behemoth in A Thin, Icy Smile PT.14 Shinryu, inside Angeal BT phase, it triggers Keiss BT follow up before Azure Behemoth dying animation ends",
+  "expected": "",
+  "steps": "",
+  "area": "battle",
+  "problem": "visual",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 2029,
+    "name": "Crystal Quests"
+  },
+  "quest_id": 0,
+  "characters": [
+    {
+      "id": 126,
+      "name": "Angeal Hewley"
+    },
+    {
+      "id": 87,
+      "name": "Selphie Tilmitt"
+    },
+    {
+      "id": 141,
+      "name": "Keiss"
+    }
+  ],
+  "moment": null,
+  "player": {
+    "player_id": "100000001",
+    "nickname": "Yametee-oniichan",
+    "rank": 82,
+    "party": [
+      {
+        "id": 126,
+        "name": "Angeal Hewley"
+      },
+      {
+        "id": 43,
+        "name": "Eiko Carol"
+      },
+      {
+        "id": 8,
+        "name": "Hope Estheim"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 9"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "GdkLSdJI",
+    "tester": "peebuss",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home Single Language",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz",
+      "cores": 8,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.5"
+    },
+    "server_version": "0.1.5",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.18"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 420,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 9",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798650833893,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141353.893-606-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798650840333,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141400.333-607-quest_field-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2124,
+        "difficulty_mode": 1
+      },
+      "ms": 69,
+      "field": {
+        "id": 2124,
+        "name": "Ogres Parade the Night"
+      }
+    },
+    {
+      "t": 1798650840511,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141400.511-608-quest_get_quest_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2124,
+        "difficulty_mode": 1
+      },
+      "ms": 33,
+      "field": {
+        "id": 2124,
+        "name": "Ogres Parade the Night"
+      }
+    },
+    {
+      "t": 1798650920761,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141520.761-609-user_set_party_info-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798650921857,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141521.858-610-friend_supporters-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1798650930297,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141530.297-611-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54103,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 72,
+      "field": {
+        "id": 2124,
+        "name": "Ogres Parade the Night"
+      }
+    },
+    {
+      "t": 1798650962453,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141602.453-612-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 255
+    },
+    {
+      "t": 1798650984452,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141624.452-613-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 146
+    },
+    {
+      "t": 1798650986401,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141626.401-614-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798650991535,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141631.535-615-friend_supporters-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1798650994112,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141634.112-616-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54104,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 69,
+      "field": {
+        "id": 2124,
+        "name": "Ogres Parade the Night"
+      }
+    },
+    {
+      "t": 1798651055858,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141735.859-617-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 222
+    },
+    {
+      "t": 1798651077152,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141757.152-618-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 180
+    },
+    {
+      "t": 1798651079210,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141759.210-619-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798651097329,
+      "kind": "api",
+      "endpoint": "quest_battle_info",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141817.329-620-quest_battle_info-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54106,
+        "difficulty_mode": 1
+      },
+      "ms": 61,
+      "field": {
+        "id": 2124,
+        "name": "Ogres Parade the Night"
+      }
+    },
+    {
+      "t": 1798651099520,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141819.520-621-friend_supporters-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1798651103371,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-141823.371-622-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54106,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 70,
+      "field": {
+        "id": 2124,
+        "name": "Ogres Parade the Night"
+      }
+    },
+    {
+      "t": 1798651236362,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-142036.362-623-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 230
+    },
+    {
+      "t": 1798651256692,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-142056.692-624-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 212
+    },
+    {
+      "t": 1798651258730,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-142058.730-625-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798651259093,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-142059.093-626-quest_field-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2124,
+        "difficulty_mode": 1
+      },
+      "ms": 87,
+      "field": {
+        "id": 2124,
+        "name": "Ogres Parade the Night"
+      }
+    },
+    {
+      "t": 1798651259251,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-142059.251-627-quest_get_quest_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2124,
+        "difficulty_mode": 1
+      },
+      "ms": 33,
+      "field": {
+        "id": 2124,
+        "name": "Ogres Parade the Night"
+      }
+    },
+    {
+      "t": 1798651409957,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-142329.957-628-friend_supporters-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 65
+    },
+    {
+      "t": 1798651410716,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-142330.716-629-user_set_party_info-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 0
+      },
+      "ms": 29
+    },
+    {
+      "t": 1798651414247,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-142334.247-630-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54108,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 72,
+      "field": {
+        "id": 2124,
+        "name": "Ogres Parade the Night"
+      }
+    },
+    {
+      "t": 1798652266989,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-143746.989-631-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 270
+    },
+    {
+      "t": 1798652289690,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-143809.690-632-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 143
+    },
+    {
+      "t": 1798652292063,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-143812.063-633-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798652292452,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-143812.452-634-quest_field-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2124,
+        "difficulty_mode": 1
+      },
+      "ms": 79,
+      "field": {
+        "id": 2124,
+        "name": "Ogres Parade the Night"
+      }
+    },
+    {
+      "t": 1798652292685,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-143812.685-635-quest_get_quest_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2124,
+        "difficulty_mode": 1
+      },
+      "ms": 36,
+      "field": {
+        "id": 2124,
+        "name": "Ogres Parade the Night"
+      }
+    },
+    {
+      "t": 1798652316025,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-143836.025-636-quest_get_event_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 190
+    },
+    {
+      "t": 1798652316039,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-143836.215-637-mission_get_mission-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 868
+    },
+    {
+      "t": 1798652320230,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-143840.231-638-mission_get_mission_rewards-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 58
+    },
+    {
+      "t": 1798652352324,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-143912.324-639-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798652352501,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-143912.501-640-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 76
+    },
+    {
+      "t": 1798652385671,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-143945.672-641-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798653025563,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145025.564-642-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 1678,
+        "eqsi_id": 1700170,
+        "count": 1
+      },
+      "ms": 62
+    },
+    {
+      "t": 1798653027889,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145027.889-643-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798653027965,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145027.965-644-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 75
+    },
+    {
+      "t": 1798653041025,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145041.026-645-useritem_set_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 87,
+        "ins_weapon_id": 100003779,
+        "ins_guard_id": 100003839,
+        "ins_skin_id": 100004990,
+        "favorite_num": 0,
+        "weapon_skin_id": 5433,
+        "decoration_skin_id": -1
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798653128736,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145208.736-646-master_get_master-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798653128987,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145208.987-647-master_get_master-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798653129105,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145209.105-648-master_check_update_cdn-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798653136720,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145216.720-649-util_user_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 74
+    },
+    {
+      "t": 1798653136888,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145216.888-650-useritem_get_equipment-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798653137078,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145217.078-651-useritem_get_consume_item-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798653137159,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145217.159-652-useritem_get_summon_beast-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798653137257,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145217.257-653-useritem_get_passive_ability-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798653137395,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145217.395-654-useritem_get_character-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798653137910,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145217.910-655-user_get_party_info-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798653138017,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145218.017-656-util_load_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798653138144,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145218.144-657-useritem_get_stamp-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798653138363,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145218.363-658-useritem_get_saying-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798653138567,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145218.567-659-useritem_get_status_icon-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798653138636,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145218.636-660-quest_field-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 86,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798653138817,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145218.817-661-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 222
+    },
+    {
+      "t": 1798653139225,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145219.225-662-mission_get_mission-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 222
+    },
+    {
+      "t": 1798653140199,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145220.199-663-login_login_check-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798653141050,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145221.050-664-user_get_summonboard_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 32
+    },
+    {
+      "t": 1798653142515,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145222.515-665-quest_get_quest_schedule-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798653142608,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261230-145222.608-666-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17,
+      "routine": true
+    },
+    {
+      "t": 1798653142708,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145222.708-667-presentbox_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798653142783,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145222.783-668-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798653142835,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145222.836-669-info_get_information_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798653148397,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145228.397-670-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 134
+    },
+    {
+      "t": 1798653154670,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145234.671-671-quest_get_event_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 156
+    },
+    {
+      "t": 1798653155421,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145235.421-672-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798653157078,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145237.078-673-quest_field-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 75,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798653157255,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145237.255-674-quest_get_quest_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029,
+        "difficulty_mode": 1
+      },
+      "ms": 35,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798653157894,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145237.894-675-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798653161784,
+      "kind": "api",
+      "endpoint": "quest_quest_change_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145241.784-676-quest_quest_change_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2029
+      },
+      "ms": 71,
+      "field": {
+        "id": 2029,
+        "name": "Crystal Quests"
+      }
+    },
+    {
+      "t": 1798653189843,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145309.843-677-quest_get_event_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 171
+    },
+    {
+      "t": 1798653190507,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145310.508-678-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798653195067,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145315.067-679-quest_get_quest_schedule-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798653195169,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20261230-145315.169-680-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17,
+      "routine": true
+    },
+    {
+      "t": 1798653195260,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145315.261-681-presentbox_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 20
+    },
+    {
+      "t": 1798653195359,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145315.359-682-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798653195415,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145315.415-683-info_get_information_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798653196610,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145316.610-684-info_get_information_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798653203612,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20261230-145323.612-685-info_get_information_detail-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 17
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.30-8.00.24AM-debug.log",
+    "bytes": 272468,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 464271,
+    "raw_bytes": 8222294,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261230-141353.893-606-shop_get_equipment_shop_list-100000001.json",
+      "20261230-141400.333-607-quest_field-100000001.json",
+      "20261230-141400.511-608-quest_get_quest_condition-100000001.json",
+      "20261230-141520.761-609-user_set_party_info-100000001.json",
+      "20261230-141521.858-610-friend_supporters-100000001.json",
+      "20261230-141530.297-611-quest_quest_start-100000001.json",
+      "20261230-141602.453-612-quest_quest_end-100000001.json",
+      "20261230-141624.452-613-quest_world-100000001.json",
+      "20261230-141626.401-614-coop_get_list-100000001.json",
+      "20261230-141631.535-615-friend_supporters-100000001.json",
+      "20261230-141634.112-616-quest_quest_start-100000001.json",
+      "20261230-141735.859-617-quest_quest_end-100000001.json",
+      "20261230-141757.152-618-quest_world-100000001.json",
+      "20261230-141759.210-619-coop_get_list-100000001.json",
+      "20261230-141817.329-620-quest_battle_info-100000001.json",
+      "20261230-141819.520-621-friend_supporters-100000001.json",
+      "20261230-141823.371-622-quest_quest_start-100000001.json",
+      "20261230-142036.362-623-quest_quest_end-100000001.json",
+      "20261230-142056.692-624-quest_world-100000001.json",
+      "20261230-142058.730-625-coop_get_list-100000001.json",
+      "20261230-142059.093-626-quest_field-100000001.json",
+      "20261230-142059.251-627-quest_get_quest_condition-100000001.json",
+      "20261230-142329.957-628-friend_supporters-100000001.json",
+      "20261230-142330.716-629-user_set_party_info-100000001.json",
+      "20261230-142334.247-630-quest_quest_start-100000001.json",
+      "20261230-143746.989-631-quest_quest_end-100000001.json",
+      "20261230-143809.690-632-quest_world-100000001.json",
+      "20261230-143812.063-633-coop_get_list-100000001.json",
+      "20261230-143812.452-634-quest_field-100000001.json",
+      "20261230-143812.685-635-quest_get_quest_condition-100000001.json",
+      "20261230-143836.025-636-quest_get_event_list-100000001.json",
+      "20261230-143836.215-637-mission_get_mission-100000001.json",
+      "20261230-143840.231-638-mission_get_mission_rewards-100000001.json",
+      "20261230-143912.324-639-shop_get_equipment_shop_list-100000001.json",
+      "20261230-143912.501-640-shop_get_equipment_shop_products-100000001.json",
+      "20261230-143945.672-641-shop_get_equipment_shop_products-100000001.json",
+      "20261230-145025.564-642-shop_purchase_equipment_shop_product-100000001.json",
+      "20261230-145027.889-643-shop_get_equipment_shop_list-100000001.json",
+      "20261230-145027.965-644-shop_get_equipment_shop_products-100000001.json",
+      "20261230-145041.026-645-useritem_set_equipment-100000001.json",
+      "20261230-145208.736-646-master_get_master-100000001.json",
+      "20261230-145208.987-647-master_get_master-100000001.json",
+      "20261230-145209.105-648-master_check_update_cdn-100000001.json",
+      "20261230-145216.720-649-util_user_data-100000001.json",
+      "20261230-145216.888-650-useritem_get_equipment-100000001.json",
+      "20261230-145217.078-651-useritem_get_consume_item-100000001.json",
+      "20261230-145217.159-652-useritem_get_summon_beast-100000001.json",
+      "20261230-145217.257-653-useritem_get_passive_ability-100000001.json",
+      "20261230-145217.395-654-useritem_get_character-100000001.json",
+      "20261230-145217.910-655-user_get_party_info-100000001.json",
+      "20261230-145218.017-656-util_load_client_data-100000001.json",
+      "20261230-145218.144-657-useritem_get_stamp-100000001.json",
+      "20261230-145218.363-658-useritem_get_saying-100000001.json",
+      "20261230-145218.567-659-useritem_get_status_icon-100000001.json",
+      "20261230-145218.636-660-quest_field-100000001.json",
+      "20261230-145218.817-661-quest_world-100000001.json",
+      "20261230-145219.225-662-mission_get_mission-100000001.json",
+      "20261230-145220.199-663-login_login_check-100000001.json",
+      "20261230-145221.050-664-user_get_summonboard_condition-100000001.json",
+      "20261230-145222.515-665-quest_get_quest_schedule-100000001.json",
+      "20261230-145222.608-666-payment_get_products-100000001.json",
+      "20261230-145222.708-667-presentbox_get_list-100000001.json",
+      "20261230-145222.783-668-coop_get_list-100000001.json",
+      "20261230-145222.836-669-info_get_information_list-100000001.json",
+      "20261230-145228.397-670-quest_world-100000001.json",
+      "20261230-145234.671-671-quest_get_event_list-100000001.json",
+      "20261230-145235.421-672-shop_get_equipment_shop_list-100000001.json",
+      "20261230-145237.078-673-quest_field-100000001.json",
+      "20261230-145237.255-674-quest_get_quest_condition-100000001.json",
+      "20261230-145237.894-675-coop_get_list-100000001.json",
+      "20261230-145241.784-676-quest_quest_change_list-100000001.json",
+      "20261230-145309.843-677-quest_get_event_list-100000001.json",
+      "20261230-145310.508-678-shop_get_equipment_shop_list-100000001.json",
+      "20261230-145315.067-679-quest_get_quest_schedule-100000001.json",
+      "20261230-145315.169-680-payment_get_products-100000001.json",
+      "20261230-145315.261-681-presentbox_get_list-100000001.json",
+      "20261230-145315.359-682-coop_get_list-100000001.json",
+      "20261230-145315.415-683-info_get_information_list-100000001.json",
+      "20261230-145316.610-684-info_get_information_list-100000001.json",
+      "20261230-145323.612-685-info_get_information_detail-100000001.json"
+    ]
+  },
+  "reported_by": "peebuss",
+  "install_id": "GdkLSdJI",
+  "report_id": "20261230-180000-ca60a8"
+}
