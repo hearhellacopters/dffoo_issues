@@ -1,0 +1,1201 @@
+{
+  "v": 1,
+  "sent_at": 1798753410009,
+  "title": "Crash in magic pot event (Game data has been updated)",
+  "description": "Error message when attempting the second quest in the challenge(?) from magic pots event.\nGame data has been updated.\nYou will be returned to the title screen.\n0000000000000003\ned60834d26390d65\n414a73fad238cc3c\n0000000000000000\n0000000000000000",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "error_dialog",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 2035,
+    "name": "Challenge(?) from Magic Pots"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1798752861808,
+    "kind": "api",
+    "endpoint": "coop_get_list",
+    "player_id": "100000012",
+    "status": 0,
+    "trace": "20261231-153421.808-2054-coop_get_list-100000012.json",
+    "device_type": 2,
+    "ver": 1035001,
+    "ms": 18
+  },
+  "player": {
+    "player_id": "100000012",
+    "nickname": "Allerious",
+    "rank": 24,
+    "party": [
+      {
+        "id": 68,
+        "name": "Garnet Til Alexandros XVII"
+      },
+      {
+        "id": 107,
+        "name": "Amarant Coral"
+      },
+      {
+        "id": 112,
+        "name": "Vayne Carudas Solidor"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 10"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "110.0.5481.154",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "8k5D5Km0",
+    "tester": "allerious",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "11th Gen Intel(R) Core(TM) i5-11600KF @ 3.90GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.6"
+    },
+    "server_version": "0.1.6",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.19"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 331,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 10",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 9",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798752444555,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152724.555-2001-useritem_get_saying-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798752444622,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152724.622-2002-useritem_get_status_icon-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798752444689,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152724.689-2003-quest_field-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 86,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798752444838,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152724.838-2004-quest_world-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 119
+    },
+    {
+      "t": 1798752445022,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152725.022-2005-mission_get_mission-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 150
+    },
+    {
+      "t": 1798752445571,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152725.571-2006-login_login_check-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798752447142,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152727.142-2007-quest_get_quest_schedule-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798752447209,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000012",
+      "status": 2210,
+      "trace": "20261231-152727.209-2008-payment_get_products-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13,
+      "routine": true
+    },
+    {
+      "t": 1798752447275,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152727.275-2009-presentbox_get_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 16
+    },
+    {
+      "t": 1798752447342,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152727.342-2010-coop_get_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798752447392,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152727.393-2011-info_get_information_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798752449897,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152729.897-2012-quest_world-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 157
+    },
+    {
+      "t": 1798752452530,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152732.530-2013-quest_get_event_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 176
+    },
+    {
+      "t": 1798752452760,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152732.760-2014-shop_get_equipment_shop_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798752455734,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152735.734-2015-quest_get_field_reward-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 2035
+      },
+      "ms": 33
+    },
+    {
+      "t": 1798752458031,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152738.031-2016-quest_field-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2035,
+        "difficulty_mode": 1
+      },
+      "ms": 48,
+      "field": {
+        "id": 2035,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1798752458114,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152738.114-2017-quest_get_quest_condition-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2035,
+        "difficulty_mode": 1
+      },
+      "ms": 28,
+      "field": {
+        "id": 2035,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1798752462813,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152742.813-2018-coop_get_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798752475728,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-152755.728-2019-quest_quest_start-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 79186,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 51,
+      "field": {
+        "id": 2035,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1798752810363,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153330.363-2020-quest_quest_end-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 173
+    },
+    {
+      "t": 1798752814878,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153334.878-2021-util_save_client_data-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798752824342,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153344.343-2022-quest_world-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 161
+    },
+    {
+      "t": 1798752825784,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153345.784-2023-coop_get_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798752826150,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153346.151-2024-quest_field-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2035,
+        "difficulty_mode": 1
+      },
+      "ms": 58,
+      "field": {
+        "id": 2035,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1798752826250,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153346.250-2025-quest_get_quest_condition-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2035,
+        "difficulty_mode": 1
+      },
+      "ms": 25,
+      "field": {
+        "id": 2035,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1798752840453,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153400.453-2026-master_get_master-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13
+    },
+    {
+      "t": 1798752840703,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153400.703-2027-master_get_master-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798752840773,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153400.773-2028-master_check_update_cdn-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798752843250,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153403.250-2029-util_user_data-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798752843342,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153403.342-2030-useritem_get_equipment-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798752843426,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153403.426-2031-useritem_get_consume_item-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798752843492,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153403.492-2032-useritem_get_summon_beast-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798752843559,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153403.559-2033-useritem_get_passive_ability-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798752843641,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153403.641-2034-useritem_get_character-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798752843976,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153403.976-2035-user_get_party_info-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798752844043,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153404.043-2036-util_load_client_data-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798752844110,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153404.110-2037-useritem_get_stamp-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798752844176,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153404.176-2038-useritem_get_saying-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798752844243,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153404.243-2039-useritem_get_status_icon-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798752844309,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153404.310-2040-quest_field-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 59,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798752844426,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153404.427-2041-quest_world-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 148
+    },
+    {
+      "t": 1798752844663,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153404.663-2042-mission_get_mission-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 159
+    },
+    {
+      "t": 1798752845181,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153405.181-2043-login_login_check-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798752846710,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153406.710-2044-quest_get_quest_schedule-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798752846775,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000012",
+      "status": 2210,
+      "trace": "20261231-153406.775-2045-payment_get_products-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13,
+      "routine": true
+    },
+    {
+      "t": 1798752846842,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153406.842-2046-presentbox_get_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 15
+    },
+    {
+      "t": 1798752846908,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153406.909-2047-coop_get_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798752846959,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153406.959-2048-info_get_information_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798752849322,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153409.322-2049-quest_world-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 107
+    },
+    {
+      "t": 1798752851893,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153411.893-2050-quest_get_event_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 122
+    },
+    {
+      "t": 1798752852073,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153412.074-2051-shop_get_equipment_shop_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798752854329,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153414.329-2052-quest_field-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2035,
+        "difficulty_mode": 1
+      },
+      "ms": 58,
+      "field": {
+        "id": 2035,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1798752854413,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153414.413-2053-quest_get_quest_condition-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2035,
+        "difficulty_mode": 1
+      },
+      "ms": 22,
+      "field": {
+        "id": 2035,
+        "name": "Challenge(?) from Magic Pots"
+      }
+    },
+    {
+      "t": 1798752861808,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153421.808-2054-coop_get_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798752917988,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153517.988-2055-master_get_master-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798752918239,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153518.239-2056-master_get_master-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798752918306,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153518.306-2057-master_check_update_cdn-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798752920459,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153520.459-2058-util_user_data-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1798752920559,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153520.559-2059-useritem_get_equipment-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798752920626,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153520.626-2060-useritem_get_consume_item-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798752920692,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153520.692-2061-useritem_get_summon_beast-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798752920759,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153520.759-2062-useritem_get_passive_ability-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798752920826,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153520.826-2063-useritem_get_character-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798752921110,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153521.110-2064-user_get_party_info-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798752921177,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153521.177-2065-util_load_client_data-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798752921245,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153521.245-2066-useritem_get_stamp-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798752921337,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153521.337-2067-useritem_get_saying-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798752921404,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153521.404-2068-useritem_get_status_icon-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798752921471,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153521.471-2069-quest_field-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 62,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798752921587,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153521.587-2070-quest_world-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 181
+    },
+    {
+      "t": 1798752921821,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153521.821-2071-mission_get_mission-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 149
+    },
+    {
+      "t": 1798752922302,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153522.302-2072-login_login_check-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798752923840,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153523.841-2073-quest_get_quest_schedule-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798752923907,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000012",
+      "status": 2210,
+      "trace": "20261231-153523.907-2074-payment_get_products-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 13,
+      "routine": true
+    },
+    {
+      "t": 1798752923973,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153523.973-2075-presentbox_get_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 15
+    },
+    {
+      "t": 1798752924040,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153524.040-2076-coop_get_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798752924090,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153524.090-2077-info_get_information_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798752929579,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153529.579-2078-info_get_information_list-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14
+    },
+    {
+      "t": 1798752930943,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153530.943-2079-info_get_information_detail-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 16
+    },
+    {
+      "t": 1798752951171,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000012",
+      "status": 0,
+      "trace": "20261231-153551.171-2080-info_get_information_detail-100000012.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 15
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.31-10.12.26AM-debug.log",
+    "bytes": 778062,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 390520,
+    "raw_bytes": 6939467,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261231-152724.555-2001-useritem_get_saying-100000012.json",
+      "20261231-152724.622-2002-useritem_get_status_icon-100000012.json",
+      "20261231-152724.689-2003-quest_field-100000012.json",
+      "20261231-152724.838-2004-quest_world-100000012.json",
+      "20261231-152725.022-2005-mission_get_mission-100000012.json",
+      "20261231-152725.571-2006-login_login_check-100000012.json",
+      "20261231-152727.142-2007-quest_get_quest_schedule-100000012.json",
+      "20261231-152727.209-2008-payment_get_products-100000012.json",
+      "20261231-152727.275-2009-presentbox_get_list-100000012.json",
+      "20261231-152727.342-2010-coop_get_list-100000012.json",
+      "20261231-152727.393-2011-info_get_information_list-100000012.json",
+      "20261231-152729.897-2012-quest_world-100000012.json",
+      "20261231-152732.530-2013-quest_get_event_list-100000012.json",
+      "20261231-152732.760-2014-shop_get_equipment_shop_list-100000012.json",
+      "20261231-152735.734-2015-quest_get_field_reward-100000012.json",
+      "20261231-152738.031-2016-quest_field-100000012.json",
+      "20261231-152738.114-2017-quest_get_quest_condition-100000012.json",
+      "20261231-152742.813-2018-coop_get_list-100000012.json",
+      "20261231-152755.728-2019-quest_quest_start-100000012.json",
+      "20261231-153330.363-2020-quest_quest_end-100000012.json",
+      "20261231-153334.878-2021-util_save_client_data-100000012.json",
+      "20261231-153344.343-2022-quest_world-100000012.json",
+      "20261231-153345.784-2023-coop_get_list-100000012.json",
+      "20261231-153346.151-2024-quest_field-100000012.json",
+      "20261231-153346.250-2025-quest_get_quest_condition-100000012.json",
+      "20261231-153400.453-2026-master_get_master-100000012.json",
+      "20261231-153400.703-2027-master_get_master-100000012.json",
+      "20261231-153400.773-2028-master_check_update_cdn-100000012.json",
+      "20261231-153403.250-2029-util_user_data-100000012.json",
+      "20261231-153403.342-2030-useritem_get_equipment-100000012.json",
+      "20261231-153403.426-2031-useritem_get_consume_item-100000012.json",
+      "20261231-153403.492-2032-useritem_get_summon_beast-100000012.json",
+      "20261231-153403.559-2033-useritem_get_passive_ability-100000012.json",
+      "20261231-153403.641-2034-useritem_get_character-100000012.json",
+      "20261231-153403.976-2035-user_get_party_info-100000012.json",
+      "20261231-153404.043-2036-util_load_client_data-100000012.json",
+      "20261231-153404.110-2037-useritem_get_stamp-100000012.json",
+      "20261231-153404.176-2038-useritem_get_saying-100000012.json",
+      "20261231-153404.243-2039-useritem_get_status_icon-100000012.json",
+      "20261231-153404.310-2040-quest_field-100000012.json",
+      "20261231-153404.427-2041-quest_world-100000012.json",
+      "20261231-153404.663-2042-mission_get_mission-100000012.json",
+      "20261231-153405.181-2043-login_login_check-100000012.json",
+      "20261231-153406.710-2044-quest_get_quest_schedule-100000012.json",
+      "20261231-153406.775-2045-payment_get_products-100000012.json",
+      "20261231-153406.842-2046-presentbox_get_list-100000012.json",
+      "20261231-153406.909-2047-coop_get_list-100000012.json",
+      "20261231-153406.959-2048-info_get_information_list-100000012.json",
+      "20261231-153409.322-2049-quest_world-100000012.json",
+      "20261231-153411.893-2050-quest_get_event_list-100000012.json",
+      "20261231-153412.074-2051-shop_get_equipment_shop_list-100000012.json",
+      "20261231-153414.329-2052-quest_field-100000012.json",
+      "20261231-153414.413-2053-quest_get_quest_condition-100000012.json",
+      "20261231-153421.808-2054-coop_get_list-100000012.json",
+      "20261231-153517.988-2055-master_get_master-100000012.json",
+      "20261231-153518.239-2056-master_get_master-100000012.json",
+      "20261231-153518.306-2057-master_check_update_cdn-100000012.json",
+      "20261231-153520.459-2058-util_user_data-100000012.json",
+      "20261231-153520.559-2059-useritem_get_equipment-100000012.json",
+      "20261231-153520.626-2060-useritem_get_consume_item-100000012.json",
+      "20261231-153520.692-2061-useritem_get_summon_beast-100000012.json",
+      "20261231-153520.759-2062-useritem_get_passive_ability-100000012.json",
+      "20261231-153520.826-2063-useritem_get_character-100000012.json",
+      "20261231-153521.110-2064-user_get_party_info-100000012.json",
+      "20261231-153521.177-2065-util_load_client_data-100000012.json",
+      "20261231-153521.245-2066-useritem_get_stamp-100000012.json",
+      "20261231-153521.337-2067-useritem_get_saying-100000012.json",
+      "20261231-153521.404-2068-useritem_get_status_icon-100000012.json",
+      "20261231-153521.471-2069-quest_field-100000012.json",
+      "20261231-153521.587-2070-quest_world-100000012.json",
+      "20261231-153521.821-2071-mission_get_mission-100000012.json",
+      "20261231-153522.302-2072-login_login_check-100000012.json",
+      "20261231-153523.841-2073-quest_get_quest_schedule-100000012.json",
+      "20261231-153523.907-2074-payment_get_products-100000012.json",
+      "20261231-153523.973-2075-presentbox_get_list-100000012.json",
+      "20261231-153524.040-2076-coop_get_list-100000012.json",
+      "20261231-153524.090-2077-info_get_information_list-100000012.json",
+      "20261231-153529.579-2078-info_get_information_list-100000012.json",
+      "20261231-153530.943-2079-info_get_information_detail-100000012.json",
+      "20261231-153551.171-2080-info_get_information_detail-100000012.json"
+    ]
+  },
+  "reported_by": "allerious",
+  "install_id": "8k5D5Km0",
+  "report_id": "20261231-214332-62ee0a"
+}
