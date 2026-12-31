@@ -1,0 +1,1142 @@
+{
+  "v": 1,
+  "sent_at": 1798731584592,
+  "title": "Settings lost on loading existing account",
+  "description": "I switched accounts by following the standard procedure:\n- Delete user data on home screen\n- On login screen, transfer data > server account > entering user login/password\n- Update active player after selecting the correct ID\n\nWhen I land on the homescreen with my restored user, the account data (gems/gil/characters/missions/etc...) is correct. However, all the settings (battle, sound, enemy damage display, draw auto-sale, etc..) are reset to their default values. \nI tried juggling between two accounts and was able to reproduce systematically.",
+  "expected": "To be able to keep the user settings on restoring an existing user.",
+  "steps": "Reset the device via \"delete user data\" on a user with settings differing from default, then relog with this user.",
+  "area": "home",
+  "problem": "wrong_data",
+  "frequency": "always",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000003",
+    "nickname": "cecceccu2",
+    "rank": 38,
+    "party": [
+      {
+        "id": 33,
+        "name": "Cecil Harvey (Paladin)"
+      },
+      {
+        "id": 21,
+        "name": "Edge"
+      },
+      {
+        "id": 46,
+        "name": "Ramza Beoulve"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 10"
+  },
+  "browser": {
+    "name": "Chrome",
+    "version": "159.0.0.0",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "DImXcMYu",
+    "tester": "cecceccu",
+    "system": {
+      "platform": "linux",
+      "os": "#1 SMP PREEMPT_DYNAMIC Fri, 08 Aug 2025 00:20:07 +0000",
+      "os_release": "6.11.11-valve24-2-neptune-611-gfd0dd251480d",
+      "arch": "x64",
+      "cpu": "AMD Custom APU 0932",
+      "cores": 8,
+      "memory_gb": 14,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.6"
+    },
+    "server_version": "0.1.6",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.19"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 44,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 10",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 9",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798730644363,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162404.364-182-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 248
+    },
+    {
+      "t": 1798730644761,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162404.762-183-mission_get_mission-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 281
+    },
+    {
+      "t": 1798730645990,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162405.990-184-login_login_check-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 68
+    },
+    {
+      "t": 1798730648581,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162408.581-185-quest_get_quest_schedule-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798730648698,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "trace": "20261231-162408.698-186-payment_get_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33,
+      "routine": true
+    },
+    {
+      "t": 1798730648796,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162408.796-187-presentbox_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 44
+    },
+    {
+      "t": 1798730648912,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162408.912-188-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798730648969,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162408.970-189-info_get_information_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798730651099,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162411.100-190-info_get_information_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798730653883,
+      "kind": "api",
+      "endpoint": "mission_set_flg_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162413.883-191-mission_set_flg_mission-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "flg_id": 1
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798730664906,
+      "kind": "api",
+      "endpoint": "util_update_device_token",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162424.906-192-util_update_device_token-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798730666540,
+      "kind": "api",
+      "endpoint": "mission_set_flg_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162426.540-193-mission_set_flg_mission-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "flg_id": 1
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798730668454,
+      "kind": "api",
+      "endpoint": "util_update_device_token",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162428.454-194-util_update_device_token-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798730687030,
+      "kind": "api",
+      "endpoint": "mission_set_flg_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162447.030-195-mission_set_flg_mission-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "flg_id": 1
+      },
+      "ms": 31
+    },
+    {
+      "t": 1798730697232,
+      "kind": "api",
+      "endpoint": "util_update_device_token",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162457.232-196-util_update_device_token-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798730699959,
+      "kind": "api",
+      "endpoint": "util_check_bridge_registration",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162459.959-197-util_check_bridge_registration-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798730702224,
+      "kind": "api",
+      "endpoint": "util_delete_user_account",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162502.224-198-util_delete_user_account-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798730736100,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162536.100-199-master_get_master-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798730736338,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162536.338-200-master_get_master-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798730736481,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162536.481-201-master_check_update_cdn-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798730792760,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162632.760-202-util_user_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 98
+    },
+    {
+      "t": 1798730792914,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162632.914-203-useritem_get_equipment-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 64
+    },
+    {
+      "t": 1798730793069,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162633.069-204-useritem_get_consume_item-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798730793172,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162633.172-205-useritem_get_summon_beast-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798730793260,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162633.260-206-useritem_get_passive_ability-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 42
+    },
+    {
+      "t": 1798730793376,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162633.376-207-useritem_get_character-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 51
+    },
+    {
+      "t": 1798730794080,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162634.080-208-user_get_party_info-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798730794181,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162634.181-209-util_load_client_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798730794284,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162634.284-210-useritem_get_stamp-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798730794404,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162634.404-211-useritem_get_saying-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798730794505,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162634.505-212-useritem_get_status_icon-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798730794606,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162634.606-213-quest_field-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 145,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798730794836,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162634.836-214-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 221
+    },
+    {
+      "t": 1798730795190,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162635.191-215-mission_get_mission-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 276
+    },
+    {
+      "t": 1798730796354,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162636.354-216-login_login_check-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 59
+    },
+    {
+      "t": 1798730798893,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162638.893-217-quest_get_quest_schedule-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798730798986,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "trace": "20261231-162638.986-218-payment_get_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28,
+      "routine": true
+    },
+    {
+      "t": 1798730799093,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162639.093-219-presentbox_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798730799186,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162639.186-220-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798730799239,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162639.239-221-info_get_information_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798730804321,
+      "kind": "api",
+      "endpoint": "mission_set_flg_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162644.321-222-mission_set_flg_mission-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "flg_id": 1
+      },
+      "ms": 64
+    },
+    {
+      "t": 1798730812880,
+      "kind": "api",
+      "endpoint": "util_update_device_token",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162652.880-223-util_update_device_token-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798730814092,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162654.092-224-info_get_information_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798730816060,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162656.060-225-info_get_information_detail-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798730918939,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162838.939-226-info_get_information_detail-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 42
+    },
+    {
+      "t": 1798730978024,
+      "kind": "api",
+      "endpoint": "mission_set_flg_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162938.024-227-mission_set_flg_mission-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "flg_id": 1
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798730982621,
+      "kind": "api",
+      "endpoint": "util_update_device_token",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162942.621-228-util_update_device_token-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798730983754,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162943.754-229-info_get_information_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798730984869,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-162944.869-230-info_get_information_detail-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798731002801,
+      "kind": "api",
+      "endpoint": "mission_set_flg_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163002.801-231-mission_set_flg_mission-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "flg_id": 1
+      },
+      "ms": 43
+    },
+    {
+      "t": 1798731008497,
+      "kind": "api",
+      "endpoint": "util_update_device_token",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163008.497-232-util_update_device_token-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798731009610,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163009.610-233-info_get_information_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798731011284,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163011.284-234-info_get_information_detail-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 34
+    },
+    {
+      "t": 1798731108130,
+      "kind": "api",
+      "endpoint": "util_check_bridge_registration",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163148.130-235-util_check_bridge_registration-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798731114388,
+      "kind": "api",
+      "endpoint": "util_delete_user_account",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163154.389-236-util_delete_user_account-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798731235096,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163355.096-243-master_get_master-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798731235323,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163355.323-244-master_get_master-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798731235425,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163355.425-245-master_check_update_cdn-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798731292346,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163452.346-246-util_user_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 105
+    },
+    {
+      "t": 1798731292515,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163452.515-247-useritem_get_equipment-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 71
+    },
+    {
+      "t": 1798731292664,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163452.664-248-useritem_get_consume_item-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798731292777,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163452.777-249-useritem_get_summon_beast-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798731292876,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163452.876-250-useritem_get_passive_ability-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1798731292993,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163452.994-251-useritem_get_character-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1798731293680,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163453.680-252-user_get_party_info-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798731293787,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163453.787-253-util_load_client_data-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798731293881,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163453.882-254-useritem_get_stamp-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798731294102,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163454.102-255-useritem_get_saying-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798731294200,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163454.200-256-useritem_get_status_icon-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798731294288,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163454.288-257-quest_field-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 158,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798731294539,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163454.539-258-quest_world-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 229
+    },
+    {
+      "t": 1798731294921,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163454.922-259-mission_get_mission-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 279
+    },
+    {
+      "t": 1798731296057,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163456.057-260-login_login_check-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1798731297067,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163457.067-261-user_get_summonboard_condition-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798731298597,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163458.598-262-quest_get_quest_schedule-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798731298700,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000003",
+      "status": 2210,
+      "trace": "20261231-163458.700-263-payment_get_products-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29,
+      "routine": true
+    },
+    {
+      "t": 1798731298799,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163458.799-264-presentbox_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 32
+    },
+    {
+      "t": 1798731298899,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163458.899-265-coop_get_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798731298955,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163458.955-266-info_get_information_list-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 32
+    },
+    {
+      "t": 1798731305606,
+      "kind": "api",
+      "endpoint": "mission_set_flg_mission",
+      "player_id": "100000003",
+      "status": 0,
+      "trace": "20261231-163505.606-267-mission_set_flg_mission-100000003.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "flg_id": 1
+      },
+      "ms": 64
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.31-3.55.30PM-debug.log",
+    "bytes": 211057,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 279983,
+    "raw_bytes": 5622624,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261231-162404.364-182-quest_world-100000003.json",
+      "20261231-162404.762-183-mission_get_mission-100000003.json",
+      "20261231-162405.990-184-login_login_check-100000003.json",
+      "20261231-162408.581-185-quest_get_quest_schedule-100000003.json",
+      "20261231-162408.698-186-payment_get_products-100000003.json",
+      "20261231-162408.796-187-presentbox_get_list-100000003.json",
+      "20261231-162408.912-188-coop_get_list-100000003.json",
+      "20261231-162408.970-189-info_get_information_list-100000003.json",
+      "20261231-162411.100-190-info_get_information_list-100000003.json",
+      "20261231-162413.883-191-mission_set_flg_mission-100000003.json",
+      "20261231-162424.906-192-util_update_device_token-100000003.json",
+      "20261231-162426.540-193-mission_set_flg_mission-100000003.json",
+      "20261231-162428.454-194-util_update_device_token-100000003.json",
+      "20261231-162447.030-195-mission_set_flg_mission-100000003.json",
+      "20261231-162457.232-196-util_update_device_token-100000003.json",
+      "20261231-162459.959-197-util_check_bridge_registration-100000003.json",
+      "20261231-162502.224-198-util_delete_user_account-100000003.json",
+      "20261231-162536.100-199-master_get_master-100000003.json",
+      "20261231-162536.338-200-master_get_master-100000003.json",
+      "20261231-162536.481-201-master_check_update_cdn-100000003.json",
+      "20261231-162632.760-202-util_user_data-100000003.json",
+      "20261231-162632.914-203-useritem_get_equipment-100000003.json",
+      "20261231-162633.069-204-useritem_get_consume_item-100000003.json",
+      "20261231-162633.172-205-useritem_get_summon_beast-100000003.json",
+      "20261231-162633.260-206-useritem_get_passive_ability-100000003.json",
+      "20261231-162633.376-207-useritem_get_character-100000003.json",
+      "20261231-162634.080-208-user_get_party_info-100000003.json",
+      "20261231-162634.181-209-util_load_client_data-100000003.json",
+      "20261231-162634.284-210-useritem_get_stamp-100000003.json",
+      "20261231-162634.404-211-useritem_get_saying-100000003.json",
+      "20261231-162634.505-212-useritem_get_status_icon-100000003.json",
+      "20261231-162634.606-213-quest_field-100000003.json",
+      "20261231-162634.836-214-quest_world-100000003.json",
+      "20261231-162635.191-215-mission_get_mission-100000003.json",
+      "20261231-162636.354-216-login_login_check-100000003.json",
+      "20261231-162638.893-217-quest_get_quest_schedule-100000003.json",
+      "20261231-162638.986-218-payment_get_products-100000003.json",
+      "20261231-162639.093-219-presentbox_get_list-100000003.json",
+      "20261231-162639.186-220-coop_get_list-100000003.json",
+      "20261231-162639.239-221-info_get_information_list-100000003.json",
+      "20261231-162644.321-222-mission_set_flg_mission-100000003.json",
+      "20261231-162652.880-223-util_update_device_token-100000003.json",
+      "20261231-162654.092-224-info_get_information_list-100000003.json",
+      "20261231-162656.060-225-info_get_information_detail-100000003.json",
+      "20261231-162838.939-226-info_get_information_detail-100000003.json",
+      "20261231-162938.024-227-mission_set_flg_mission-100000003.json",
+      "20261231-162942.621-228-util_update_device_token-100000003.json",
+      "20261231-162943.754-229-info_get_information_list-100000003.json",
+      "20261231-162944.869-230-info_get_information_detail-100000003.json",
+      "20261231-163002.801-231-mission_set_flg_mission-100000003.json",
+      "20261231-163008.497-232-util_update_device_token-100000003.json",
+      "20261231-163009.610-233-info_get_information_list-100000003.json",
+      "20261231-163011.284-234-info_get_information_detail-100000003.json",
+      "20261231-163148.130-235-util_check_bridge_registration-100000003.json",
+      "20261231-163154.389-236-util_delete_user_account-100000003.json",
+      "20261231-163355.096-243-master_get_master-100000003.json",
+      "20261231-163355.323-244-master_get_master-100000003.json",
+      "20261231-163355.425-245-master_check_update_cdn-100000003.json",
+      "20261231-163452.346-246-util_user_data-100000003.json",
+      "20261231-163452.515-247-useritem_get_equipment-100000003.json",
+      "20261231-163452.664-248-useritem_get_consume_item-100000003.json",
+      "20261231-163452.777-249-useritem_get_summon_beast-100000003.json",
+      "20261231-163452.876-250-useritem_get_passive_ability-100000003.json",
+      "20261231-163452.994-251-useritem_get_character-100000003.json",
+      "20261231-163453.680-252-user_get_party_info-100000003.json",
+      "20261231-163453.787-253-util_load_client_data-100000003.json",
+      "20261231-163453.882-254-useritem_get_stamp-100000003.json",
+      "20261231-163454.102-255-useritem_get_saying-100000003.json",
+      "20261231-163454.200-256-useritem_get_status_icon-100000003.json",
+      "20261231-163454.288-257-quest_field-100000003.json",
+      "20261231-163454.539-258-quest_world-100000003.json",
+      "20261231-163454.922-259-mission_get_mission-100000003.json",
+      "20261231-163456.057-260-login_login_check-100000003.json",
+      "20261231-163457.067-261-user_get_summonboard_condition-100000003.json",
+      "20261231-163458.598-262-quest_get_quest_schedule-100000003.json",
+      "20261231-163458.700-263-payment_get_products-100000003.json",
+      "20261231-163458.799-264-presentbox_get_list-100000003.json",
+      "20261231-163458.899-265-coop_get_list-100000003.json",
+      "20261231-163458.955-266-info_get_information_list-100000003.json",
+      "20261231-163505.606-267-mission_set_flg_mission-100000003.json"
+    ]
+  },
+  "reported_by": "cecceccu",
+  "install_id": "DImXcMYu",
+  "report_id": "20261231-153945-83d549"
+}
