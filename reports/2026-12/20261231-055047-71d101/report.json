@@ -1,0 +1,1450 @@
+{
+  "v": 1,
+  "sent_at": 1798696244358,
+  "title": "Xezat training board panel text error",
+  "description": "Panel containing Swordsman Xezat Boost Up at the top of the board is displayed as a bunch of squares.",
+  "expected": "",
+  "steps": "",
+  "area": "party",
+  "problem": "text",
+  "frequency": "always",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [
+    {
+      "id": 188,
+      "name": "Xezat Matias Surgate"
+    }
+  ],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "NeraMor",
+    "rank": 63,
+    "party": [
+      {
+        "id": 126,
+        "name": "Angeal Hewley"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 9"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "124.0.6367.82",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "V98bFW1l",
+    "tester": "neramor",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "13th Gen Intel(R) Core(TM) i5-13400F",
+      "cores": 16,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.5"
+    },
+    "server_version": "0.1.5",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.18"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 70,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 9",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798694674140,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212434.140-748-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1798694676473,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212436.473-749-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54117,
+        "party_num": 3,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 98,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798694723561,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212523.561-750-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 45
+    },
+    {
+      "t": 1798694727280,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212527.280-751-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798694766819,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212606.819-752-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 188,
+        "ins_weapon_id": 100000050,
+        "ins_guard_id": 100003986,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 46
+    },
+    {
+      "t": 1798694783992,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212623.992-753-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 188,
+        "ins_weapon_id": 100000050,
+        "ins_guard_id": 100003986,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798694802575,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212642.575-756-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 188,
+        "ins_weapon_id": 100000050,
+        "ins_guard_id": 100003986,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 41
+    },
+    {
+      "t": 1798694807375,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212647.375-760-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 188,
+        "ins_weapon_id": 100000050,
+        "ins_guard_id": 100003986,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 32
+    },
+    {
+      "t": 1798694860571,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212740.571-774-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 97
+    },
+    {
+      "t": 1798694862923,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212742.923-775-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54117,
+        "party_num": 3,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 110,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798694961229,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212921.229-779-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 56
+    },
+    {
+      "t": 1798694963680,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212923.680-780-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 239
+    },
+    {
+      "t": 1798694965261,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212925.261-781-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798694965597,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212925.597-782-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2126,
+        "difficulty_mode": 1
+      },
+      "ms": 123,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798694965746,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212925.746-783-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2126,
+        "difficulty_mode": 1
+      },
+      "ms": 61,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798694979185,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212939.186-784-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 188,
+        "ins_weapon_id": 100000050,
+        "ins_guard_id": 100003986,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798694981493,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212941.493-785-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 80
+    },
+    {
+      "t": 1798694983380,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-212943.380-786-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54117,
+        "party_num": 3,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 104,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798695087681,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213127.681-792-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798695091482,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213131.482-797-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 44
+    },
+    {
+      "t": 1798695106329,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213146.329-800-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 188,
+        "ins_weapon_id": 100000050,
+        "ins_guard_id": 100003986,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 66
+    },
+    {
+      "t": 1798695116910,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213156.910-802-user_get_summonboard_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 188
+      },
+      "ms": 53
+    },
+    {
+      "t": 1798695189696,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213309.697-815-user_get_summonboard_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 187
+      },
+      "ms": 56
+    },
+    {
+      "t": 1798695199243,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213319.243-816-user_get_summonboard_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 126
+      },
+      "ms": 43
+    },
+    {
+      "t": 1798695212992,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213332.992-817-user_get_summonboard_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 107
+      },
+      "ms": 39
+    },
+    {
+      "t": 1798695213775,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213333.775-818-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 107,
+        "summon_id": 50,
+        "board_id": 50,
+        "board_num": 0
+      },
+      "ms": 74
+    },
+    {
+      "t": 1798695215873,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213335.873-819-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 107,
+        "summon_id": 50,
+        "board_id": 50,
+        "board_num": 0
+      },
+      "ms": 83
+    },
+    {
+      "t": 1798695234155,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213354.155-824-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1798695237589,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213357.589-825-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 68
+    },
+    {
+      "t": 1798695239355,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213359.355-826-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54117,
+        "party_num": 3,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 97,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798695341184,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213541.184-834-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 44
+    },
+    {
+      "t": 1798695343572,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213543.572-835-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 226
+    },
+    {
+      "t": 1798695345107,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213545.107-836-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798695345440,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213545.440-837-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2126,
+        "difficulty_mode": 1
+      },
+      "ms": 115,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798695345592,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213545.593-838-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2126,
+        "difficulty_mode": 1
+      },
+      "ms": 69,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798695362731,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213602.732-841-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 126,
+        "ins_weapon_id": 100000420,
+        "ins_guard_id": 100003987,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798695371851,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213611.851-843-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 126,
+        "ins_weapon_id": 100000420,
+        "ins_guard_id": 100003987,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 42
+    },
+    {
+      "t": 1798695389949,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213629.949-845-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 126,
+        "ins_weapon_id": 100000420,
+        "ins_guard_id": 100003987,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798695392122,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213632.123-846-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 3,
+        "current_six_party_num": 0
+      },
+      "ms": 32
+    },
+    {
+      "t": 1798695393273,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213633.273-847-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1798695395165,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-213635.165-850-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54117,
+        "party_num": 3,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 98,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798695665237,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214105.237-872-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 39
+    },
+    {
+      "t": 1798695667666,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214107.666-873-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 206
+    },
+    {
+      "t": 1798695669415,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214109.415-874-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798695669749,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214109.749-875-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2126,
+        "difficulty_mode": 1
+      },
+      "ms": 116,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798695669882,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214109.882-876-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2126,
+        "difficulty_mode": 1
+      },
+      "ms": 47,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798695677359,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214117.359-877-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 126,
+        "ins_weapon_id": 100000420,
+        "ins_guard_id": 100003987,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798695717452,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214157.452-880-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 126,
+        "ins_weapon_id": 100000420,
+        "ins_guard_id": 100003987,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798695721125,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214201.126-881-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 126,
+        "ins_weapon_id": 100000420,
+        "ins_guard_id": 100003987,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798695722835,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214202.835-882-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 126,
+        "ins_weapon_id": 100000420,
+        "ins_guard_id": 100003987,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 46
+    },
+    {
+      "t": 1798695727352,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214207.352-885-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 126,
+        "ins_weapon_id": 100000420,
+        "ins_guard_id": 100003987,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 44
+    },
+    {
+      "t": 1798695752434,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214232.434-890-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 126,
+        "ins_weapon_id": 100000420,
+        "ins_guard_id": 100003987,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 33
+    },
+    {
+      "t": 1798695754823,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214234.823-891-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 41
+    },
+    {
+      "t": 1798695756603,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214236.603-892-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54117,
+        "party_num": 3,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 93,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798695888826,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214448.826-895-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 32
+    },
+    {
+      "t": 1798695892643,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214452.644-896-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798695899813,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214459.813-897-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 126,
+        "ins_weapon_id": 100000420,
+        "ins_guard_id": 100003987,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 47
+    },
+    {
+      "t": 1798695907346,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214507.346-898-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 126,
+        "ins_weapon_id": 100000420,
+        "ins_guard_id": 100003987,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798695909091,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214509.091-899-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 81
+    },
+    {
+      "t": 1798695910816,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214510.816-900-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54117,
+        "party_num": 3,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 96,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798695982605,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214622.605-901-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798695984993,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214624.993-905-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 117
+    },
+    {
+      "t": 1798695986546,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214626.546-907-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798695986880,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214626.880-908-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2126,
+        "difficulty_mode": 1
+      },
+      "ms": 55,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798695986963,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214626.963-909-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 2126,
+        "difficulty_mode": 1
+      },
+      "ms": 25,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798695992572,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214632.572-910-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 126,
+        "ins_weapon_id": 100000420,
+        "ins_guard_id": 100003987,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": -1,
+        "decoration_skin_id": -1
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798695994612,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214634.612-911-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798695996185,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214636.185-912-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 54117,
+        "party_num": 3,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 53,
+      "field": {
+        "id": 2126,
+        "name": "Cactuar Cacophony"
+      }
+    },
+    {
+      "t": 1798696055816,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214735.816-915-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 23
+    },
+    {
+      "t": 1798696059572,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214739.572-916-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798696062285,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214742.285-917-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 126
+    },
+    {
+      "t": 1798696062451,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214742.451-918-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16
+    },
+    {
+      "t": 1798696072030,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214752.030-919-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798696072096,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261230-214752.096-920-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 14,
+      "routine": true
+    },
+    {
+      "t": 1798696072163,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214752.163-921-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 18
+    },
+    {
+      "t": 1798696072280,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214752.280-922-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798696073680,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214753.680-923-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798696074548,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214754.548-924-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 14
+    },
+    {
+      "t": 1798696076109,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214756.109-925-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798696171349,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261230-214931.349-926-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 36
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.30-8.41.06PM-debug.log",
+    "bytes": 292369,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 165308,
+    "raw_bytes": 1673157,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261230-212434.140-748-friend_supporters-100000000.json",
+      "20261230-212436.473-749-quest_quest_start-100000000.json",
+      "20261230-212523.561-750-quest_quest_continue-100000000.json",
+      "20261230-212527.280-751-coop_get_list-100000000.json",
+      "20261230-212606.819-752-useritem_set_equipment-100000000.json",
+      "20261230-212623.992-753-useritem_set_equipment-100000000.json",
+      "20261230-212642.575-756-useritem_set_equipment-100000000.json",
+      "20261230-212647.375-760-useritem_set_equipment-100000000.json",
+      "20261230-212740.571-774-friend_supporters-100000000.json",
+      "20261230-212742.923-775-quest_quest_start-100000000.json",
+      "20261230-212921.229-779-quest_quest_continue-100000000.json",
+      "20261230-212923.680-780-quest_world-100000000.json",
+      "20261230-212925.261-781-coop_get_list-100000000.json",
+      "20261230-212925.597-782-quest_field-100000000.json",
+      "20261230-212925.746-783-quest_get_quest_condition-100000000.json",
+      "20261230-212939.186-784-useritem_set_equipment-100000000.json",
+      "20261230-212941.493-785-friend_supporters-100000000.json",
+      "20261230-212943.380-786-quest_quest_start-100000000.json",
+      "20261230-213127.681-792-quest_quest_continue-100000000.json",
+      "20261230-213131.482-797-coop_get_list-100000000.json",
+      "20261230-213146.329-800-useritem_set_equipment-100000000.json",
+      "20261230-213156.910-802-user_get_summonboard_condition-100000000.json",
+      "20261230-213309.697-815-user_get_summonboard_condition-100000000.json",
+      "20261230-213319.243-816-user_get_summonboard_condition-100000000.json",
+      "20261230-213332.992-817-user_get_summonboard_condition-100000000.json",
+      "20261230-213333.775-818-user_learn_summonboard-100000000.json",
+      "20261230-213335.873-819-user_learn_summonboard-100000000.json",
+      "20261230-213354.155-824-coop_get_list-100000000.json",
+      "20261230-213357.589-825-friend_supporters-100000000.json",
+      "20261230-213359.355-826-quest_quest_start-100000000.json",
+      "20261230-213541.184-834-quest_quest_continue-100000000.json",
+      "20261230-213543.572-835-quest_world-100000000.json",
+      "20261230-213545.107-836-coop_get_list-100000000.json",
+      "20261230-213545.440-837-quest_field-100000000.json",
+      "20261230-213545.593-838-quest_get_quest_condition-100000000.json",
+      "20261230-213602.732-841-useritem_set_equipment-100000000.json",
+      "20261230-213611.851-843-useritem_set_equipment-100000000.json",
+      "20261230-213629.949-845-useritem_set_equipment-100000000.json",
+      "20261230-213632.123-846-user_set_party_info-100000000.json",
+      "20261230-213633.273-847-friend_supporters-100000000.json",
+      "20261230-213635.165-850-quest_quest_start-100000000.json",
+      "20261230-214105.237-872-quest_quest_continue-100000000.json",
+      "20261230-214107.666-873-quest_world-100000000.json",
+      "20261230-214109.415-874-coop_get_list-100000000.json",
+      "20261230-214109.749-875-quest_field-100000000.json",
+      "20261230-214109.882-876-quest_get_quest_condition-100000000.json",
+      "20261230-214117.359-877-useritem_set_equipment-100000000.json",
+      "20261230-214157.452-880-useritem_set_equipment-100000000.json",
+      "20261230-214201.126-881-useritem_set_equipment-100000000.json",
+      "20261230-214202.835-882-useritem_set_equipment-100000000.json",
+      "20261230-214207.352-885-useritem_set_equipment-100000000.json",
+      "20261230-214232.434-890-useritem_set_equipment-100000000.json",
+      "20261230-214234.823-891-friend_supporters-100000000.json",
+      "20261230-214236.603-892-quest_quest_start-100000000.json",
+      "20261230-214448.826-895-quest_quest_continue-100000000.json",
+      "20261230-214452.644-896-coop_get_list-100000000.json",
+      "20261230-214459.813-897-useritem_set_equipment-100000000.json",
+      "20261230-214507.346-898-useritem_set_equipment-100000000.json",
+      "20261230-214509.091-899-friend_supporters-100000000.json",
+      "20261230-214510.816-900-quest_quest_start-100000000.json",
+      "20261230-214622.605-901-quest_quest_continue-100000000.json",
+      "20261230-214624.993-905-quest_world-100000000.json",
+      "20261230-214626.546-907-coop_get_list-100000000.json",
+      "20261230-214626.880-908-quest_field-100000000.json",
+      "20261230-214626.963-909-quest_get_quest_condition-100000000.json",
+      "20261230-214632.572-910-useritem_set_equipment-100000000.json",
+      "20261230-214634.612-911-friend_supporters-100000000.json",
+      "20261230-214636.185-912-quest_quest_start-100000000.json",
+      "20261230-214735.816-915-quest_quest_continue-100000000.json",
+      "20261230-214739.572-916-coop_get_list-100000000.json",
+      "20261230-214742.285-917-quest_get_event_list-100000000.json",
+      "20261230-214742.451-918-shop_get_equipment_shop_list-100000000.json",
+      "20261230-214752.030-919-quest_get_quest_schedule-100000000.json",
+      "20261230-214752.096-920-payment_get_products-100000000.json",
+      "20261230-214752.163-921-presentbox_get_list-100000000.json",
+      "20261230-214752.280-922-info_get_information_list-100000000.json",
+      "20261230-214753.680-923-info_get_information_list-100000000.json",
+      "20261230-214754.548-924-info_get_information_detail-100000000.json",
+      "20261230-214756.109-925-coop_get_list-100000000.json",
+      "20261230-214931.349-926-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "neramor",
+  "install_id": "V98bFW1l",
+  "report_id": "20261231-055047-71d101"
+}
