@@ -1,0 +1,1377 @@
+{
+  "v": 1,
+  "sent_at": 1798706851093,
+  "title": "Crashed application while doing summon board enchantements",
+  "description": "While I was doing mass board enchantements to Warrior of light game crashed cleanly",
+  "expected": "",
+  "steps": "",
+  "area": "enhance",
+  "problem": "crash",
+  "frequency": "once",
+  "error_code": 0,
+  "field": null,
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1798706642414,
+    "kind": "api",
+    "endpoint": "master_check_update_cdn",
+    "player_id": "100000000",
+    "status": 0,
+    "trace": "20261231-094402.414-555-master_check_update_cdn-100000000.json",
+    "device_type": 2,
+    "ver": 1035001,
+    "ms": 37
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Einar",
+    "rank": 101,
+    "party": [
+      {
+        "id": 121,
+        "name": "Beatrix"
+      },
+      {
+        "id": 152,
+        "name": "Quina Quen"
+      },
+      {
+        "id": 10,
+        "name": "Warrior of Light"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 9"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "8HIBAxTZ",
+    "tester": "carnifex00",
+    "system": {
+      "platform": "darwin",
+      "os": "Darwin Kernel Version 27.3.0: Sat Nov 14 16:55:23 PST 2026; root:xnu-13432.61.2~6/RELEASE_ARM64_T8103",
+      "os_release": "27.3.0",
+      "arch": "arm64",
+      "cpu": "Apple M1",
+      "cores": 8,
+      "memory_gb": 8,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.3"
+    },
+    "server_version": "0.1.3",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.18"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 573,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 9",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798706385798,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-093945.798-498-user_get_summonboard_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 10
+      },
+      "ms": 42
+    },
+    {
+      "t": 1798706387225,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-093947.225-499-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 10,
+        "summon_id": 50,
+        "board_id": 50,
+        "board_num": 0
+      },
+      "ms": 64
+    },
+    {
+      "t": 1798706390604,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-093950.604-500-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 10,
+        "summon_id": 50,
+        "board_id": 50,
+        "board_num": 0
+      },
+      "ms": 69
+    },
+    {
+      "t": 1798706416828,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094016.828-501-user_get_summonboard_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121
+      },
+      "ms": 45
+    },
+    {
+      "t": 1798706421945,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094021.945-502-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 2,
+        "chara_id": 121
+      },
+      "ms": 50
+    },
+    {
+      "t": 1798706423756,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094023.756-503-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "summon_id": 2,
+        "board_id": 2,
+        "board_num": 0
+      },
+      "ms": 66
+    },
+    {
+      "t": 1798706431063,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094031.063-504-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 3,
+        "chara_id": 121
+      },
+      "ms": 45
+    },
+    {
+      "t": 1798706432488,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094032.488-505-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "summon_id": 3,
+        "board_id": 3,
+        "board_num": 0
+      },
+      "ms": 70
+    },
+    {
+      "t": 1798706439254,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094039.254-506-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 7,
+        "chara_id": 121
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798706440168,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094040.168-507-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "summon_id": 7,
+        "board_id": 7,
+        "board_num": 0
+      },
+      "ms": 59
+    },
+    {
+      "t": 1798706447752,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094047.752-508-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 6,
+        "chara_id": 121
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798706448664,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094048.664-509-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "summon_id": 6,
+        "board_id": 6,
+        "board_num": 0
+      },
+      "ms": 61
+    },
+    {
+      "t": 1798706454789,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094054.789-510-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 5,
+        "chara_id": 121
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798706456247,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094056.247-511-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "summon_id": 5,
+        "board_id": 5,
+        "board_num": 0
+      },
+      "ms": 62
+    },
+    {
+      "t": 1798706463114,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094103.114-512-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 4,
+        "chara_id": 121
+      },
+      "ms": 39
+    },
+    {
+      "t": 1798706464233,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094104.233-513-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "summon_id": 4,
+        "board_id": 4,
+        "board_num": 0
+      },
+      "ms": 61
+    },
+    {
+      "t": 1798706470433,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094110.433-514-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 8,
+        "chara_id": 121
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798706471913,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094111.913-515-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "summon_id": 8,
+        "board_id": 8,
+        "board_num": 0
+      },
+      "ms": 67
+    },
+    {
+      "t": 1798706478411,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094118.411-516-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 9,
+        "chara_id": 121
+      },
+      "ms": 45
+    },
+    {
+      "t": 1798706479238,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094119.239-517-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "summon_id": 9,
+        "board_id": 9,
+        "board_num": 0
+      },
+      "ms": 61
+    },
+    {
+      "t": 1798706486462,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094126.462-518-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 10,
+        "chara_id": 121
+      },
+      "ms": 43
+    },
+    {
+      "t": 1798706487376,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094127.376-519-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 121,
+        "summon_id": 10,
+        "board_id": 10,
+        "board_num": 0
+      },
+      "ms": 55
+    },
+    {
+      "t": 1798706496719,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094136.719-520-user_get_summonboard_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 78
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798706499870,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094139.870-521-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 2,
+        "chara_id": 78
+      },
+      "ms": 41
+    },
+    {
+      "t": 1798706501405,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094141.405-522-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 78,
+        "summon_id": 2,
+        "board_id": 2,
+        "board_num": 0
+      },
+      "ms": 59
+    },
+    {
+      "t": 1798706507725,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094147.725-523-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 3,
+        "chara_id": 78
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798706509087,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094149.087-524-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 78,
+        "summon_id": 3,
+        "board_id": 3,
+        "board_num": 0
+      },
+      "ms": 65
+    },
+    {
+      "t": 1798706518413,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094158.413-525-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 7,
+        "chara_id": 78
+      },
+      "ms": 41
+    },
+    {
+      "t": 1798706519222,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094159.222-526-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 78,
+        "summon_id": 7,
+        "board_id": 7,
+        "board_num": 0
+      },
+      "ms": 63
+    },
+    {
+      "t": 1798706526705,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094206.705-527-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 6,
+        "chara_id": 78
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798706527442,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094207.442-528-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 78,
+        "summon_id": 6,
+        "board_id": 6,
+        "board_num": 0
+      },
+      "ms": 61
+    },
+    {
+      "t": 1798706533875,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094213.875-529-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 5,
+        "chara_id": 78
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798706535200,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094215.200-530-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 78,
+        "summon_id": 5,
+        "board_id": 5,
+        "board_num": 0
+      },
+      "ms": 57
+    },
+    {
+      "t": 1798706541580,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094221.580-531-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 4,
+        "chara_id": 78
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798706542880,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094222.880-532-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 78,
+        "summon_id": 4,
+        "board_id": 4,
+        "board_num": 0
+      },
+      "ms": 62
+    },
+    {
+      "t": 1798706550261,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094230.261-533-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 8,
+        "chara_id": 78
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798706551581,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094231.582-534-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 78,
+        "summon_id": 8,
+        "board_id": 8,
+        "board_num": 0
+      },
+      "ms": 61
+    },
+    {
+      "t": 1798706558451,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094238.451-535-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 9,
+        "chara_id": 78
+      },
+      "ms": 44
+    },
+    {
+      "t": 1798706559265,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094239.265-536-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 78,
+        "summon_id": 9,
+        "board_id": 9,
+        "board_num": 0
+      },
+      "ms": 64
+    },
+    {
+      "t": 1798706564983,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094244.983-537-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 10,
+        "chara_id": 78
+      },
+      "ms": 41
+    },
+    {
+      "t": 1798706565713,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094245.713-538-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 78,
+        "summon_id": 10,
+        "board_id": 10,
+        "board_num": 0
+      },
+      "ms": 50
+    },
+    {
+      "t": 1798706568275,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094248.275-539-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 78,
+        "summon_id": 10,
+        "board_id": 10,
+        "board_num": 0
+      },
+      "ms": 56
+    },
+    {
+      "t": 1798706578393,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094258.394-540-user_get_summonboard_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 10
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798706581997,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094301.997-541-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 2,
+        "chara_id": 10
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798706583325,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094303.325-542-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 10,
+        "summon_id": 2,
+        "board_id": 2,
+        "board_num": 0
+      },
+      "ms": 61
+    },
+    {
+      "t": 1798706589517,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094309.517-543-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 3,
+        "chara_id": 10
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798706590395,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094310.395-544-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 10,
+        "summon_id": 3,
+        "board_id": 3,
+        "board_num": 0
+      },
+      "ms": 60
+    },
+    {
+      "t": 1798706596720,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094316.720-545-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 7,
+        "chara_id": 10
+      },
+      "ms": 36
+    },
+    {
+      "t": 1798706597869,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094317.870-546-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 10,
+        "summon_id": 7,
+        "board_id": 7,
+        "board_num": 0
+      },
+      "ms": 57
+    },
+    {
+      "t": 1798706604841,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094324.841-547-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 6,
+        "chara_id": 10
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798706605957,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094325.957-548-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 10,
+        "summon_id": 6,
+        "board_id": 6,
+        "board_num": 0
+      },
+      "ms": 61
+    },
+    {
+      "t": 1798706612827,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094332.827-549-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 5,
+        "chara_id": 10
+      },
+      "ms": 39
+    },
+    {
+      "t": 1798706613536,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094333.536-550-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 10,
+        "summon_id": 5,
+        "board_id": 5,
+        "board_num": 0
+      },
+      "ms": 61
+    },
+    {
+      "t": 1798706619904,
+      "kind": "api",
+      "endpoint": "user_convert_summonboard_point",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094339.904-551-user_convert_summonboard_point-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "board_id": 4,
+        "chara_id": 10
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798706620706,
+      "kind": "api",
+      "endpoint": "user_learn_summonboard",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094340.706-552-user_learn_summonboard-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 10,
+        "summon_id": 4,
+        "board_id": 4,
+        "board_num": 0
+      },
+      "ms": 56
+    },
+    {
+      "t": 1798706641901,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094401.901-553-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798706642112,
+      "kind": "api",
+      "endpoint": "master_get_master",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094402.112-554-master_get_master-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798706642414,
+      "kind": "api",
+      "endpoint": "master_check_update_cdn",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094402.414-555-master_check_update_cdn-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798706660959,
+      "kind": "api",
+      "endpoint": "util_user_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094420.959-556-util_user_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 89
+    },
+    {
+      "t": 1798706661163,
+      "kind": "api",
+      "endpoint": "useritem_get_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094421.163-557-useritem_get_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798706661363,
+      "kind": "api",
+      "endpoint": "useritem_get_consume_item",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094421.364-558-useritem_get_consume_item-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798706661498,
+      "kind": "api",
+      "endpoint": "useritem_get_summon_beast",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094421.498-559-useritem_get_summon_beast-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798706661631,
+      "kind": "api",
+      "endpoint": "useritem_get_passive_ability",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094421.631-560-useritem_get_passive_ability-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 52
+    },
+    {
+      "t": 1798706661865,
+      "kind": "api",
+      "endpoint": "useritem_get_character",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094421.865-561-useritem_get_character-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 57
+    },
+    {
+      "t": 1798706663918,
+      "kind": "api",
+      "endpoint": "user_get_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094423.918-562-user_get_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798706664097,
+      "kind": "api",
+      "endpoint": "util_load_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094424.097-563-util_load_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 39
+    },
+    {
+      "t": 1798706664261,
+      "kind": "api",
+      "endpoint": "useritem_get_stamp",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094424.261-564-useritem_get_stamp-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 37
+    },
+    {
+      "t": 1798706664462,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094424.462-565-useritem_get_saying-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798706664596,
+      "kind": "api",
+      "endpoint": "useritem_get_status_icon",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094424.596-566-useritem_get_status_icon-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798706664728,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094424.728-567-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1,
+        "difficulty_mode": 1
+      },
+      "ms": 105,
+      "field": {
+        "id": 1,
+        "name": "Act 1 Ch. 1: Primus Island"
+      }
+    },
+    {
+      "t": 1798706665009,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094425.009-568-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 152
+    },
+    {
+      "t": 1798706665349,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094425.349-569-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 226
+    },
+    {
+      "t": 1798706667241,
+      "kind": "api",
+      "endpoint": "login_login_check",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094427.242-570-login_login_check-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 53
+    },
+    {
+      "t": 1798706668528,
+      "kind": "api",
+      "endpoint": "user_get_summonboard_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094428.528-571-user_get_summonboard_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 0
+      },
+      "ms": 41
+    },
+    {
+      "t": 1798706672009,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094432.009-572-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798706672144,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20261231-094432.144-573-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33,
+      "routine": true
+    },
+    {
+      "t": 1798706672280,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094432.280-574-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 38
+    },
+    {
+      "t": 1798706672443,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094432.443-575-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798706672545,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094432.545-576-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798706676823,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20261231-094436.823-577-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 36
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.31-12.14.41AM-debug.log",
+    "bytes": 183768,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 171710,
+    "raw_bytes": 2583628,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20261231-093945.798-498-user_get_summonboard_condition-100000000.json",
+      "20261231-093947.225-499-user_learn_summonboard-100000000.json",
+      "20261231-093950.604-500-user_learn_summonboard-100000000.json",
+      "20261231-094016.828-501-user_get_summonboard_condition-100000000.json",
+      "20261231-094021.945-502-user_convert_summonboard_point-100000000.json",
+      "20261231-094023.756-503-user_learn_summonboard-100000000.json",
+      "20261231-094031.063-504-user_convert_summonboard_point-100000000.json",
+      "20261231-094032.488-505-user_learn_summonboard-100000000.json",
+      "20261231-094039.254-506-user_convert_summonboard_point-100000000.json",
+      "20261231-094040.168-507-user_learn_summonboard-100000000.json",
+      "20261231-094047.752-508-user_convert_summonboard_point-100000000.json",
+      "20261231-094048.664-509-user_learn_summonboard-100000000.json",
+      "20261231-094054.789-510-user_convert_summonboard_point-100000000.json",
+      "20261231-094056.247-511-user_learn_summonboard-100000000.json",
+      "20261231-094103.114-512-user_convert_summonboard_point-100000000.json",
+      "20261231-094104.233-513-user_learn_summonboard-100000000.json",
+      "20261231-094110.433-514-user_convert_summonboard_point-100000000.json",
+      "20261231-094111.913-515-user_learn_summonboard-100000000.json",
+      "20261231-094118.411-516-user_convert_summonboard_point-100000000.json",
+      "20261231-094119.239-517-user_learn_summonboard-100000000.json",
+      "20261231-094126.462-518-user_convert_summonboard_point-100000000.json",
+      "20261231-094127.376-519-user_learn_summonboard-100000000.json",
+      "20261231-094136.719-520-user_get_summonboard_condition-100000000.json",
+      "20261231-094139.870-521-user_convert_summonboard_point-100000000.json",
+      "20261231-094141.405-522-user_learn_summonboard-100000000.json",
+      "20261231-094147.725-523-user_convert_summonboard_point-100000000.json",
+      "20261231-094149.087-524-user_learn_summonboard-100000000.json",
+      "20261231-094158.413-525-user_convert_summonboard_point-100000000.json",
+      "20261231-094159.222-526-user_learn_summonboard-100000000.json",
+      "20261231-094206.705-527-user_convert_summonboard_point-100000000.json",
+      "20261231-094207.442-528-user_learn_summonboard-100000000.json",
+      "20261231-094213.875-529-user_convert_summonboard_point-100000000.json",
+      "20261231-094215.200-530-user_learn_summonboard-100000000.json",
+      "20261231-094221.580-531-user_convert_summonboard_point-100000000.json",
+      "20261231-094222.880-532-user_learn_summonboard-100000000.json",
+      "20261231-094230.261-533-user_convert_summonboard_point-100000000.json",
+      "20261231-094231.582-534-user_learn_summonboard-100000000.json",
+      "20261231-094238.451-535-user_convert_summonboard_point-100000000.json",
+      "20261231-094239.265-536-user_learn_summonboard-100000000.json",
+      "20261231-094244.983-537-user_convert_summonboard_point-100000000.json",
+      "20261231-094245.713-538-user_learn_summonboard-100000000.json",
+      "20261231-094248.275-539-user_learn_summonboard-100000000.json",
+      "20261231-094258.394-540-user_get_summonboard_condition-100000000.json",
+      "20261231-094301.997-541-user_convert_summonboard_point-100000000.json",
+      "20261231-094303.325-542-user_learn_summonboard-100000000.json",
+      "20261231-094309.517-543-user_convert_summonboard_point-100000000.json",
+      "20261231-094310.395-544-user_learn_summonboard-100000000.json",
+      "20261231-094316.720-545-user_convert_summonboard_point-100000000.json",
+      "20261231-094317.870-546-user_learn_summonboard-100000000.json",
+      "20261231-094324.841-547-user_convert_summonboard_point-100000000.json",
+      "20261231-094325.957-548-user_learn_summonboard-100000000.json",
+      "20261231-094332.827-549-user_convert_summonboard_point-100000000.json",
+      "20261231-094333.536-550-user_learn_summonboard-100000000.json",
+      "20261231-094339.904-551-user_convert_summonboard_point-100000000.json",
+      "20261231-094340.706-552-user_learn_summonboard-100000000.json",
+      "20261231-094401.901-553-master_get_master-100000000.json",
+      "20261231-094402.112-554-master_get_master-100000000.json",
+      "20261231-094402.414-555-master_check_update_cdn-100000000.json",
+      "20261231-094420.959-556-util_user_data-100000000.json",
+      "20261231-094421.163-557-useritem_get_equipment-100000000.json",
+      "20261231-094421.364-558-useritem_get_consume_item-100000000.json",
+      "20261231-094421.498-559-useritem_get_summon_beast-100000000.json",
+      "20261231-094421.631-560-useritem_get_passive_ability-100000000.json",
+      "20261231-094421.865-561-useritem_get_character-100000000.json",
+      "20261231-094423.918-562-user_get_party_info-100000000.json",
+      "20261231-094424.097-563-util_load_client_data-100000000.json",
+      "20261231-094424.261-564-useritem_get_stamp-100000000.json",
+      "20261231-094424.462-565-useritem_get_saying-100000000.json",
+      "20261231-094424.596-566-useritem_get_status_icon-100000000.json",
+      "20261231-094424.728-567-quest_field-100000000.json",
+      "20261231-094425.009-568-quest_world-100000000.json",
+      "20261231-094425.349-569-mission_get_mission-100000000.json",
+      "20261231-094427.242-570-login_login_check-100000000.json",
+      "20261231-094428.528-571-user_get_summonboard_condition-100000000.json",
+      "20261231-094432.009-572-quest_get_quest_schedule-100000000.json",
+      "20261231-094432.144-573-payment_get_products-100000000.json",
+      "20261231-094432.280-574-presentbox_get_list-100000000.json",
+      "20261231-094432.443-575-coop_get_list-100000000.json",
+      "20261231-094432.545-576-info_get_information_list-100000000.json",
+      "20261231-094436.823-577-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "carnifex00",
+  "install_id": "8HIBAxTZ",
+  "report_id": "20261231-084714-82d560"
+}
