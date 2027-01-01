@@ -1,0 +1,1346 @@
+{
+  "v": 1,
+  "sent_at": 1798843282148,
+  "title": "Game didn't count my tokens",
+  "description": "There are rewards for getting a certain amount of tokens and the game didn't count the ones I got. I had over 3k gold tokens but the quest completion in the missions showed I only got 150 of them",
+  "expected": "",
+  "steps": "",
+  "area": "other",
+  "problem": "other",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 453,
+    "name": "Encountering the Dark Dragon: Pitch"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000001",
+    "nickname": "Warrior",
+    "rank": 170,
+    "party": [
+      {
+        "id": 72,
+        "name": "Celes Chere"
+      },
+      {
+        "id": 186,
+        "name": "Leonora"
+      },
+      {
+        "id": 26,
+        "name": "Terra Branford"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 10"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "nAwBC0Qd",
+    "tester": "alessa_leonhart",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.6"
+    },
+    "server_version": "0.1.6",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.19"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 1735,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 10",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 9",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798841223835,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-230703.835-3221-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798841232676,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-230712.676-3222-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11599,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 114,
+      "field": {
+        "id": 453,
+        "name": "Encountering the Dark Dragon: Pitch"
+      }
+    },
+    {
+      "t": 1798841352085,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-230912.085-3223-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 373
+    },
+    {
+      "t": 1798841362597,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-230922.597-3224-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798841370491,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-230930.491-3225-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11599,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 147,
+      "field": {
+        "id": 453,
+        "name": "Encountering the Dark Dragon: Pitch"
+      }
+    },
+    {
+      "t": 1798841532157,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-231212.157-3226-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 373
+    },
+    {
+      "t": 1798841542658,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-231222.658-3227-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798841551006,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-231231.007-3228-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11599,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 125,
+      "field": {
+        "id": 453,
+        "name": "Encountering the Dark Dragon: Pitch"
+      }
+    },
+    {
+      "t": 1798841711192,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-231511.192-3229-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 355
+    },
+    {
+      "t": 1798841721719,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-231521.719-3230-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798841731636,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-231531.636-3231-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11599,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 138,
+      "field": {
+        "id": 453,
+        "name": "Encountering the Dark Dragon: Pitch"
+      }
+    },
+    {
+      "t": 1798841884111,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-231804.111-3232-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 361
+    },
+    {
+      "t": 1798841894633,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-231814.633-3233-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798841903053,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-231823.053-3234-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11599,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 138,
+      "field": {
+        "id": 453,
+        "name": "Encountering the Dark Dragon: Pitch"
+      }
+    },
+    {
+      "t": 1798842026484,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-232026.484-3235-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 348
+    },
+    {
+      "t": 1798842037026,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-232037.026-3236-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798842046472,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-232046.472-3237-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11599,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 133,
+      "field": {
+        "id": 453,
+        "name": "Encountering the Dark Dragon: Pitch"
+      }
+    },
+    {
+      "t": 1798842166150,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-232246.150-3238-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 384
+    },
+    {
+      "t": 1798842176684,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-232256.684-3239-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798842185392,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-232305.392-3240-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11599,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 110,
+      "field": {
+        "id": 453,
+        "name": "Encountering the Dark Dragon: Pitch"
+      }
+    },
+    {
+      "t": 1798842315138,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-232515.138-3241-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 371
+    },
+    {
+      "t": 1798842325646,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-232525.646-3242-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798842337620,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-232537.620-3243-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11599,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 137,
+      "field": {
+        "id": 453,
+        "name": "Encountering the Dark Dragon: Pitch"
+      }
+    },
+    {
+      "t": 1798842457572,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-232737.572-3244-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 433
+    },
+    {
+      "t": 1798842468001,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-232748.001-3245-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798842477519,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-232757.519-3246-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11599,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 141,
+      "field": {
+        "id": 453,
+        "name": "Encountering the Dark Dragon: Pitch"
+      }
+    },
+    {
+      "t": 1798842641234,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233041.234-3247-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 350
+    },
+    {
+      "t": 1798842651754,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233051.754-3248-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798842661459,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233101.459-3249-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 362
+    },
+    {
+      "t": 1798842665498,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233105.498-3250-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 38
+    },
+    {
+      "t": 1798842665870,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233105.870-3251-quest_field-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 453,
+        "difficulty_mode": 1
+      },
+      "ms": 136,
+      "field": {
+        "id": 453,
+        "name": "Encountering the Dark Dragon: Pitch"
+      }
+    },
+    {
+      "t": 1798842666075,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233106.075-3252-quest_get_quest_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 453,
+        "difficulty_mode": 1
+      },
+      "ms": 60,
+      "field": {
+        "id": 453,
+        "name": "Encountering the Dark Dragon: Pitch"
+      }
+    },
+    {
+      "t": 1798842677043,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233117.043-3253-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798842677179,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233117.179-3254-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 46
+    },
+    {
+      "t": 1798842687963,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233127.963-3255-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934893,
+        "count": 2
+      },
+      "ms": 69
+    },
+    {
+      "t": 1798842690991,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233130.991-3256-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934895,
+        "count": 8
+      },
+      "ms": 71
+    },
+    {
+      "t": 1798842694946,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233134.946-3257-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934897,
+        "count": 5
+      },
+      "ms": 68
+    },
+    {
+      "t": 1798842697878,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233137.878-3258-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934899,
+        "count": 5
+      },
+      "ms": 74
+    },
+    {
+      "t": 1798842700761,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233140.761-3259-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934900,
+        "count": 5
+      },
+      "ms": 69
+    },
+    {
+      "t": 1798842704567,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233144.567-3260-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934887,
+        "count": 5
+      },
+      "ms": 72
+    },
+    {
+      "t": 1798842707050,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233147.050-3261-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934888,
+        "count": 10
+      },
+      "ms": 72
+    },
+    {
+      "t": 1798842710102,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233150.102-3262-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934889,
+        "count": 10
+      },
+      "ms": 68
+    },
+    {
+      "t": 1798842712614,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233152.615-3263-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934890,
+        "count": 10
+      },
+      "ms": 70
+    },
+    {
+      "t": 1798842715064,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233155.064-3264-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934891,
+        "count": 10
+      },
+      "ms": 70
+    },
+    {
+      "t": 1798842717418,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233157.418-3265-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934892,
+        "count": 10
+      },
+      "ms": 114
+    },
+    {
+      "t": 1798842732880,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233212.880-3266-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934914,
+        "count": 99
+      },
+      "ms": 69
+    },
+    {
+      "t": 1798842737741,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233217.741-3267-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934916,
+        "count": 99
+      },
+      "ms": 70
+    },
+    {
+      "t": 1798842740894,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233220.894-3268-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934914,
+        "count": 54
+      },
+      "ms": 85
+    },
+    {
+      "t": 1798842745916,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233225.916-3269-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934915,
+        "count": 99
+      },
+      "ms": 76
+    },
+    {
+      "t": 1798842749263,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233229.263-3270-shop_purchase_equipment_shop_product-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 194,
+        "eqsi_id": 934913,
+        "count": 32
+      },
+      "ms": 67
+    },
+    {
+      "t": 1798842753281,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233233.281-3271-quest_get_event_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 262
+    },
+    {
+      "t": 1798842753730,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233233.730-3272-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798842758567,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233238.567-3273-quest_field-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 575,
+        "difficulty_mode": 1
+      },
+      "ms": 119,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798842758729,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233238.729-3274-quest_get_quest_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 575,
+        "difficulty_mode": 1
+      },
+      "ms": 68,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798842760128,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233240.128-3275-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 30
+    },
+    {
+      "t": 1798842760247,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233240.247-3276-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 55
+    },
+    {
+      "t": 1798842780947,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233300.947-3277-user_set_party_info-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 35
+    },
+    {
+      "t": 1798842782081,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233302.082-3278-friend_supporters-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 75
+    },
+    {
+      "t": 1798842790331,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233310.331-3279-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31622,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 99,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798842840972,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233400.973-3280-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 417
+    },
+    {
+      "t": 1798842851416,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233411.416-3281-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798842864835,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233424.835-3282-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 310
+    },
+    {
+      "t": 1798842869014,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233429.014-3283-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 35
+    },
+    {
+      "t": 1798842885702,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233445.702-3284-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798842885886,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233445.887-3285-shop_get_equipment_shop_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 35
+    },
+    {
+      "t": 1798842895233,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233455.233-3286-friend_supporters-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 67
+    },
+    {
+      "t": 1798842897847,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233457.848-3287-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 31623,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 114,
+      "field": {
+        "id": 575,
+        "name": "Trick or Treat 1"
+      }
+    },
+    {
+      "t": 1798842954576,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233554.576-3288-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 306
+    },
+    {
+      "t": 1798842965097,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233605.097-3289-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798842975432,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233615.432-3290-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 237
+    },
+    {
+      "t": 1798842978709,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233618.709-3291-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798842980594,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233620.594-3292-quest_get_event_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 356
+    },
+    {
+      "t": 1798842980607,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233620.950-3293-mission_get_mission-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 615
+    },
+    {
+      "t": 1798843004322,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233644.322-3294-quest_get_quest_schedule-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798843004411,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20270101-233644.411-3295-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22,
+      "routine": true
+    },
+    {
+      "t": 1798843004487,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233644.487-3296-presentbox_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 24
+    },
+    {
+      "t": 1798843004572,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233644.572-3297-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798843004616,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233644.616-3298-info_get_information_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798843010437,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233650.437-3299-info_get_information_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 21
+    },
+    {
+      "t": 1798843012150,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-233652.150-3300-info_get_information_detail-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 18
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2026.12.31-6.46.32PM-debug.log",
+    "bytes": 1048517,
+    "cut": true
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 294791,
+    "raw_bytes": 3922619,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20270101-230703.835-3221-util_save_client_data-100000001.json",
+      "20270101-230712.676-3222-quest_quest_start-100000001.json",
+      "20270101-230912.085-3223-quest_quest_end-100000001.json",
+      "20270101-230922.597-3224-util_save_client_data-100000001.json",
+      "20270101-230930.491-3225-quest_quest_start-100000001.json",
+      "20270101-231212.157-3226-quest_quest_end-100000001.json",
+      "20270101-231222.658-3227-util_save_client_data-100000001.json",
+      "20270101-231231.007-3228-quest_quest_start-100000001.json",
+      "20270101-231511.192-3229-quest_quest_end-100000001.json",
+      "20270101-231521.719-3230-util_save_client_data-100000001.json",
+      "20270101-231531.636-3231-quest_quest_start-100000001.json",
+      "20270101-231804.111-3232-quest_quest_end-100000001.json",
+      "20270101-231814.633-3233-util_save_client_data-100000001.json",
+      "20270101-231823.053-3234-quest_quest_start-100000001.json",
+      "20270101-232026.484-3235-quest_quest_end-100000001.json",
+      "20270101-232037.026-3236-util_save_client_data-100000001.json",
+      "20270101-232046.472-3237-quest_quest_start-100000001.json",
+      "20270101-232246.150-3238-quest_quest_end-100000001.json",
+      "20270101-232256.684-3239-util_save_client_data-100000001.json",
+      "20270101-232305.392-3240-quest_quest_start-100000001.json",
+      "20270101-232515.138-3241-quest_quest_end-100000001.json",
+      "20270101-232525.646-3242-util_save_client_data-100000001.json",
+      "20270101-232537.620-3243-quest_quest_start-100000001.json",
+      "20270101-232737.572-3244-quest_quest_end-100000001.json",
+      "20270101-232748.001-3245-util_save_client_data-100000001.json",
+      "20270101-232757.519-3246-quest_quest_start-100000001.json",
+      "20270101-233041.234-3247-quest_quest_end-100000001.json",
+      "20270101-233051.754-3248-util_save_client_data-100000001.json",
+      "20270101-233101.459-3249-quest_world-100000001.json",
+      "20270101-233105.498-3250-coop_get_list-100000001.json",
+      "20270101-233105.870-3251-quest_field-100000001.json",
+      "20270101-233106.075-3252-quest_get_quest_condition-100000001.json",
+      "20270101-233117.043-3253-shop_get_equipment_shop_list-100000001.json",
+      "20270101-233117.179-3254-shop_get_equipment_shop_products-100000001.json",
+      "20270101-233127.963-3255-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233130.991-3256-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233134.946-3257-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233137.878-3258-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233140.761-3259-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233144.567-3260-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233147.050-3261-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233150.102-3262-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233152.615-3263-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233155.064-3264-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233157.418-3265-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233212.880-3266-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233217.741-3267-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233220.894-3268-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233225.916-3269-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233229.263-3270-shop_purchase_equipment_shop_product-100000001.json",
+      "20270101-233233.281-3271-quest_get_event_list-100000001.json",
+      "20270101-233233.730-3272-shop_get_equipment_shop_list-100000001.json",
+      "20270101-233238.567-3273-quest_field-100000001.json",
+      "20270101-233238.729-3274-quest_get_quest_condition-100000001.json",
+      "20270101-233240.128-3275-shop_get_equipment_shop_list-100000001.json",
+      "20270101-233240.247-3276-shop_get_equipment_shop_products-100000001.json",
+      "20270101-233300.947-3277-user_set_party_info-100000001.json",
+      "20270101-233302.082-3278-friend_supporters-100000001.json",
+      "20270101-233310.331-3279-quest_quest_start-100000001.json",
+      "20270101-233400.973-3280-quest_quest_end-100000001.json",
+      "20270101-233411.416-3281-util_save_client_data-100000001.json",
+      "20270101-233424.835-3282-quest_world-100000001.json",
+      "20270101-233429.014-3283-coop_get_list-100000001.json",
+      "20270101-233445.702-3284-shop_get_equipment_shop_list-100000001.json",
+      "20270101-233445.887-3285-shop_get_equipment_shop_products-100000001.json",
+      "20270101-233455.233-3286-friend_supporters-100000001.json",
+      "20270101-233457.848-3287-quest_quest_start-100000001.json",
+      "20270101-233554.576-3288-quest_quest_end-100000001.json",
+      "20270101-233605.097-3289-util_save_client_data-100000001.json",
+      "20270101-233615.432-3290-quest_world-100000001.json",
+      "20270101-233618.709-3291-coop_get_list-100000001.json",
+      "20270101-233620.594-3292-quest_get_event_list-100000001.json",
+      "20270101-233620.950-3293-mission_get_mission-100000001.json",
+      "20270101-233644.322-3294-quest_get_quest_schedule-100000001.json",
+      "20270101-233644.411-3295-payment_get_products-100000001.json",
+      "20270101-233644.487-3296-presentbox_get_list-100000001.json",
+      "20270101-233644.572-3297-coop_get_list-100000001.json",
+      "20270101-233644.616-3298-info_get_information_list-100000001.json",
+      "20270101-233650.437-3299-info_get_information_list-100000001.json",
+      "20270101-233652.150-3300-info_get_information_detail-100000001.json"
+    ]
+  },
+  "reported_by": "alessa_leonhart",
+  "install_id": "nAwBC0Qd",
+  "report_id": "20270101-224130-10446b"
+}
