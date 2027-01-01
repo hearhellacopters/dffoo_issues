@@ -1,0 +1,1287 @@
+{
+  "v": 1,
+  "sent_at": 1798836487590,
+  "title": "Incorrect mission/map clear",
+  "description": "If I clear the last stage on a chapter, it counts that whole map as clear, but it also completes the mission, even if there are still stages remaining in the map. I don't know how much of this is intended.",
+  "expected": "Probably one of two things, maybe have the mission show clearing the last stage is what's required, or have it adjust so if both are required it shows both and triggers when both are done.",
+  "steps": "Get to the end stage without clearing every mission. I had 2 remaining when I completed it. Will try to recreate.",
+  "area": "missions",
+  "problem": "wrong_data",
+  "frequency": "once",
+  "error_code": 0,
+  "field": {
+    "id": 7,
+    "name": "Act 1 Ch. 7: Imber Manor"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": {
+    "t": 1798835685986,
+    "kind": "api",
+    "endpoint": "mission_get_mission_rewards",
+    "player_id": "100000000",
+    "status": 0,
+    "trace": "20270101-153445.986-404-mission_get_mission_rewards-100000000.json",
+    "device_type": 2,
+    "ver": 1035001,
+    "ms": 119
+  },
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Onion",
+    "rank": 54,
+    "party": [
+      {
+        "id": 115,
+        "name": "Cinque"
+      },
+      {
+        "id": 79,
+        "name": "Jecht"
+      },
+      {
+        "id": 80,
+        "name": "Lilisette"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 10"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "110.0.5481.154",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "09Bf4HcM",
+    "tester": "onion__knight",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26200",
+      "arch": "x64",
+      "cpu": "12th Gen Intel(R) Core(TM) i7-12650H",
+      "cores": 16,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.6"
+    },
+    "server_version": "0.1.6",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.19"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 153,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 10",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798834436103,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151356.103-354-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 659
+    },
+    {
+      "t": 1798834452615,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151412.615-355-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 508
+    },
+    {
+      "t": 1798834452649,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151413.123-356-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 529
+    },
+    {
+      "t": 1798834507078,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151507.078-357-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 104
+    },
+    {
+      "t": 1798834508956,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151508.957-358-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11801,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 236,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798834549700,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151549.700-359-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 698
+    },
+    {
+      "t": 1798834582152,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151622.152-360-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11801,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 245,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798834612216,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151652.216-361-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 679
+    },
+    {
+      "t": 1798834657390,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151737.390-362-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11801,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 267,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798834685283,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151805.283-363-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 749
+    },
+    {
+      "t": 1798834697230,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151817.230-364-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 433
+    },
+    {
+      "t": 1798834697432,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151817.663-365-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 284
+    },
+    {
+      "t": 1798834697799,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151817.799-366-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 7,
+        "difficulty_mode": 2
+      },
+      "ms": 516,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798834698426,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151818.427-367-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 7,
+        "difficulty_mode": 2
+      },
+      "ms": 137,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798834711183,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151831.183-368-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11610,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 239,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798834766189,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151926.189-369-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 628
+    },
+    {
+      "t": 1798834767139,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151927.139-370-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 491
+    },
+    {
+      "t": 1798834767218,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151927.630-371-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 469
+    },
+    {
+      "t": 1798834787834,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151947.834-372-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 174
+    },
+    {
+      "t": 1798834790000,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-151950.000-373-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11671,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 167,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798834885313,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152125.313-374-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 859
+    },
+    {
+      "t": 1798834895850,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152135.850-375-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 63
+    },
+    {
+      "t": 1798834925239,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152205.239-376-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 420
+    },
+    {
+      "t": 1798834925470,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152205.659-377-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 244
+    },
+    {
+      "t": 1798834963608,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152243.608-378-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11611,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 252,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798835107615,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152507.615-379-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 683
+    },
+    {
+      "t": 1798835108576,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152508.576-380-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 486
+    },
+    {
+      "t": 1798835108721,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152509.062-381-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 414
+    },
+    {
+      "t": 1798835109186,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152509.186-382-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 7,
+        "difficulty_mode": 2
+      },
+      "ms": 295,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798835109578,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152509.578-383-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 7,
+        "difficulty_mode": 2
+      },
+      "ms": 127,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798835116613,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152516.613-384-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 94
+    },
+    {
+      "t": 1798835118691,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152518.691-385-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11672,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 186,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798835222757,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152702.757-386-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 679
+    },
+    {
+      "t": 1798835227782,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152707.782-387-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 72
+    },
+    {
+      "t": 1798835238562,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152718.562-388-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 501
+    },
+    {
+      "t": 1798835238680,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152719.063-389-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 470
+    },
+    {
+      "t": 1798835298876,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-152818.876-390-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11612,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 261,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798835581169,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153301.170-391-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1045
+    },
+    {
+      "t": 1798835582958,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153302.958-392-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 591
+    },
+    {
+      "t": 1798835583124,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153303.550-393-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 518
+    },
+    {
+      "t": 1798835583694,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153303.694-394-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 7,
+        "difficulty_mode": 2
+      },
+      "ms": 345,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798835584159,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153304.159-395-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 7,
+        "difficulty_mode": 2
+      },
+      "ms": 146,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798835637530,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153357.530-396-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 117
+    },
+    {
+      "t": 1798835638220,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153358.220-397-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 466
+    },
+    {
+      "t": 1798835640526,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153400.526-398-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 62
+    },
+    {
+      "t": 1798835649418,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153409.418-399-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 89
+    },
+    {
+      "t": 1798835658725,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153418.725-400-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 457
+    },
+    {
+      "t": 1798835659276,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153419.276-401-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 93
+    },
+    {
+      "t": 1798835663167,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153423.167-402-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 493
+    },
+    {
+      "t": 1798835663197,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153423.661-403-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 964
+    },
+    {
+      "t": 1798835685986,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153445.986-404-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 119
+    },
+    {
+      "t": 1798835702451,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153502.451-405-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 108
+    },
+    {
+      "t": 1798835745051,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153545.052-406-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1798835932812,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153852.812-407-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 7,
+        "difficulty_mode": 2
+      },
+      "ms": 409,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798835932868,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153853.221-408-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 530
+    },
+    {
+      "t": 1798835933411,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153853.411-409-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 7,
+        "difficulty_mode": 2
+      },
+      "ms": 117,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798835951923,
+      "kind": "api",
+      "endpoint": "useritem_use_exp_item",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153911.924-410-useritem_use_exp_item-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 51
+      },
+      "ms": 186
+    },
+    {
+      "t": 1798835966418,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153926.418-411-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 470
+    },
+    {
+      "t": 1798835966554,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153926.888-412-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 384
+    },
+    {
+      "t": 1798835976444,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153936.444-413-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 112
+    },
+    {
+      "t": 1798835978325,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-153938.325-414-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11728,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 242,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798836011525,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154011.525-415-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 803
+    },
+    {
+      "t": 1798836015990,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154015.990-416-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 113
+    },
+    {
+      "t": 1798836026956,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154026.956-417-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 427
+    },
+    {
+      "t": 1798836027133,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154027.383-418-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 342
+    },
+    {
+      "t": 1798836037763,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154037.763-419-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 113
+    },
+    {
+      "t": 1798836039931,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154039.931-420-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 11729,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 241,
+      "field": {
+        "id": 7,
+        "name": "Act 1 Ch. 7: Imber Manor"
+      }
+    },
+    {
+      "t": 1798836061707,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154101.707-421-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 1
+      },
+      "ms": 88
+    },
+    {
+      "t": 1798836064362,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154104.362-422-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 70
+    },
+    {
+      "t": 1798836069465,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154109.465-423-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 445
+    },
+    {
+      "t": 1798836069492,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154109.910-424-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 881
+    },
+    {
+      "t": 1798836169275,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154249.275-425-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1798836173417,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154253.417-426-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 45
+    },
+    {
+      "t": 1798836173516,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20270101-154253.516-427-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 83,
+      "routine": true
+    },
+    {
+      "t": 1798836173651,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154253.651-428-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 59
+    },
+    {
+      "t": 1798836173817,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154253.817-429-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 48
+    },
+    {
+      "t": 1798836179433,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154259.433-430-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 79
+    },
+    {
+      "t": 1798836181279,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154301.279-431-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99999
+      },
+      "ms": 51
+    },
+    {
+      "t": 1798836184930,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154304.930-432-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 80
+    },
+    {
+      "t": 1798836184965,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-154305.010-433-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 100
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2027.01.01-1.14.53PM-debug.log",
+    "bytes": 128267,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 466978,
+    "raw_bytes": 7686528,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20270101-151356.103-354-quest_quest_end-100000000.json",
+      "20270101-151412.615-355-quest_world-100000000.json",
+      "20270101-151413.123-356-coop_get_list-100000000.json",
+      "20270101-151507.078-357-friend_supporters-100000000.json",
+      "20270101-151508.957-358-quest_quest_start-100000000.json",
+      "20270101-151549.700-359-quest_quest_end-100000000.json",
+      "20270101-151622.152-360-quest_quest_start-100000000.json",
+      "20270101-151652.216-361-quest_quest_end-100000000.json",
+      "20270101-151737.390-362-quest_quest_start-100000000.json",
+      "20270101-151805.283-363-quest_quest_end-100000000.json",
+      "20270101-151817.230-364-quest_world-100000000.json",
+      "20270101-151817.663-365-coop_get_list-100000000.json",
+      "20270101-151817.799-366-quest_field-100000000.json",
+      "20270101-151818.427-367-quest_get_quest_condition-100000000.json",
+      "20270101-151831.183-368-quest_quest_start-100000000.json",
+      "20270101-151926.189-369-quest_quest_end-100000000.json",
+      "20270101-151927.139-370-quest_world-100000000.json",
+      "20270101-151927.630-371-coop_get_list-100000000.json",
+      "20270101-151947.834-372-friend_supporters-100000000.json",
+      "20270101-151950.000-373-quest_quest_start-100000000.json",
+      "20270101-152125.313-374-quest_quest_end-100000000.json",
+      "20270101-152135.850-375-util_save_client_data-100000000.json",
+      "20270101-152205.239-376-quest_world-100000000.json",
+      "20270101-152205.659-377-coop_get_list-100000000.json",
+      "20270101-152243.608-378-quest_quest_start-100000000.json",
+      "20270101-152507.615-379-quest_quest_end-100000000.json",
+      "20270101-152508.576-380-quest_world-100000000.json",
+      "20270101-152509.062-381-coop_get_list-100000000.json",
+      "20270101-152509.186-382-quest_field-100000000.json",
+      "20270101-152509.578-383-quest_get_quest_condition-100000000.json",
+      "20270101-152516.613-384-friend_supporters-100000000.json",
+      "20270101-152518.691-385-quest_quest_start-100000000.json",
+      "20270101-152702.757-386-quest_quest_end-100000000.json",
+      "20270101-152707.782-387-util_save_client_data-100000000.json",
+      "20270101-152718.562-388-quest_world-100000000.json",
+      "20270101-152719.063-389-coop_get_list-100000000.json",
+      "20270101-152818.876-390-quest_quest_start-100000000.json",
+      "20270101-153301.170-391-quest_quest_end-100000000.json",
+      "20270101-153302.958-392-quest_world-100000000.json",
+      "20270101-153303.550-393-coop_get_list-100000000.json",
+      "20270101-153303.694-394-quest_field-100000000.json",
+      "20270101-153304.159-395-quest_get_quest_condition-100000000.json",
+      "20270101-153357.530-396-util_save_client_data-100000000.json",
+      "20270101-153358.220-397-quest_world-100000000.json",
+      "20270101-153400.526-398-coop_get_list-100000000.json",
+      "20270101-153409.418-399-util_save_client_data-100000000.json",
+      "20270101-153418.725-400-quest_get_event_list-100000000.json",
+      "20270101-153419.276-401-shop_get_equipment_shop_list-100000000.json",
+      "20270101-153423.167-402-quest_get_event_list-100000000.json",
+      "20270101-153423.661-403-mission_get_mission-100000000.json",
+      "20270101-153445.986-404-mission_get_mission_rewards-100000000.json",
+      "20270101-153502.451-405-coop_get_list-100000000.json",
+      "20270101-153545.052-406-coop_get_list-100000000.json",
+      "20270101-153852.812-407-quest_field-100000000.json",
+      "20270101-153853.221-408-coop_get_list-100000000.json",
+      "20270101-153853.411-409-quest_get_quest_condition-100000000.json",
+      "20270101-153911.924-410-useritem_use_exp_item-100000000.json",
+      "20270101-153926.418-411-quest_world-100000000.json",
+      "20270101-153926.888-412-coop_get_list-100000000.json",
+      "20270101-153936.444-413-friend_supporters-100000000.json",
+      "20270101-153938.325-414-quest_quest_start-100000000.json",
+      "20270101-154011.525-415-quest_quest_end-100000000.json",
+      "20270101-154015.990-416-util_save_client_data-100000000.json",
+      "20270101-154026.956-417-quest_world-100000000.json",
+      "20270101-154027.383-418-coop_get_list-100000000.json",
+      "20270101-154037.763-419-friend_supporters-100000000.json",
+      "20270101-154039.931-420-quest_quest_start-100000000.json",
+      "20270101-154101.707-421-quest_quest_continue-100000000.json",
+      "20270101-154104.362-422-coop_get_list-100000000.json",
+      "20270101-154109.465-423-quest_get_event_list-100000000.json",
+      "20270101-154109.910-424-mission_get_mission-100000000.json",
+      "20270101-154249.275-425-coop_get_list-100000000.json",
+      "20270101-154253.417-426-quest_get_quest_schedule-100000000.json",
+      "20270101-154253.516-427-payment_get_products-100000000.json",
+      "20270101-154253.651-428-presentbox_get_list-100000000.json",
+      "20270101-154253.817-429-info_get_information_list-100000000.json",
+      "20270101-154259.433-430-info_get_information_list-100000000.json",
+      "20270101-154301.279-431-info_get_information_detail-100000000.json",
+      "20270101-154304.930-432-coop_get_list-100000000.json",
+      "20270101-154305.010-433-info_get_information_detail-100000000.json"
+    ]
+  },
+  "reported_by": "onion__knight",
+  "install_id": "09Bf4HcM",
+  "report_id": "20270101-204809-6f59f1"
+}
