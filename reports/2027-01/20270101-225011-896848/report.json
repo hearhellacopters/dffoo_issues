@@ -1,0 +1,1255 @@
+{
+  "v": 1,
+  "sent_at": 1798843810470,
+  "title": "Gold coop token missions not incrementing",
+  "description": "Unable to obtain event rewards, as the missions are not giving gold coop credit.",
+  "expected": "",
+  "steps": "",
+  "area": "events",
+  "problem": "stuck",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 1147,
+    "name": "Gone with the Storm"
+  },
+  "quest_id": 0,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Jaxxonus",
+    "rank": 211,
+    "party": [
+      {
+        "id": 88,
+        "name": "Relm Arrowny"
+      },
+      {
+        "id": 188,
+        "name": "Xezat Matias Surgate"
+      },
+      {
+        "id": 69,
+        "name": "Edgar Roni Figaro"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 10"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "CBy4EpB1",
+    "tester": "jaxxonus",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-14700KF",
+      "cores": 28,
+      "memory_gb": 32,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.6"
+    },
+    "server_version": "0.1.6",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.19"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": true,
+    "log_level": "debug",
+    "uptime_minutes": 1782,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 10",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798842666543,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163106.543-1834-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798842676452,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163116.452-1835-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 173
+    },
+    {
+      "t": 1798842678168,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163118.168-1836-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1798842681720,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163121.721-1837-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 66
+    },
+    {
+      "t": 1798842713719,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163153.719-1838-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 3,
+        "current_six_party_num": 0
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798842718195,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163158.195-1839-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 3,
+        "current_six_party_num": 0
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798842721634,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163201.634-1840-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 71034,
+        "party_num": 3,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 74,
+      "field": {
+        "id": 1147,
+        "name": "Gone with the Storm"
+      }
+    },
+    {
+      "t": 1798842852511,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163412.511-1841-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 261
+    },
+    {
+      "t": 1798842863178,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163423.178-1842-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798842889524,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163449.524-1843-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 235
+    },
+    {
+      "t": 1798842891411,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163451.411-1844-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798842891781,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163451.782-1845-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1147,
+        "difficulty_mode": 1
+      },
+      "ms": 118,
+      "field": {
+        "id": 1147,
+        "name": "Gone with the Storm"
+      }
+    },
+    {
+      "t": 1798842891982,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163451.982-1846-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1147,
+        "difficulty_mode": 1
+      },
+      "ms": 31,
+      "field": {
+        "id": 1147,
+        "name": "Gone with the Storm"
+      }
+    },
+    {
+      "t": 1798842898393,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163458.393-1847-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 196
+    },
+    {
+      "t": 1798842898410,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163458.589-1848-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 439
+    },
+    {
+      "t": 1798842900588,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163500.588-1849-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 69
+    },
+    {
+      "t": 1798842919398,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163519.398-1850-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 3,
+        "current_six_party_num": 0
+      },
+      "ms": 29
+    },
+    {
+      "t": 1798842922402,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163522.403-1852-useritem_get_saying-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 36
+    },
+    {
+      "t": 1798842922429,
+      "kind": "api",
+      "endpoint": "quest_get_photon_authkey",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163522.438-1853-quest_get_photon_authkey-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798842923559,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163523.559-1856-friend_friends-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 42
+    },
+    {
+      "t": 1798842925205,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163525.205-1857-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 3,
+        "current_six_party_num": 0
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798842925322,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163525.322-1858-coop_create_coop_key-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 71035
+      },
+      "ms": 23,
+      "field": {
+        "id": 1147,
+        "name": "Gone with the Storm"
+      }
+    },
+    {
+      "t": 1798842925487,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163525.488-1860-coop_get_party-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 76
+    },
+    {
+      "t": 1798842926124,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163526.124-1861-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 71035,
+        "party_num": 3,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 89,
+      "field": {
+        "id": 1147,
+        "name": "Gone with the Storm"
+      }
+    },
+    {
+      "t": 1798843001721,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163641.721-1863-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 244
+    },
+    {
+      "t": 1798843012232,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163652.232-1864-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798843041732,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163721.732-1865-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 231
+    },
+    {
+      "t": 1798843043586,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163723.586-1866-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1798843048192,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163728.192-1868-useritem_get_saying-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 25
+    },
+    {
+      "t": 1798843048209,
+      "kind": "api",
+      "endpoint": "quest_get_photon_authkey",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163728.217-1869-quest_get_photon_authkey-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798843049335,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163729.335-1872-friend_friends-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 37
+    },
+    {
+      "t": 1798843051901,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163731.901-1873-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 3,
+        "current_six_party_num": 0
+      },
+      "ms": 31
+    },
+    {
+      "t": 1798843052027,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163732.027-1874-coop_create_coop_key-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 71035
+      },
+      "ms": 25,
+      "field": {
+        "id": 1147,
+        "name": "Gone with the Storm"
+      }
+    },
+    {
+      "t": 1798843052208,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163732.208-1876-coop_get_party-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 78
+    },
+    {
+      "t": 1798843052866,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163732.866-1877-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 71035,
+        "party_num": 3,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 83,
+      "field": {
+        "id": 1147,
+        "name": "Gone with the Storm"
+      }
+    },
+    {
+      "t": 1798843124372,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163844.372-1879-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 258
+    },
+    {
+      "t": 1798843134891,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-163854.891-1880-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 31
+    },
+    {
+      "t": 1798843494468,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164454.468-1881-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 177
+    },
+    {
+      "t": 1798843496653,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164456.653-1882-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 58
+    },
+    {
+      "t": 1798843497015,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164457.015-1883-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1147,
+        "difficulty_mode": 1
+      },
+      "ms": 105,
+      "field": {
+        "id": 1147,
+        "name": "Gone with the Storm"
+      }
+    },
+    {
+      "t": 1798843497190,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164457.190-1884-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1147,
+        "difficulty_mode": 1
+      },
+      "ms": 50,
+      "field": {
+        "id": 1147,
+        "name": "Gone with the Storm"
+      }
+    },
+    {
+      "t": 1798843499331,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164459.331-1885-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 185
+    },
+    {
+      "t": 1798843499341,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164459.516-1886-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 454
+    },
+    {
+      "t": 1798843503135,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164503.135-1887-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 71
+    },
+    {
+      "t": 1798843513836,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164513.836-1888-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798843513955,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164513.955-1889-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 30
+    },
+    {
+      "t": 1798843519385,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164519.385-1890-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798843519533,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164519.533-1891-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 74
+    },
+    {
+      "t": 1798843523094,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164523.094-1892-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 265
+    },
+    {
+      "t": 1798843523109,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164523.359-1893-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 449
+    },
+    {
+      "t": 1798843548735,
+      "kind": "api",
+      "endpoint": "quest_get_photon_authkey",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164548.735-1895-quest_get_photon_authkey-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798843548769,
+      "kind": "api",
+      "endpoint": "useritem_get_saying",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164548.769-1896-useritem_get_saying-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 15
+    },
+    {
+      "t": 1798843549905,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164549.905-1899-friend_friends-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 1
+      },
+      "ms": 35
+    },
+    {
+      "t": 1798843552327,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164552.327-1900-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 3,
+        "current_six_party_num": 0
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798843552436,
+      "kind": "api",
+      "endpoint": "coop_create_coop_key",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164552.436-1901-coop_create_coop_key-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 71035
+      },
+      "ms": 25,
+      "field": {
+        "id": 1147,
+        "name": "Gone with the Storm"
+      }
+    },
+    {
+      "t": 1798843552638,
+      "kind": "api",
+      "endpoint": "coop_get_party",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164552.638-1903-coop_get_party-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 77
+    },
+    {
+      "t": 1798843553272,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164553.272-1904-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 71035,
+        "party_num": 3,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 96,
+      "field": {
+        "id": 1147,
+        "name": "Gone with the Storm"
+      }
+    },
+    {
+      "t": 1798843618520,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164658.520-1906-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 252
+    },
+    {
+      "t": 1798843629029,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164709.029-1907-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 29
+    },
+    {
+      "t": 1798843640059,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164720.059-1908-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 179
+    },
+    {
+      "t": 1798843641972,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164721.972-1909-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798843645587,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164725.587-1910-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 193
+    },
+    {
+      "t": 1798843645605,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164725.780-1911-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 438
+    },
+    {
+      "t": 1798843657853,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164737.853-1912-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 23
+    },
+    {
+      "t": 1798843657933,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_products",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164737.933-1913-shop_get_equipment_shop_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": -1
+      },
+      "ms": 33
+    },
+    {
+      "t": 1798843672513,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164752.513-1914-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 130,
+        "eqsi_id": 915615,
+        "count": 99
+      },
+      "ms": 56
+    },
+    {
+      "t": 1798843674762,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164754.762-1915-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 130,
+        "eqsi_id": 915615,
+        "count": 99
+      },
+      "ms": 50
+    },
+    {
+      "t": 1798843677756,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164757.756-1916-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 130,
+        "eqsi_id": 915616,
+        "count": 15
+      },
+      "ms": 59
+    },
+    {
+      "t": 1798843681831,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164801.831-1917-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 130,
+        "eqsi_id": 915618,
+        "count": 2
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798843684630,
+      "kind": "api",
+      "endpoint": "shop_purchase_equipment_shop_product",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164804.630-1918-shop_purchase_equipment_shop_product-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "shop_type": 130,
+        "eqsi_id": 915620,
+        "count": 70
+      },
+      "ms": 41
+    },
+    {
+      "t": 1798843688298,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164808.298-1919-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 195
+    },
+    {
+      "t": 1798843688668,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164808.668-1920-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798843689240,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164809.240-1921-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 47
+    },
+    {
+      "t": 1798843695171,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164815.171-1922-quest_get_quest_schedule-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 24
+    },
+    {
+      "t": 1798843695253,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000000",
+      "status": 2210,
+      "trace": "20270101-164815.253-1923-payment_get_products-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18,
+      "routine": true
+    },
+    {
+      "t": 1798843695347,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164815.347-1924-presentbox_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 26
+    },
+    {
+      "t": 1798843695492,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164815.492-1925-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 33
+    },
+    {
+      "t": 1798843696232,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164816.232-1926-info_get_information_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 12
+    },
+    {
+      "t": 1798843697456,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164817.456-1927-info_get_information_detail-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 18
+    },
+    {
+      "t": 1798843705266,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270101-164825.266-1928-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2027.01.01-8.09.48AM-debug.log",
+    "bytes": 464696,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 554388,
+    "raw_bytes": 10661560,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20270101-163106.543-1834-util_save_client_data-100000000.json",
+      "20270101-163116.452-1835-quest_world-100000000.json",
+      "20270101-163118.168-1836-coop_get_list-100000000.json",
+      "20270101-163121.721-1837-friend_supporters-100000000.json",
+      "20270101-163153.719-1838-user_set_party_info-100000000.json",
+      "20270101-163158.195-1839-user_set_party_info-100000000.json",
+      "20270101-163201.634-1840-quest_quest_start-100000000.json",
+      "20270101-163412.511-1841-quest_quest_end-100000000.json",
+      "20270101-163423.178-1842-util_save_client_data-100000000.json",
+      "20270101-163449.524-1843-quest_world-100000000.json",
+      "20270101-163451.411-1844-coop_get_list-100000000.json",
+      "20270101-163451.782-1845-quest_field-100000000.json",
+      "20270101-163451.982-1846-quest_get_quest_condition-100000000.json",
+      "20270101-163458.393-1847-quest_get_event_list-100000000.json",
+      "20270101-163458.589-1848-mission_get_mission-100000000.json",
+      "20270101-163500.588-1849-mission_get_mission_rewards-100000000.json",
+      "20270101-163519.398-1850-user_set_party_info-100000000.json",
+      "20270101-163522.403-1852-useritem_get_saying-100000000.json",
+      "20270101-163522.438-1853-quest_get_photon_authkey-100000000.json",
+      "20270101-163523.559-1856-friend_friends-100000000.json",
+      "20270101-163525.205-1857-user_set_party_info-100000000.json",
+      "20270101-163525.322-1858-coop_create_coop_key-100000000.json",
+      "20270101-163525.488-1860-coop_get_party-100000000.json",
+      "20270101-163526.124-1861-quest_quest_start-100000000.json",
+      "20270101-163641.721-1863-quest_quest_end-100000000.json",
+      "20270101-163652.232-1864-util_save_client_data-100000000.json",
+      "20270101-163721.732-1865-quest_world-100000000.json",
+      "20270101-163723.586-1866-coop_get_list-100000000.json",
+      "20270101-163728.192-1868-useritem_get_saying-100000000.json",
+      "20270101-163728.217-1869-quest_get_photon_authkey-100000000.json",
+      "20270101-163729.335-1872-friend_friends-100000000.json",
+      "20270101-163731.901-1873-user_set_party_info-100000000.json",
+      "20270101-163732.027-1874-coop_create_coop_key-100000000.json",
+      "20270101-163732.208-1876-coop_get_party-100000000.json",
+      "20270101-163732.866-1877-quest_quest_start-100000000.json",
+      "20270101-163844.372-1879-quest_quest_end-100000000.json",
+      "20270101-163854.891-1880-util_save_client_data-100000000.json",
+      "20270101-164454.468-1881-quest_world-100000000.json",
+      "20270101-164456.653-1882-coop_get_list-100000000.json",
+      "20270101-164457.015-1883-quest_field-100000000.json",
+      "20270101-164457.190-1884-quest_get_quest_condition-100000000.json",
+      "20270101-164459.331-1885-quest_get_event_list-100000000.json",
+      "20270101-164459.516-1886-mission_get_mission-100000000.json",
+      "20270101-164503.135-1887-mission_get_mission_rewards-100000000.json",
+      "20270101-164513.836-1888-shop_get_equipment_shop_list-100000000.json",
+      "20270101-164513.955-1889-shop_get_equipment_shop_products-100000000.json",
+      "20270101-164519.385-1890-shop_get_equipment_shop_list-100000000.json",
+      "20270101-164519.533-1891-shop_get_equipment_shop_products-100000000.json",
+      "20270101-164523.094-1892-mission_get_mission-100000000.json",
+      "20270101-164523.359-1893-quest_get_event_list-100000000.json",
+      "20270101-164548.735-1895-quest_get_photon_authkey-100000000.json",
+      "20270101-164548.769-1896-useritem_get_saying-100000000.json",
+      "20270101-164549.905-1899-friend_friends-100000000.json",
+      "20270101-164552.327-1900-user_set_party_info-100000000.json",
+      "20270101-164552.436-1901-coop_create_coop_key-100000000.json",
+      "20270101-164552.638-1903-coop_get_party-100000000.json",
+      "20270101-164553.272-1904-quest_quest_start-100000000.json",
+      "20270101-164658.520-1906-quest_quest_end-100000000.json",
+      "20270101-164709.029-1907-util_save_client_data-100000000.json",
+      "20270101-164720.059-1908-quest_world-100000000.json",
+      "20270101-164721.972-1909-coop_get_list-100000000.json",
+      "20270101-164725.587-1910-quest_get_event_list-100000000.json",
+      "20270101-164725.780-1911-mission_get_mission-100000000.json",
+      "20270101-164737.853-1912-shop_get_equipment_shop_list-100000000.json",
+      "20270101-164737.933-1913-shop_get_equipment_shop_products-100000000.json",
+      "20270101-164752.513-1914-shop_purchase_equipment_shop_product-100000000.json",
+      "20270101-164754.762-1915-shop_purchase_equipment_shop_product-100000000.json",
+      "20270101-164757.756-1916-shop_purchase_equipment_shop_product-100000000.json",
+      "20270101-164801.831-1917-shop_purchase_equipment_shop_product-100000000.json",
+      "20270101-164804.630-1918-shop_purchase_equipment_shop_product-100000000.json",
+      "20270101-164808.298-1919-quest_get_event_list-100000000.json",
+      "20270101-164808.668-1920-shop_get_equipment_shop_list-100000000.json",
+      "20270101-164809.240-1921-coop_get_list-100000000.json",
+      "20270101-164815.171-1922-quest_get_quest_schedule-100000000.json",
+      "20270101-164815.253-1923-payment_get_products-100000000.json",
+      "20270101-164815.347-1924-presentbox_get_list-100000000.json",
+      "20270101-164815.492-1925-info_get_information_list-100000000.json",
+      "20270101-164816.232-1926-info_get_information_list-100000000.json",
+      "20270101-164817.456-1927-info_get_information_detail-100000000.json",
+      "20270101-164825.266-1928-coop_get_list-100000000.json"
+    ]
+  },
+  "reported_by": "jaxxonus",
+  "install_id": "CBy4EpB1",
+  "report_id": "20270101-225011-896848"
+}
