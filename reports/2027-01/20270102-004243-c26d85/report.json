@@ -1,0 +1,1296 @@
+{
+  "v": 1,
+  "sent_at": 1798850562619,
+  "title": "Ramza visual bug",
+  "description": "At the end of the cutscene where Ramza joins you in his lost chapter, he does a pose that makes his torso twist around unnaturally.",
+  "expected": "",
+  "steps": "",
+  "area": "other",
+  "problem": "visual",
+  "frequency": "",
+  "error_code": 0,
+  "field": {
+    "id": 220,
+    "name": "Lost Chapter: The Hero of Ivalice"
+  },
+  "quest_id": 0,
+  "characters": [
+    {
+      "id": 46,
+      "name": "Ramza Beoulve"
+    }
+  ],
+  "moment": {
+    "t": 1798850408760,
+    "kind": "api",
+    "endpoint": "quest_quest_start",
+    "player_id": "100000001",
+    "status": 0,
+    "trace": "20270101-184008.760-4901-quest_quest_start-100000001.json",
+    "device_type": 2,
+    "ver": 1035001,
+    "ids": {
+      "quest_id": 27657,
+      "party_num": 0,
+      "support_user_id": 0,
+      "difficulty_mode": 1,
+      "use_skip_ticket_id": 0,
+      "instance_id": 0
+    },
+    "ms": 66,
+    "field": {
+      "id": 220,
+      "name": "Lost Chapter: The Hero of Ivalice"
+    }
+  },
+  "player": {
+    "player_id": "100000001",
+    "nickname": "Wyman",
+    "rank": 137,
+    "party": [
+      {
+        "id": 46,
+        "name": "Ramza Beoulve"
+      },
+      {
+        "id": 10,
+        "name": "Warrior of Light"
+      },
+      {
+        "id": 49,
+        "name": "Faris Scherwiz"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 10"
+  },
+  "browser": {
+    "name": "Game web view",
+    "version": "159.0.8154.107",
+    "os": "Android"
+  },
+  "server": {
+    "install_id": "edxubQwk",
+    "tester": "_wyman",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 10 Home",
+      "os_release": "10.0.19045",
+      "arch": "x64",
+      "cpu": "11th Gen Intel(R) Core(TM) i5-11400F @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 32,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.6"
+    },
+    "server_version": "0.1.6",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.19"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 1248,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 10",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "unlisted",
+        "action": "refuse"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": []
+  },
+  "trail": [
+    {
+      "t": 1798849897490,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183137.490-4832-quest_field-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 9,
+        "difficulty_mode": 2
+      },
+      "ms": 97,
+      "field": {
+        "id": 9,
+        "name": "Act 1 Ch. 9: Utopia Niveus"
+      }
+    },
+    {
+      "t": 1798849897694,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183137.694-4833-quest_get_quest_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 9,
+        "difficulty_mode": 2
+      },
+      "ms": 45,
+      "field": {
+        "id": 9,
+        "name": "Act 1 Ch. 9: Utopia Niveus"
+      }
+    },
+    {
+      "t": 1798849903124,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183143.124-4834-friend_supporters-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 40
+    },
+    {
+      "t": 1798849904608,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183144.608-4835-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 15720,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 70,
+      "field": {
+        "id": 9,
+        "name": "Act 1 Ch. 9: Utopia Niveus"
+      }
+    },
+    {
+      "t": 1798849917837,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183157.837-4836-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 219
+    },
+    {
+      "t": 1798849922350,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183202.350-4837-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798849932433,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183212.433-4838-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 138
+    },
+    {
+      "t": 1798849932614,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183212.614-4839-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798849936415,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183216.415-4840-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 15730,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 72,
+      "field": {
+        "id": 9,
+        "name": "Act 1 Ch. 9: Utopia Niveus"
+      }
+    },
+    {
+      "t": 1798849936932,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183216.932-4841-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 211
+    },
+    {
+      "t": 1798849946006,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183226.006-4842-friend_supporters-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798849947517,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183227.517-4843-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 15665,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 65,
+      "field": {
+        "id": 9,
+        "name": "Act 1 Ch. 9: Utopia Niveus"
+      }
+    },
+    {
+      "t": 1798849988722,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183308.722-4844-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 197
+    },
+    {
+      "t": 1798849999255,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183319.255-4845-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798850010508,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183330.508-4846-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 177
+    },
+    {
+      "t": 1798850010737,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183330.737-4847-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798850019558,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183339.558-4848-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 15639,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 64,
+      "field": {
+        "id": 9,
+        "name": "Act 1 Ch. 9: Utopia Niveus"
+      }
+    },
+    {
+      "t": 1798850050479,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183410.479-4849-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 194
+    },
+    {
+      "t": 1798850050944,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183410.944-4850-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 134
+    },
+    {
+      "t": 1798850051082,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183411.082-4851-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798850055839,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183415.839-4852-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 15732,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 62,
+      "field": {
+        "id": 9,
+        "name": "Act 1 Ch. 9: Utopia Niveus"
+      }
+    },
+    {
+      "t": 1798850056600,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183416.600-4853-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 215
+    },
+    {
+      "t": 1798850061494,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183421.494-4854-mission_get_mission-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 188
+    },
+    {
+      "t": 1798850061504,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183421.682-4855-quest_get_event_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 336
+    },
+    {
+      "t": 1798850063849,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183423.849-4856-mission_get_mission_rewards-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798850067956,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183427.956-4857-gacha_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 27
+    },
+    {
+      "t": 1798850074043,
+      "kind": "api",
+      "endpoint": "gacha_draw",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183434.043-4858-gacha_draw-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "gacha_id": 2972,
+        "payment_type": 99
+      },
+      "ms": 51
+    },
+    {
+      "t": 1798850079582,
+      "kind": "api",
+      "endpoint": "gacha_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183439.582-4859-gacha_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 26
+    },
+    {
+      "t": 1798850084864,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183444.864-4860-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 130
+    },
+    {
+      "t": 1798850085007,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183445.007-4861-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798850100587,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183500.587-4862-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798850113972,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183513.972-4863-quest_get_event_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 140
+    },
+    {
+      "t": 1798850114299,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183514.299-4864-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798850119171,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183519.171-4865-quest_get_event_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 144
+    },
+    {
+      "t": 1798850119390,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183519.390-4866-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798850121481,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183521.481-4867-quest_get_field_reward-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 516
+      },
+      "ms": 70
+    },
+    {
+      "t": 1798850127558,
+      "kind": "api",
+      "endpoint": "quest_get_field_reward",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183527.558-4868-quest_get_field_reward-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_group_id": 517
+      },
+      "ms": 66
+    },
+    {
+      "t": 1798850174216,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183614.216-4869-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798850174227,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183614.236-4870-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 34
+    },
+    {
+      "t": 1798850174341,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183614.341-4871-quest_field-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 10,
+        "difficulty_mode": 2
+      },
+      "ms": 214,
+      "field": {
+        "id": 10,
+        "name": "Act 1 Ch. 10: Abandoned Petalum"
+      }
+    },
+    {
+      "t": 1798850174878,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183614.878-4872-quest_get_quest_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 10,
+        "difficulty_mode": 2
+      },
+      "ms": 62,
+      "field": {
+        "id": 10,
+        "name": "Act 1 Ch. 10: Abandoned Petalum"
+      }
+    },
+    {
+      "t": 1798850175216,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183615.216-4873-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798850176651,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183616.651-4874-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798850177686,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183617.686-4875-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    },
+    {
+      "t": 1798850177847,
+      "kind": "api",
+      "endpoint": "friend_following_users",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183617.847-4876-friend_following_users-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0
+      },
+      "ms": 28
+    },
+    {
+      "t": 1798850177859,
+      "kind": "api",
+      "endpoint": "friend_friends",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183617.875-4877-friend_friends-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0,
+        "ope_mode": 0
+      },
+      "ms": 40
+    },
+    {
+      "t": 1798850177860,
+      "kind": "api",
+      "endpoint": "friend_followers",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183617.899-4878-friend_followers-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "page": 0
+      },
+      "ms": 61
+    },
+    {
+      "t": 1798850184115,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183624.115-4879-quest_get_event_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 141
+    },
+    {
+      "t": 1798850184369,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183624.369-4880-shop_get_equipment_shop_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798850192574,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183632.574-4881-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798850194726,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183634.726-4882-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798850194840,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183634.840-4883-quest_field-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 220,
+        "difficulty_mode": 2
+      },
+      "ms": 73,
+      "field": {
+        "id": 220,
+        "name": "Lost Chapter: The Hero of Ivalice"
+      }
+    },
+    {
+      "t": 1798850195020,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183635.020-4884-quest_get_quest_condition-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 220,
+        "difficulty_mode": 2
+      },
+      "ms": 43,
+      "field": {
+        "id": 220,
+        "name": "Lost Chapter: The Hero of Ivalice"
+      }
+    },
+    {
+      "t": 1798850196608,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183636.608-4885-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798850203569,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183643.569-4886-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 27656,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 61,
+      "field": {
+        "id": 220,
+        "name": "Lost Chapter: The Hero of Ivalice"
+      }
+    },
+    {
+      "t": 1798850257048,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183737.048-4887-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 201
+    },
+    {
+      "t": 1798850257551,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183737.551-4888-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 165
+    },
+    {
+      "t": 1798850257748,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183737.748-4889-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798850270997,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183750.997-4890-user_set_party_info-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 0
+      },
+      "ms": 25
+    },
+    {
+      "t": 1798850274034,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183754.034-4891-friend_supporters-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 43
+    },
+    {
+      "t": 1798850275611,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183755.611-4892-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 27636,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 2,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 78,
+      "field": {
+        "id": 220,
+        "name": "Lost Chapter: The Hero of Ivalice"
+      }
+    },
+    {
+      "t": 1798850320466,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183840.466-4893-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 218
+    },
+    {
+      "t": 1798850331638,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183851.638-4894-util_save_client_data-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798850348604,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183908.604-4895-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 134
+    },
+    {
+      "t": 1798850348800,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183908.800-4896-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 19
+    },
+    {
+      "t": 1798850353253,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183913.253-4897-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 27657,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 62,
+      "field": {
+        "id": 220,
+        "name": "Lost Chapter: The Hero of Ivalice"
+      }
+    },
+    {
+      "t": 1798850398878,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183958.878-4898-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 203
+    },
+    {
+      "t": 1798850399408,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183959.408-4899-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 189
+    },
+    {
+      "t": 1798850399592,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-183959.597-4900-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 28
+    },
+    {
+      "t": 1798850408760,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-184008.760-4901-quest_quest_start-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 27657,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 66,
+      "field": {
+        "id": 220,
+        "name": "Lost Chapter: The Hero of Ivalice"
+      }
+    },
+    {
+      "t": 1798850441647,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-184041.647-4902-quest_quest_end-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 183
+    },
+    {
+      "t": 1798850442145,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-184042.146-4903-quest_world-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 131
+    },
+    {
+      "t": 1798850442353,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-184042.353-4904-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 20
+    },
+    {
+      "t": 1798850448052,
+      "kind": "api",
+      "endpoint": "quest_get_quest_schedule",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-184048.052-4905-quest_get_quest_schedule-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798850448119,
+      "kind": "api",
+      "endpoint": "payment_get_products",
+      "player_id": "100000001",
+      "status": 2210,
+      "trace": "20270101-184048.119-4906-payment_get_products-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 16,
+      "routine": true
+    },
+    {
+      "t": 1798850448202,
+      "kind": "api",
+      "endpoint": "presentbox_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-184048.202-4907-presentbox_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "count": 0,
+        "page": 0,
+        "category_id": 0
+      },
+      "ms": 19
+    },
+    {
+      "t": 1798850448337,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-184048.337-4908-info_get_information_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 18
+    },
+    {
+      "t": 1798850449762,
+      "kind": "api",
+      "endpoint": "info_get_information_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-184049.762-4909-info_get_information_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 17
+    },
+    {
+      "t": 1798850450800,
+      "kind": "api",
+      "endpoint": "info_get_information_detail",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-184050.800-4910-info_get_information_detail-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "info_id": 99994
+      },
+      "ms": 15
+    },
+    {
+      "t": 1798850458572,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000001",
+      "status": 0,
+      "trace": "20270101-184058.572-4911-coop_get_list-100000001.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 22
+    }
+  ],
+  "screenshots": [],
+  "server_log": {
+    "from": "current",
+    "name": "2027.01.01-8.01.50AM-debug.log",
+    "bytes": 1048467,
+    "cut": true
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 402067,
+    "raw_bytes": 6006469,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20270101-183137.490-4832-quest_field-100000001.json",
+      "20270101-183137.694-4833-quest_get_quest_condition-100000001.json",
+      "20270101-183143.124-4834-friend_supporters-100000001.json",
+      "20270101-183144.608-4835-quest_quest_start-100000001.json",
+      "20270101-183157.837-4836-quest_quest_end-100000001.json",
+      "20270101-183202.350-4837-util_save_client_data-100000001.json",
+      "20270101-183212.433-4838-quest_world-100000001.json",
+      "20270101-183212.614-4839-coop_get_list-100000001.json",
+      "20270101-183216.415-4840-quest_quest_start-100000001.json",
+      "20270101-183216.932-4841-quest_quest_end-100000001.json",
+      "20270101-183226.006-4842-friend_supporters-100000001.json",
+      "20270101-183227.517-4843-quest_quest_start-100000001.json",
+      "20270101-183308.722-4844-quest_quest_end-100000001.json",
+      "20270101-183319.255-4845-util_save_client_data-100000001.json",
+      "20270101-183330.508-4846-quest_world-100000001.json",
+      "20270101-183330.737-4847-coop_get_list-100000001.json",
+      "20270101-183339.558-4848-quest_quest_start-100000001.json",
+      "20270101-183410.479-4849-quest_quest_end-100000001.json",
+      "20270101-183410.944-4850-quest_world-100000001.json",
+      "20270101-183411.082-4851-coop_get_list-100000001.json",
+      "20270101-183415.839-4852-quest_quest_start-100000001.json",
+      "20270101-183416.600-4853-quest_quest_end-100000001.json",
+      "20270101-183421.494-4854-mission_get_mission-100000001.json",
+      "20270101-183421.682-4855-quest_get_event_list-100000001.json",
+      "20270101-183423.849-4856-mission_get_mission_rewards-100000001.json",
+      "20270101-183427.956-4857-gacha_get_list-100000001.json",
+      "20270101-183434.043-4858-gacha_draw-100000001.json",
+      "20270101-183439.582-4859-gacha_get_list-100000001.json",
+      "20270101-183444.864-4860-quest_world-100000001.json",
+      "20270101-183445.007-4861-coop_get_list-100000001.json",
+      "20270101-183500.587-4862-coop_get_list-100000001.json",
+      "20270101-183513.972-4863-quest_get_event_list-100000001.json",
+      "20270101-183514.299-4864-shop_get_equipment_shop_list-100000001.json",
+      "20270101-183519.171-4865-quest_get_event_list-100000001.json",
+      "20270101-183519.390-4866-shop_get_equipment_shop_list-100000001.json",
+      "20270101-183521.481-4867-quest_get_field_reward-100000001.json",
+      "20270101-183527.558-4868-quest_get_field_reward-100000001.json",
+      "20270101-183614.216-4869-coop_get_list-100000001.json",
+      "20270101-183614.236-4870-util_save_client_data-100000001.json",
+      "20270101-183614.341-4871-quest_field-100000001.json",
+      "20270101-183614.878-4872-quest_get_quest_condition-100000001.json",
+      "20270101-183615.216-4873-util_save_client_data-100000001.json",
+      "20270101-183616.651-4874-util_save_client_data-100000001.json",
+      "20270101-183617.686-4875-coop_get_list-100000001.json",
+      "20270101-183617.847-4876-friend_following_users-100000001.json",
+      "20270101-183617.875-4877-friend_friends-100000001.json",
+      "20270101-183617.899-4878-friend_followers-100000001.json",
+      "20270101-183624.115-4879-quest_get_event_list-100000001.json",
+      "20270101-183624.369-4880-shop_get_equipment_shop_list-100000001.json",
+      "20270101-183632.574-4881-coop_get_list-100000001.json",
+      "20270101-183634.726-4882-util_save_client_data-100000001.json",
+      "20270101-183634.840-4883-quest_field-100000001.json",
+      "20270101-183635.020-4884-quest_get_quest_condition-100000001.json",
+      "20270101-183636.608-4885-util_save_client_data-100000001.json",
+      "20270101-183643.569-4886-quest_quest_start-100000001.json",
+      "20270101-183737.048-4887-quest_quest_end-100000001.json",
+      "20270101-183737.551-4888-quest_world-100000001.json",
+      "20270101-183737.748-4889-coop_get_list-100000001.json",
+      "20270101-183750.997-4890-user_set_party_info-100000001.json",
+      "20270101-183754.034-4891-friend_supporters-100000001.json",
+      "20270101-183755.611-4892-quest_quest_start-100000001.json",
+      "20270101-183840.466-4893-quest_quest_end-100000001.json",
+      "20270101-183851.638-4894-util_save_client_data-100000001.json",
+      "20270101-183908.604-4895-quest_world-100000001.json",
+      "20270101-183908.800-4896-coop_get_list-100000001.json",
+      "20270101-183913.253-4897-quest_quest_start-100000001.json",
+      "20270101-183958.878-4898-quest_quest_end-100000001.json",
+      "20270101-183959.408-4899-quest_world-100000001.json",
+      "20270101-183959.597-4900-coop_get_list-100000001.json",
+      "20270101-184008.760-4901-quest_quest_start-100000001.json",
+      "20270101-184041.647-4902-quest_quest_end-100000001.json",
+      "20270101-184042.146-4903-quest_world-100000001.json",
+      "20270101-184042.353-4904-coop_get_list-100000001.json",
+      "20270101-184048.052-4905-quest_get_quest_schedule-100000001.json",
+      "20270101-184048.119-4906-payment_get_products-100000001.json",
+      "20270101-184048.202-4907-presentbox_get_list-100000001.json",
+      "20270101-184048.337-4908-info_get_information_list-100000001.json",
+      "20270101-184049.762-4909-info_get_information_list-100000001.json",
+      "20270101-184050.800-4910-info_get_information_detail-100000001.json",
+      "20270101-184058.572-4911-coop_get_list-100000001.json"
+    ]
+  },
+  "reported_by": "_wyman",
+  "install_id": "edxubQwk",
+  "report_id": "20270102-004243-c26d85"
+}
