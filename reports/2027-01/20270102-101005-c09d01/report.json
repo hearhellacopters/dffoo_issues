@@ -1,0 +1,1339 @@
+{
+  "v": 1,
+  "sent_at": 1798884603014,
+  "title": "Incorrect battle start",
+  "description": "I did a check and this battle and all Shinryu battles against this group are actually wrong. Both dragons open with Photon Wings. Only Dragon A is suppose to open with that move while Dragon B acts as normal.",
+  "expected": "https://youtu.be/QNmMgdXxPXk?t=220\nhttps://youtu.be/EfCz2lFYij4?t=14\nhttps://youtu.be/XSX9npmneoA?t=11",
+  "steps": "",
+  "area": "events",
+  "problem": "wrong_data",
+  "frequency": "always",
+  "error_code": 0,
+  "field": {
+    "id": 1868,
+    "name": "Recurring World HARD"
+  },
+  "quest_id": 72458,
+  "characters": [],
+  "moment": null,
+  "player": {
+    "player_id": "100000000",
+    "nickname": "Shido",
+    "rank": 841,
+    "party": [
+      {
+        "id": 29,
+        "name": "Seymour Guado"
+      },
+      {
+        "id": 3,
+        "name": "Yuna"
+      },
+      {
+        "id": 71,
+        "name": "Irvine Kinneas"
+      }
+    ],
+    "open_quest": null
+  },
+  "client": {
+    "os": "Android",
+    "ver": 1035001,
+    "build": "GL 1.35.1 Android client, update 10"
+  },
+  "browser": {
+    "name": "Firefox",
+    "version": "162.0",
+    "os": "Windows"
+  },
+  "server": {
+    "install_id": "80KEfnco",
+    "tester": "shido",
+    "system": {
+      "platform": "win32",
+      "os": "Windows 11 Home",
+      "os_release": "10.0.26300",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "cores": 12,
+      "memory_gb": 16,
+      "node": "v24.24.0",
+      "packaged": true,
+      "server_version": "0.1.6"
+    },
+    "server_version": "0.1.6",
+    "game_version": "GL",
+    "mver": 35500100,
+    "patches": [
+      {
+        "name": "Default_GL_Patch",
+        "patch_version": "0.0.19"
+      }
+    ],
+    "assets": {
+      "Android": true,
+      "iOS": false
+    },
+    "coop": false,
+    "log_level": "debug",
+    "uptime_minutes": 298,
+    "builds": [
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 10",
+        "action": "allow"
+      },
+      {
+        "os": "Android",
+        "label": "GL 1.35.1 Android client, update 8",
+        "action": "allow"
+      }
+    ],
+    "errors": [
+      "[warn] [6.23.39] JSON API data did NOT pass validation.",
+      "[warn] [6.23.39] Requested URL: /api/quest/quest_skip.api",
+      "[warn] [6.23.39] must have required property 'ins_id'"
+    ]
+  },
+  "trail": [
+    {
+      "t": 1798882367138,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183247.138-1095-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 97
+    },
+    {
+      "t": 1798882370513,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183250.513-1096-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 918
+    },
+    {
+      "t": 1798882371714,
+      "kind": "api",
+      "endpoint": "shop_get_equipment_shop_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183251.714-1097-shop_get_equipment_shop_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 49
+    },
+    {
+      "t": 1798882379375,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183259.375-1098-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1868,
+        "difficulty_mode": 1
+      },
+      "ms": 357,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798882379774,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183259.774-1099-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1868,
+        "difficulty_mode": 1
+      },
+      "ms": 344,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798882390018,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183310.018-1100-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 1
+      },
+      "ms": 67
+    },
+    {
+      "t": 1798882391235,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183311.235-1101-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 168
+    },
+    {
+      "t": 1798882394082,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183314.082-1102-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72452,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 353,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798882449742,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183409.742-1103-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 911
+    },
+    {
+      "t": 1798882460257,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183420.257-1104-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 69
+    },
+    {
+      "t": 1798882476935,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183436.935-1105-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 788
+    },
+    {
+      "t": 1798882479941,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183439.941-1106-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 51
+    },
+    {
+      "t": 1798882487992,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183447.992-1107-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 1
+      },
+      "ms": 142
+    },
+    {
+      "t": 1798882489223,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183449.223-1108-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 237
+    },
+    {
+      "t": 1798882498655,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183458.655-1109-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72453,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 637,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798882571244,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183611.244-1110-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1055
+    },
+    {
+      "t": 1798882582444,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183622.444-1111-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1798882597905,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183637.906-1112-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 771
+    },
+    {
+      "t": 1798882600847,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183640.847-1113-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 60
+    },
+    {
+      "t": 1798882608295,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183648.295-1114-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 1
+      },
+      "ms": 103
+    },
+    {
+      "t": 1798882609575,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183649.575-1115-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 208
+    },
+    {
+      "t": 1798882617903,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183657.903-1116-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72454,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 405,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798882716771,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183836.771-1117-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1158
+    },
+    {
+      "t": 1798882727285,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183847.285-1118-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 65
+    },
+    {
+      "t": 1798882739325,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183859.325-1119-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 771
+    },
+    {
+      "t": 1798882742472,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183902.472-1120-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 58
+    },
+    {
+      "t": 1798882742842,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183902.842-1121-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1868,
+        "difficulty_mode": 1
+      },
+      "ms": 447,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798882743343,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183903.343-1122-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1868,
+        "difficulty_mode": 1
+      },
+      "ms": 341,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798882756416,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183916.416-1123-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 1,
+        "current_six_party_num": 1
+      },
+      "ms": 90
+    },
+    {
+      "t": 1798882764836,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183924.836-1124-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 238
+    },
+    {
+      "t": 1798882767795,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-183927.795-1125-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72454,
+        "party_num": 1,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 422,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798882875953,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184115.953-1126-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1301
+    },
+    {
+      "t": 1798882886464,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184126.464-1127-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 104
+    },
+    {
+      "t": 1798882898775,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184138.775-1128-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 981
+    },
+    {
+      "t": 1798882902355,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184142.355-1129-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 103
+    },
+    {
+      "t": 1798882920666,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184200.666-1130-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 94
+    },
+    {
+      "t": 1798882925097,
+      "kind": "api",
+      "endpoint": "useritem_set_equipment",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184205.097-1131-useritem_set_equipment-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "chara_id": 71,
+        "ins_weapon_id": 100013202,
+        "ins_guard_id": 100013423,
+        "ins_skin_id": 0,
+        "favorite_num": 0,
+        "weapon_skin_id": 3204,
+        "decoration_skin_id": -1
+      },
+      "ms": 69
+    },
+    {
+      "t": 1798882929397,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184209.397-1132-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 174
+    },
+    {
+      "t": 1798882934428,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184214.428-1133-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72455,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 384,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798883051640,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184411.641-1134-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1597
+    },
+    {
+      "t": 1798883062180,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184422.180-1135-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 63
+    },
+    {
+      "t": 1798883072520,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184432.520-1136-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 890
+    },
+    {
+      "t": 1798883075901,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184435.901-1137-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 78
+    },
+    {
+      "t": 1798883076253,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184436.253-1138-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1868,
+        "difficulty_mode": 1
+      },
+      "ms": 438,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798883076775,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184436.775-1139-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1868,
+        "difficulty_mode": 1
+      },
+      "ms": 350,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798883085561,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184445.561-1140-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 258
+    },
+    {
+      "t": 1798883089113,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184449.113-1141-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72456,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 433,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798883334056,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184854.056-1142-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1225
+    },
+    {
+      "t": 1798883344573,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-184904.573-1143-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 46
+    },
+    {
+      "t": 1798883401111,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185001.111-1144-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 652
+    },
+    {
+      "t": 1798883404134,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185004.135-1145-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 50
+    },
+    {
+      "t": 1798883404525,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185004.525-1146-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1868,
+        "difficulty_mode": 1
+      },
+      "ms": 369,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798883404944,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185004.944-1147-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1868,
+        "difficulty_mode": 1
+      },
+      "ms": 338,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798883417964,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185017.964-1148-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 176
+    },
+    {
+      "t": 1798883420799,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185020.799-1149-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72457,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 355,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798883728342,
+      "kind": "api",
+      "endpoint": "quest_quest_end",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185528.343-1150-quest_quest_end-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1551
+    },
+    {
+      "t": 1798883738883,
+      "kind": "api",
+      "endpoint": "util_save_client_data",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185538.883-1151-util_save_client_data-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 54
+    },
+    {
+      "t": 1798883750517,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185550.517-1152-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1173
+    },
+    {
+      "t": 1798883754845,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185554.845-1153-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 96
+    },
+    {
+      "t": 1798883755244,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185555.244-1154-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1868,
+        "difficulty_mode": 1
+      },
+      "ms": 542,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798883755850,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185555.850-1155-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1868,
+        "difficulty_mode": 1
+      },
+      "ms": 361,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798883762589,
+      "kind": "api",
+      "endpoint": "mission_get_mission",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185602.589-1156-mission_get_mission-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1103
+    },
+    {
+      "t": 1798883762627,
+      "kind": "api",
+      "endpoint": "quest_get_event_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185603.692-1157-quest_get_event_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 1966
+    },
+    {
+      "t": 1798883767945,
+      "kind": "api",
+      "endpoint": "mission_get_mission_rewards",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185607.945-1158-mission_get_mission_rewards-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 727
+    },
+    {
+      "t": 1798883804514,
+      "kind": "api",
+      "endpoint": "user_set_party_info",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185644.514-1159-user_set_party_info-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "current_party_num": 0,
+        "current_six_party_num": 1
+      },
+      "ms": 91
+    },
+    {
+      "t": 1798883806808,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185646.808-1160-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 219
+    },
+    {
+      "t": 1798883810848,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185650.848-1161-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72458,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 571,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798883893774,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185813.774-1162-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 83
+    },
+    {
+      "t": 1798883898542,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-185818.542-1163-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 55
+    },
+    {
+      "t": 1798884346348,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-190546.349-1164-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 306
+    },
+    {
+      "t": 1798884379781,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-190619.781-1165-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72458,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 490,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798884435813,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-190715.813-1166-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 70
+    },
+    {
+      "t": 1798884438451,
+      "kind": "api",
+      "endpoint": "quest_world",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-190718.451-1167-quest_world-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 977
+    },
+    {
+      "t": 1798884442361,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-190722.361-1168-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 56
+    },
+    {
+      "t": 1798884442704,
+      "kind": "api",
+      "endpoint": "quest_field",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-190722.704-1169-quest_field-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1868,
+        "difficulty_mode": 1
+      },
+      "ms": 414,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798884443155,
+      "kind": "api",
+      "endpoint": "quest_get_quest_condition",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-190723.155-1170-quest_get_quest_condition-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "field_id": 1868,
+        "difficulty_mode": 1
+      },
+      "ms": 278,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798884448202,
+      "kind": "api",
+      "endpoint": "friend_supporters",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-190728.202-1171-friend_supporters-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 170
+    },
+    {
+      "t": 1798884452062,
+      "kind": "api",
+      "endpoint": "quest_quest_start",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-190732.062-1172-quest_quest_start-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "quest_id": 72458,
+        "party_num": 0,
+        "support_user_id": 0,
+        "difficulty_mode": 1,
+        "use_skip_ticket_id": 0,
+        "instance_id": 0
+      },
+      "ms": 391,
+      "field": {
+        "id": 1868,
+        "name": "Recurring World HARD"
+      }
+    },
+    {
+      "t": 1798884496249,
+      "kind": "api",
+      "endpoint": "quest_quest_continue",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-190816.249-1173-quest_quest_continue-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ids": {
+        "passage_wave_num": 0
+      },
+      "ms": 65
+    },
+    {
+      "t": 1798884501145,
+      "kind": "api",
+      "endpoint": "coop_get_list",
+      "player_id": "100000000",
+      "status": 0,
+      "trace": "20270102-190821.145-1174-coop_get_list-100000000.json",
+      "device_type": 2,
+      "ver": 1035001,
+      "ms": 59
+    }
+  ],
+  "screenshots": [
+    "screenshot-1.jpg"
+  ],
+  "server_log": {
+    "from": "current",
+    "name": "2027.01.02-2.12.08PM-debug.log",
+    "bytes": 391599,
+    "cut": false
+  },
+  "traces": {
+    "count": 80,
+    "bytes": 380708,
+    "raw_bytes": 5538349,
+    "left_out": 0,
+    "missing": 0,
+    "files": [
+      "20270102-183247.138-1095-coop_get_list-100000000.json",
+      "20270102-183250.513-1096-quest_get_event_list-100000000.json",
+      "20270102-183251.714-1097-shop_get_equipment_shop_list-100000000.json",
+      "20270102-183259.375-1098-quest_field-100000000.json",
+      "20270102-183259.774-1099-quest_get_quest_condition-100000000.json",
+      "20270102-183310.018-1100-user_set_party_info-100000000.json",
+      "20270102-183311.235-1101-friend_supporters-100000000.json",
+      "20270102-183314.082-1102-quest_quest_start-100000000.json",
+      "20270102-183409.742-1103-quest_quest_end-100000000.json",
+      "20270102-183420.257-1104-util_save_client_data-100000000.json",
+      "20270102-183436.935-1105-quest_world-100000000.json",
+      "20270102-183439.941-1106-coop_get_list-100000000.json",
+      "20270102-183447.992-1107-user_set_party_info-100000000.json",
+      "20270102-183449.223-1108-friend_supporters-100000000.json",
+      "20270102-183458.655-1109-quest_quest_start-100000000.json",
+      "20270102-183611.244-1110-quest_quest_end-100000000.json",
+      "20270102-183622.444-1111-util_save_client_data-100000000.json",
+      "20270102-183637.906-1112-quest_world-100000000.json",
+      "20270102-183640.847-1113-coop_get_list-100000000.json",
+      "20270102-183648.295-1114-user_set_party_info-100000000.json",
+      "20270102-183649.575-1115-friend_supporters-100000000.json",
+      "20270102-183657.903-1116-quest_quest_start-100000000.json",
+      "20270102-183836.771-1117-quest_quest_end-100000000.json",
+      "20270102-183847.285-1118-util_save_client_data-100000000.json",
+      "20270102-183859.325-1119-quest_world-100000000.json",
+      "20270102-183902.472-1120-coop_get_list-100000000.json",
+      "20270102-183902.842-1121-quest_field-100000000.json",
+      "20270102-183903.343-1122-quest_get_quest_condition-100000000.json",
+      "20270102-183916.416-1123-user_set_party_info-100000000.json",
+      "20270102-183924.836-1124-friend_supporters-100000000.json",
+      "20270102-183927.795-1125-quest_quest_start-100000000.json",
+      "20270102-184115.953-1126-quest_quest_end-100000000.json",
+      "20270102-184126.464-1127-util_save_client_data-100000000.json",
+      "20270102-184138.775-1128-quest_world-100000000.json",
+      "20270102-184142.355-1129-coop_get_list-100000000.json",
+      "20270102-184200.666-1130-user_set_party_info-100000000.json",
+      "20270102-184205.097-1131-useritem_set_equipment-100000000.json",
+      "20270102-184209.397-1132-friend_supporters-100000000.json",
+      "20270102-184214.428-1133-quest_quest_start-100000000.json",
+      "20270102-184411.641-1134-quest_quest_end-100000000.json",
+      "20270102-184422.180-1135-util_save_client_data-100000000.json",
+      "20270102-184432.520-1136-quest_world-100000000.json",
+      "20270102-184435.901-1137-coop_get_list-100000000.json",
+      "20270102-184436.253-1138-quest_field-100000000.json",
+      "20270102-184436.775-1139-quest_get_quest_condition-100000000.json",
+      "20270102-184445.561-1140-friend_supporters-100000000.json",
+      "20270102-184449.113-1141-quest_quest_start-100000000.json",
+      "20270102-184854.056-1142-quest_quest_end-100000000.json",
+      "20270102-184904.573-1143-util_save_client_data-100000000.json",
+      "20270102-185001.111-1144-quest_world-100000000.json",
+      "20270102-185004.135-1145-coop_get_list-100000000.json",
+      "20270102-185004.525-1146-quest_field-100000000.json",
+      "20270102-185004.944-1147-quest_get_quest_condition-100000000.json",
+      "20270102-185017.964-1148-friend_supporters-100000000.json",
+      "20270102-185020.799-1149-quest_quest_start-100000000.json",
+      "20270102-185528.343-1150-quest_quest_end-100000000.json",
+      "20270102-185538.883-1151-util_save_client_data-100000000.json",
+      "20270102-185550.517-1152-quest_world-100000000.json",
+      "20270102-185554.845-1153-coop_get_list-100000000.json",
+      "20270102-185555.244-1154-quest_field-100000000.json",
+      "20270102-185555.850-1155-quest_get_quest_condition-100000000.json",
+      "20270102-185602.589-1156-mission_get_mission-100000000.json",
+      "20270102-185603.692-1157-quest_get_event_list-100000000.json",
+      "20270102-185607.945-1158-mission_get_mission_rewards-100000000.json",
+      "20270102-185644.514-1159-user_set_party_info-100000000.json",
+      "20270102-185646.808-1160-friend_supporters-100000000.json",
+      "20270102-185650.848-1161-quest_quest_start-100000000.json",
+      "20270102-185813.774-1162-quest_quest_continue-100000000.json",
+      "20270102-185818.542-1163-coop_get_list-100000000.json",
+      "20270102-190546.349-1164-friend_supporters-100000000.json",
+      "20270102-190619.781-1165-quest_quest_start-100000000.json",
+      "20270102-190715.813-1166-quest_quest_continue-100000000.json",
+      "20270102-190718.451-1167-quest_world-100000000.json",
+      "20270102-190722.361-1168-coop_get_list-100000000.json",
+      "20270102-190722.704-1169-quest_field-100000000.json",
+      "20270102-190723.155-1170-quest_get_quest_condition-100000000.json",
+      "20270102-190728.202-1171-friend_supporters-100000000.json",
+      "20270102-190732.062-1172-quest_quest_start-100000000.json",
+      "20270102-190816.249-1173-quest_quest_continue-100000000.json",
+      "20270102-190821.145-1174-coop_get_list-100000000.json"
+    ]
+  },
+  "reported_by": "shido",
+  "install_id": "80KEfnco",
+  "report_id": "20270102-101005-c09d01"
+}
